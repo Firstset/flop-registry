@@ -28,7 +28,7 @@ const previous = existsSync(previousPath)
   ? new Map(JSON.parse(await readFile(previousPath, "utf8")).miners.map((m) => [m.account, m]))
   : new Map();
 
-const ctx = await connect(network, opt("rpc") ?? process.env.RPC_URL);
+const ctx = await connect(network, opt("rpc") || process.env.RPC_URL || undefined);
 await loadOffers(ctx); // load the mailbox offer list once, before concurrent checks
 const miners = await pool(entries, 24, async (e) => {
   const v = await verifyMiner(ctx, { endpoint: e.endpoint, account: e.account });
