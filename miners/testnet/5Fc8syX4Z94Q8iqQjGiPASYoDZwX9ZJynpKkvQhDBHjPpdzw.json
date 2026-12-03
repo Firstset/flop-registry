@@ -1,0 +1,8 @@
+{
+  "account": "5Fc8syX4Z94Q8iqQjGiPASYoDZwX9ZJynpKkvQhDBHjPpdzw",
+  "endpoint": "https://flop-3090.mail-revenco.workers.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1634"
+  ]
+}

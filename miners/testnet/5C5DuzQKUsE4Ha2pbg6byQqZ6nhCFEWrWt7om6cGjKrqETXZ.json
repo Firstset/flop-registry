@@ -1,0 +1,10 @@
+{
+  "account": "5C5DuzQKUsE4Ha2pbg6byQqZ6nhCFEWrWt7om6cGjKrqETXZ",
+  "endpoint": "https://miner.daaps-j4ran.cloud",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7352070191",
+    "https://github.com/flop-labs/network/issues/1756#issuecomment-7352123107",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7369968625"
+  ]
+}

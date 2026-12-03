@@ -1,0 +1,9 @@
+{
+  "account": "5GYkfhrkmAf9VUGKYFS26nZDDGVb3sDJbxL1fHh2PDpBQJbd",
+  "endpoint": "https://flop-miner.kwisteria.com:16753",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1812",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7346061840"
+  ]
+}

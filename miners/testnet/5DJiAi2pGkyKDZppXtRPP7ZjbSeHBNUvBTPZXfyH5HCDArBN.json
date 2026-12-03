@@ -1,0 +1,9 @@
+{
+  "account": "5DJiAi2pGkyKDZppXtRPP7ZjbSeHBNUvBTPZXfyH5HCDArBN",
+  "endpoint": "https://eser-flop-testnet.tail1bebc7.ts.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7342210735",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7343019751"
+  ]
+}

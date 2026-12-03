@@ -1,0 +1,9 @@
+{
+  "account": "5EpiHrgEZYCFMKSg7TFFh2pM57bagKFDBoUa4L3UTQWZFtVt",
+  "endpoint": "https://m01.agent66.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2063",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7368239417"
+  ]
+}

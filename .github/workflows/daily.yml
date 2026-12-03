@@ -1,0 +1,123 @@
+name: Daily
+
+# 1. snapshot: re-verify every entry and publish registry.json to the `data` branch
+#    (stable URL: https://raw.githubusercontent.com/<owner>/<repo>/data/registry.json).
+# 2. prune:    open a PR removing miners that failed N consecutive daily checks.
+# 3. discover: open a PR adding newly found, verified miners.
+#
+# PRs opened with GITHUB_TOKEN do not trigger other workflows, so check-pr does not re-run on them;
+# their entries were verified by this workflow. Requires Settings → Actions → "Allow GitHub
+# Actions to create and approve pull requests".
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      discover:
+        description: Run discovery
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+
+      - name: Open data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch -q origin data:data
+            git worktree add ../published data
+          else
+            git worktree add --orphan -b data ../published
+          fi
+
+      - name: Re-verify
+        env:
+          RPC_URL: ${{ secrets.RPC_URL }}
+        run: node scripts/verify.mjs --previous ../published/registry.json --out ../published/registry.json
+
+      - name: Publish
+        working-directory: ../published
+        run: |
+          cp "$GITHUB_WORKSPACE/schema/miner.schema.json" schema.json
+          printf '# Registry snapshot\n\nGenerated daily from `main` by the Daily workflow. Format: `schemaVersion` %s. Do not edit.\n' \
+            "$(jq .schemaVersion registry.json)" > README.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -q -m "snapshot $(date -u +%F): $(jq -c .counts registry.json)"
+          git push -q origin data
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snapshot
+          path: ../published/registry.json
+
+  prune:
+    needs: snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: snapshot
+          path: snapshot
+      - name: Open prune PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/prune.mjs --snapshot snapshot/registry.json > pr-body.md
+          cat pr-body.md
+          .github/scripts/open-pr.sh bot/prune "Remove miners that stopped verifying" pr-body.md
+
+  discover:
+    if: github.event_name == 'schedule' || inputs.discover
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Discover and verify
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHODAN_API_KEY: ${{ secrets.SHODAN_API_KEY }}
+        run: |
+          node scripts/discover-github.mjs
+          node scripts/scan.mjs
+          node scripts/promote.mjs data/discovered/github.json data/discovered/scan.json > promote.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: discovery
+          path: data/discovered/
+      - name: Open discovery PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          { echo "Miners found by discovery whose proof verified, whose session key is bound to the account, and which are active on chain."; echo; echo '```'; cat promote.txt; echo '```'; } > pr-body.md
+          .github/scripts/open-pr.sh bot/discover "Add miners found by discovery" pr-body.md

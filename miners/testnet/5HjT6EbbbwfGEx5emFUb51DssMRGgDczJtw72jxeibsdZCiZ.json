@@ -1,0 +1,10 @@
+{
+  "account": "5HjT6EbbbwfGEx5emFUb51DssMRGgDczJtw72jxeibsdZCiZ",
+  "endpoint": "https://flop.ark2042.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2365",
+    "https://github.com/flop-labs/network/issues/983",
+    "https://github.com/flop-labs/network/issues/983#issuecomment-7239620821"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "account": "5DwHFfE9CkCkScxR1X1oXZEo2YBJT2k3PZANn9VhxGsdtg83",
+  "endpoint": "https://flop-miner.posthuman.digital",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7318381970",
+    "https://github.com/flop-labs/network/issues/591#issuecomment-7340801137"
+  ]
+}

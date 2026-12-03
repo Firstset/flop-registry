@@ -1,0 +1,98 @@
+name: Check miner registration
+
+# pull_request_target runs the BASE branch's workflow and scripts with a token that can comment.
+# The PR's files are read through the API as JSON data only: no checkout, install or execution of
+# anything from the PR. Do not add a step that checks out the PR head.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: check-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4 # base branch (default for pull_request_target)
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Verify entries
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          set +e
+          node scripts/check-pr.mjs
+          echo "exit=$?" >> "$GITHUB_OUTPUT"
+          echo "verdict=$(jq -r .verdict check/result.json)" >> "$GITHUB_OUTPUT"
+          echo "automerge=$(jq -r .autoMergeEligible check/result.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Post report
+        if: always() && hashFiles('check/report.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          for l in "registry:verified 0e8a16" "registry:needs-changes d93f0b" "registry:auto-merge-eligible 1d76db"; do
+            set -- $l; gh label create "$1" --color "$2" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+          done
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file check/report.md --edit-last --create-if-none
+          if [ "${{ steps.check.outputs.verdict }}" = pass ]; then
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label registry:verified --remove-label registry:needs-changes || true
+          else
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label registry:needs-changes --remove-label registry:verified || true
+          fi
+          if [ "${{ steps.check.outputs.automerge }}" = true ]; then
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label registry:auto-merge-eligible || true
+          else
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --remove-label registry:auto-merge-eligible || true
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: registry-check
+          path: check/
+
+      - name: Fail if checks failed
+        if: steps.check.outputs.verdict != 'pass'
+        run: exit 1
+
+  # Off until the repository variable AUTO_MERGE is set to "true". Merges only PRs that touch
+  # nothing but entry files and pass every check with no warnings.
+  auto-merge:
+    needs: check
+    if: vars.AUTO_MERGE == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Merge if eligible
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          labels=$(gh pr view "$PR" --repo "$GITHUB_REPOSITORY" --json labels -q '.labels[].name')
+          echo "$labels" | grep -qx 'registry:auto-merge-eligible' || { echo "not eligible"; exit 0; }
+          # --match-head-commit: refuse if the author pushed after this check ran.
+          gh pr merge "$PR" --repo "$GITHUB_REPOSITORY" --squash --match-head-commit "$HEAD_SHA"

@@ -1,0 +1,8 @@
+{
+  "account": "5DZMk1fUK1CQ2xupPkYH8xzmAj3DRNEHn6AmhqZymFkm2ryK",
+  "endpoint": "https://flop-miner-01.globalstake.io",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1891"
+  ]
+}

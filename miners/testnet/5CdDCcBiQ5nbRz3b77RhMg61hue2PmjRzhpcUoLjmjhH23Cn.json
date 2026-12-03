@@ -1,0 +1,9 @@
+{
+  "account": "5CdDCcBiQ5nbRz3b77RhMg61hue2PmjRzhpcUoLjmjhH23Cn",
+  "endpoint": "https://miner1.staysalty.app",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2509",
+    "https://github.com/flop-labs/network/issues/2360"
+  ]
+}

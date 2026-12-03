@@ -1,0 +1,14 @@
+{
+  "account": "5EyqNiBM2VnwLzVyJ34oP22Kb3XWkmciBqZJtn757EdxR2tw",
+  "endpoint": "https://flop-testnet-miner-1.nodus.systems",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2534",
+    "https://github.com/flop-labs/network/issues/2434",
+    "https://github.com/flop-labs/network/issues/1589",
+    "https://github.com/flop-labs/network/issues/1085#issuecomment-7239932759",
+    "https://github.com/flop-labs/network/issues/1085#issuecomment-7260913206",
+    "https://github.com/flop-labs/network/issues/1085#issuecomment-7310452352",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7311035517"
+  ]
+}

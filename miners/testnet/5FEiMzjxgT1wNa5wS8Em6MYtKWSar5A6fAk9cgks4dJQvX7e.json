@@ -1,0 +1,8 @@
+{
+  "account": "5FEiMzjxgT1wNa5wS8Em6MYtKWSar5A6fAk9cgks4dJQvX7e",
+  "endpoint": "https://flop-testnet.pairedmarkets.fun",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1911"
+  ]
+}

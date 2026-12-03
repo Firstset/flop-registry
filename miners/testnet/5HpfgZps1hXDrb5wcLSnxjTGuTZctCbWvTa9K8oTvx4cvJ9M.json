@@ -1,0 +1,9 @@
+{
+  "account": "5HpfgZps1hXDrb5wcLSnxjTGuTZctCbWvTa9K8oTvx4cvJ9M",
+  "endpoint": "https://fleet-miner-01.tail757879.ts.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2262",
+    "https://github.com/flop-labs/network/issues/2194"
+  ]
+}

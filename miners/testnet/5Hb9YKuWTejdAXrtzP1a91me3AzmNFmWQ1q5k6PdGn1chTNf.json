@@ -1,0 +1,15 @@
+{
+  "account": "5Hb9YKuWTejdAXrtzP1a91me3AzmNFmWQ1q5k6PdGn1chTNf",
+  "endpoint": "https://antju.5-am.fr",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2248",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7288279430",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7288509525",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7289429480",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7296883956",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7310220658",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7310249350",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7310335197"
+  ]
+}

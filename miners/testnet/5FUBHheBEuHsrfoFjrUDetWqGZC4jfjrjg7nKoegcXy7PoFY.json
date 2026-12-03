@@ -1,0 +1,8 @@
+{
+  "account": "5FUBHheBEuHsrfoFjrUDetWqGZC4jfjrjg7nKoegcXy7PoFY",
+  "endpoint": "https://flop-testnet.trustless.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2161"
+  ]
+}

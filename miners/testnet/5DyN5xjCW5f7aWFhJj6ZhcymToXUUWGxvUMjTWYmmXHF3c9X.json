@@ -1,0 +1,12 @@
+{
+  "account": "5DyN5xjCW5f7aWFhJj6ZhcymToXUUWGxvUMjTWYmmXHF3c9X",
+  "endpoint": "https://miner01.fafadawang.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2127",
+    "https://github.com/flop-labs/network/issues/1866",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7363187000",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7364675297",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7367190589"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "account": "5FZAzdnV1u9v2AjcW6VGgwXkAuCWMZCukz9K4Q5JJPtGbgHu",
+  "endpoint": "https://flop.leccaventures.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2352",
+    "https://github.com/flop-labs/network/issues/2256",
+    "https://github.com/flop-labs/network/issues/726",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7277709191",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7277709672",
+    "https://github.com/flop-labs/network/issues/1785#issuecomment-7277940971",
+    "https://github.com/flop-labs/network/issues/2176#issuecomment-7296368360",
+    "https://github.com/flop-labs/network/issues/2254#issuecomment-7296386442",
+    "https://github.com/flop-labs/network/issues/2240#issuecomment-7297112388",
+    "https://github.com/flop-labs/network/issues/2235#issuecomment-7297136708"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "account": "5CoqW8nTc8xEWAmYmpUS1xh2qs6UiyYfDbGi4ct971zstS5e",
+  "endpoint": "https://flop-miner.ikehakinyemi.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2472",
+    "https://github.com/flop-labs/network/issues/2472#issuecomment-7335571885",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7372486711",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7374546951"
+  ]
+}

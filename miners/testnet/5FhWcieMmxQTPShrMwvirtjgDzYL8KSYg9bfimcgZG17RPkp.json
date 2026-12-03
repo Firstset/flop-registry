@@ -1,0 +1,13 @@
+{
+  "account": "5FhWcieMmxQTPShrMwvirtjgDzYL8KSYg9bfimcgZG17RPkp",
+  "endpoint": "https://m7.138-201-203-184.sslip.io",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/605#issuecomment-7224481097",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7225451180",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7231868215",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7248470563",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7257024116",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7272025404"
+  ]
+}

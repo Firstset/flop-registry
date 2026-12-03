@@ -1,0 +1,8 @@
+{
+  "account": "5Df7LQWwJXjCsDvMaKtQ47fpTFbsiVjo1CvX7XFzvisgS55c",
+  "endpoint": "https://miner1.r2d2-flop.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1845"
+  ]
+}

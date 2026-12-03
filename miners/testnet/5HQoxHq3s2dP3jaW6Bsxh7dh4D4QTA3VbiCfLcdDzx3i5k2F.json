@@ -1,0 +1,12 @@
+{
+  "account": "5HQoxHq3s2dP3jaW6Bsxh7dh4D4QTA3VbiCfLcdDzx3i5k2F",
+  "endpoint": "https://m11.ambitiouslabs.duckdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2349",
+    "https://github.com/flop-labs/network/issues/2281",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7279769393",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7281354432",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7314210988"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "account": "5GZKTujFhLZPvhd1NZxpPU74dybYgXkg6f7w2C9p6Pht7p1A",
+  "endpoint": "https://flop.spaceccowboy.dpdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2597"
+  ]
+}

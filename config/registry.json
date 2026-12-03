@@ -1,0 +1,29 @@
+{
+  "network": "testnet",
+  "prune": {
+    "consecutiveDailyFailures": 7
+  },
+  "discovery": {
+    "githubRepos": ["flop-labs/network"],
+    "githubSearchQueries": [
+      "x-flop-session-challenge",
+      "session/info-proof",
+      "FLOP_MINER_ENDPOINT",
+      "flop miner endpoint 7001",
+      "flop-miner-endpoint-v1"
+    ],
+    "workerPorts": [443, 7001, 7002, 7003, 7004, 7005, 7006, 7007, 7008, 7009, 7010, 8443],
+    "denyHostSuffixes": [
+      "flop.network", "flop.finance", "flopscan.io", "github.com", "githubusercontent.com", "github.io",
+      "x.com", "twitter.com", "t.me", "npmjs.com", "npmjs.org", "huggingface.co", "hf.co", "claude.ai",
+      "anthropic.com", "discord.gg", "discord.com", "google.com", "cloudflare.com", "docker.io", "docker.com",
+      "ghcr.io", "nvidia.com", "pypi.org", "ubuntu.com", "youtube.com", "vast.ai", "runpod.io", "check-host.net",
+      "example.com", "example.org", "invalid", "localhost", "nodejs.org", "rust-lang.org", "polkadot.js.org",
+      "substrate.io", "crates.io", "medium.com", "notion.so"
+    ],
+    "sharedHostingSuffixes": [
+      "sslip.io", "nip.io", "duckdns.org", "akash.pub", "trycloudflare.com", "ngrok.io", "ngrok-free.app",
+      "ngrok.app", "loca.lt", "onrender.com", "fly.dev", "railway.app", "ts.net"
+    ]
+  }
+}

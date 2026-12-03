@@ -1,0 +1,10 @@
+{
+  "account": "5Gn92LMchVEn7Z977fVMFi4g3Geodcv6LQ3RWwLZUWLEdCfG",
+  "endpoint": "https://miner.hlgpunode.uk",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7242631189",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7317539651",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7331060348"
+  ]
+}

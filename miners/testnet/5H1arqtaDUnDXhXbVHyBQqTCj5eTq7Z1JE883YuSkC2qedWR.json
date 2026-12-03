@@ -1,0 +1,8 @@
+{
+  "account": "5H1arqtaDUnDXhXbVHyBQqTCj5eTq7Z1JE883YuSkC2qedWR",
+  "endpoint": "https://flop-sm2.kevalin.tech",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2393"
+  ]
+}

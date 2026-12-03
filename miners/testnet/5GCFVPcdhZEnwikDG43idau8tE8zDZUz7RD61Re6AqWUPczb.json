@@ -1,0 +1,9 @@
+{
+  "account": "5GCFVPcdhZEnwikDG43idau8tE8zDZUz7RD61Re6AqWUPczb",
+  "endpoint": "https://monoxide-perky-dividend.ngrok-free.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2415",
+    "https://github.com/flop-labs/network/issues/2390"
+  ]
+}

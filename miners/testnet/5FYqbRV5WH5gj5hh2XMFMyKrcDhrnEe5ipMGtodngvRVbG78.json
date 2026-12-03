@@ -1,0 +1,15 @@
+{
+  "account": "5FYqbRV5WH5gj5hh2XMFMyKrcDhrnEe5ipMGtodngvRVbG78",
+  "endpoint": "https://kozalak-miner.mkuru0.chatgpt.site",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/814",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7344089247",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7351737264",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7360669023",
+    "https://github.com/flop-labs/network/issues/2393#issuecomment-7360678997",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7362209507",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7364674917",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7369784236"
+  ]
+}

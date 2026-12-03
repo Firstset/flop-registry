@@ -1,0 +1,12 @@
+{
+  "account": "5EqwuRXMuR29nxHTsRxUKoXFBz8T49s9rYnkQr6FbyriBhW6",
+  "endpoint": "https://ubuntu-server.tail2fc740.ts.net:8443",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2479",
+    "https://github.com/flop-labs/network/issues/1889",
+    "https://github.com/flop-labs/network/issues/1889#issuecomment-7304426545",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7305165763",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7306028620"
+  ]
+}

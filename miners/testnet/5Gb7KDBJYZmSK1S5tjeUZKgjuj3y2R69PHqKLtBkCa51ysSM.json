@@ -1,0 +1,10 @@
+{
+  "account": "5Gb7KDBJYZmSK1S5tjeUZKgjuj3y2R69PHqKLtBkCa51ysSM",
+  "endpoint": "https://m1.gridnode-ops.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2588",
+    "https://github.com/flop-labs/network/issues/2174",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7361487528"
+  ]
+}

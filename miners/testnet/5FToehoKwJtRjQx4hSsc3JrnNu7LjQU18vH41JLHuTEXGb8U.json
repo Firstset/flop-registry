@@ -1,0 +1,9 @@
+{
+  "account": "5FToehoKwJtRjQx4hSsc3JrnNu7LjQU18vH41JLHuTEXGb8U",
+  "endpoint": "https://flop-testnet-490.arborculture.ai",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7333285409",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7333509206"
+  ]
+}

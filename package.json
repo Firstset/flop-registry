@@ -1,0 +1,34 @@
+{
+  "name": "flop-registry",
+  "version": "0.1.0",
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "scan": "node scripts/scan.mjs",
+    "check": "node scripts/check-pr.mjs",
+    "prune": "node scripts/prune.mjs",
+    "promote": "node scripts/promote.mjs",
+    "discover": "node scripts/discover-github.mjs"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@flop-labs/sdk": "0.14.0",
+    "@polkadot/api": "^17.0.2",
+    "@polkadot/util": "^14.0.3",
+    "@polkadot/util-crypto": "^14.0.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "description": "Open registry of verified FLOP miner endpoints",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Firstset/flop-registry.git"
+  },
+  "exports": {
+    "./verify": "./lib/verify.mjs",
+    "./entry": "./lib/entry.mjs",
+    "./schema": "./schema/miner.schema.json"
+  }
+}

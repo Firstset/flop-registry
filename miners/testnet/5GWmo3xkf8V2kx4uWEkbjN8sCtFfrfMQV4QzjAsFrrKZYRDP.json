@@ -1,0 +1,11 @@
+{
+  "account": "5GWmo3xkf8V2kx4uWEkbjN8sCtFfrfMQV4QzjAsFrrKZYRDP",
+  "endpoint": "https://miner12.anguschen.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2460#issuecomment-7369696910",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7369717625",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7369749686",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7369772145"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "account": "5H4Lz9B3dx2My1zD6VheLxq6WK2SZhz3wT8D7waT2J93wzji",
+  "endpoint": "https://s1.noeud-inference.fr",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7282202801"
+  ]
+}

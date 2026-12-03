@@ -1,0 +1,15 @@
+{
+  "account": "5GeGViUQS6auETEZsmFSWCbdFQ6kQsqgscjDLdrSDptmmGTu",
+  "endpoint": "https://m2.flop.outcrop.vc",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2071",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7306342227",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7319020320",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7323988034",
+    "https://github.com/flop-labs/network/issues/2449#issuecomment-7327464278",
+    "https://github.com/flop-labs/network/issues/2383#issuecomment-7327466277",
+    "https://github.com/flop-labs/network/issues/2341#issuecomment-7327468311",
+    "https://github.com/flop-labs/network/issues/2332#issuecomment-7327470225"
+  ]
+}

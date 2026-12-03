@@ -1,0 +1,15 @@
+{
+  "account": "5HHGMQ3rFK2yDTHtgm7LYuF8TRhseTHFLvzMtNCbMnUmbUxV",
+  "endpoint": "https://miner-01.technocore-lab.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/615",
+    "https://github.com/flop-labs/network/issues/615#issuecomment-7182754567",
+    "https://github.com/flop-labs/network/issues/615#issuecomment-7187436723",
+    "https://github.com/flop-labs/network/issues/282#issuecomment-7221905345",
+    "https://github.com/flop-labs/network/issues/2176#issuecomment-7309192725",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7309337012",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7309557376",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7358408426"
+  ]
+}

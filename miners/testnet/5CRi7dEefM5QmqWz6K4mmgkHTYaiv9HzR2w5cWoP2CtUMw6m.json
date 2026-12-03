@@ -1,0 +1,9 @@
+{
+  "account": "5CRi7dEefM5QmqWz6K4mmgkHTYaiv9HzR2w5cWoP2CtUMw6m",
+  "endpoint": "https://m11.gpupark.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2602",
+    "https://github.com/flop-labs/network/issues/2438"
+  ]
+}

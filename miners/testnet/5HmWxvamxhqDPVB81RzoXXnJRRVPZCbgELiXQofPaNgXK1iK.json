@@ -1,0 +1,9 @@
+{
+  "account": "5HmWxvamxhqDPVB81RzoXXnJRRVPZCbgELiXQofPaNgXK1iK",
+  "endpoint": "https://s3.20my7bga.flop.surf.computer",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1279#issuecomment-7225881424",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7325046722"
+  ]
+}

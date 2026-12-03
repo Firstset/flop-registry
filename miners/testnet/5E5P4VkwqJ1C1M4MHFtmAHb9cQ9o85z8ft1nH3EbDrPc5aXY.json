@@ -1,0 +1,10 @@
+{
+  "account": "5E5P4VkwqJ1C1M4MHFtmAHb9cQ9o85z8ft1nH3EbDrPc5aXY",
+  "endpoint": "https://m07.scfxnodes.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2531",
+    "https://github.com/flop-labs/network/issues/2427",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7318920811"
+  ]
+}

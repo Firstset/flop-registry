@@ -1,0 +1,9 @@
+{
+  "account": "5EnEr8tabCiRcfXwogGhXSbQTh7Gsx1ZafXDDoKwz7QrEo7s",
+  "endpoint": "https://miner.sissokocheick.win",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/823",
+    "https://github.com/flop-labs/network/issues/2337#issuecomment-7356061668"
+  ]
+}

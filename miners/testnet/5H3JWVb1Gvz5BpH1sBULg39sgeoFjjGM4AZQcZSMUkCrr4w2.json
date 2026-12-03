@@ -1,0 +1,8 @@
+{
+  "account": "5H3JWVb1Gvz5BpH1sBULg39sgeoFjjGM4AZQcZSMUkCrr4w2",
+  "endpoint": "https://miner.dalya.ae",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2157"
+  ]
+}

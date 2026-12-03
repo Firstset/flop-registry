@@ -1,0 +1,11 @@
+{
+  "account": "5GhCyythHGh2H87XW4zBk4KS3VwTLpE2z1MPzAJHF53EG9KZ",
+  "endpoint": "https://miner.leapvastgoed.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2443",
+    "https://github.com/flop-labs/network/issues/831",
+    "https://github.com/flop-labs/network/issues/831#issuecomment-7223105785",
+    "https://github.com/flop-labs/network/issues/2443#issuecomment-7335558264"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "account": "5D2NGSkTwrDobJHBusty95Tst9BvV6AE5tqGgBAvvAtH6QQx",
+  "endpoint": "https://miner3.r2d2-flop.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1807#issuecomment-7219868727",
+    "https://github.com/flop-labs/network/issues/1845#issuecomment-7225624523"
+  ]
+}

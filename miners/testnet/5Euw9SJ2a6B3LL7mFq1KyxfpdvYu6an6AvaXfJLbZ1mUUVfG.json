@@ -1,0 +1,9 @@
+{
+  "account": "5Euw9SJ2a6B3LL7mFq1KyxfpdvYu6an6AvaXfJLbZ1mUUVfG",
+  "endpoint": "https://flop-miner-03.romansoninvest.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2160#issuecomment-7282284154",
+    "https://github.com/flop-labs/network/issues/2160#issuecomment-7339887896"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "account": "5C7nvF6TaV6gppn4h3qWrhSUH6HitQotZvNVU7dX3e4FoPHk",
+  "endpoint": "https://pc1-flop.a8journey.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2585",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7273876197"
+  ]
+}

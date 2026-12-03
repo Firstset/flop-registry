@@ -1,0 +1,9 @@
+{
+  "account": "5DV6yvZPMfkKs2uSZ2U568cPf5or9VydQ7X51j1v2RXHDesD",
+  "endpoint": "https://flop-1.market.chip-in.exchange",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2247",
+    "https://github.com/flop-labs/network/issues/2124#issuecomment-7284803353"
+  ]
+}

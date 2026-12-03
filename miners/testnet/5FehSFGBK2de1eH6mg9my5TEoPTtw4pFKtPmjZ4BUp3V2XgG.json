@@ -1,0 +1,9 @@
+{
+  "account": "5FehSFGBK2de1eH6mg9my5TEoPTtw4pFKtPmjZ4BUp3V2XgG",
+  "endpoint": "https://edge-10.f.tensormesh.app",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7267538606",
+    "https://github.com/flop-labs/network/issues/2189#issuecomment-7307760464"
+  ]
+}

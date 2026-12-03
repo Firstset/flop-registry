@@ -1,0 +1,11 @@
+{
+  "account": "5HN1Vw1NrbaJQivDQ9VC5KVDU6ctpsmWQTxfQnAUMeKxgowb",
+  "endpoint": "https://m3.flopminer.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2461",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7281797581",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7362145525",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7364675297"
+  ]
+}
