@@ -1,0 +1,8 @@
+{
+  "account": "5GE1JMrJ8QmBTDF3kHmn4PxbbXgF4UvsiaKuLuBwbqoahUjm",
+  "endpoint": "https://flop-rig4.sparkmind.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2597#issuecomment-7376716493"
+  ]
+}

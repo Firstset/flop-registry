@@ -1,0 +1,10 @@
+{
+  "account": "5EHqgj2Ng1EeLy4vGFCRHniK558mzsJCDiFh9XyPzEmGZMJ9",
+  "endpoint": "https://testnet-miner.jakesflop.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2088#issuecomment-7258441189",
+    "https://github.com/flop-labs/network/issues/2088#issuecomment-7264040501",
+    "https://github.com/flop-labs/network/issues/2088#issuecomment-7286165807"
+  ]
+}
