@@ -7,7 +7,8 @@
     "check": "node scripts/check-pr.mjs",
     "prune": "node scripts/prune.mjs",
     "promote": "node scripts/promote.mjs",
-    "discover": "node scripts/discover-github.mjs"
+    "discover": "node scripts/discover-github.mjs",
+    "new-entry": "node scripts/new-entry.mjs"
   },
   "type": "module",
   "private": true,

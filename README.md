@@ -3,7 +3,7 @@
 An open list of FLOP miners and their HTTPS session endpoints, so anyone can reach miners directly. Every entry is checked against the miner itself and against the chain. An entry says nothing about who runs a miner.
 
 - **Data:** [`registry.json` on the `data` branch](../../blob/data/registry.json), re-verified daily. Stable URL: `https://raw.githubusercontent.com/Firstset/flop-registry/data/registry.json`
-- **Add a miner:** see [CONTRIBUTING.md](CONTRIBUTING.md). You only need the miner's account and endpoint.
+- **Add a miner:** `node scripts/new-entry.mjs https://your-miner` and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md).
 - **Network:** FLOP testnet (genesis `0x918abd58…cfd800`).
 
 ## Entries

@@ -10,7 +10,16 @@ Open a pull request that adds one file per miner: `miners/testnet/<account>.json
 
 ## 2. Create the file
 
-`miners/testnet/<account>.json`:
+The easiest way is to give the helper your endpoint. It verifies the miner, reads the account from the miner's signed proof and writes the file:
+
+```sh
+npm ci
+node scripts/new-entry.mjs https://miner.example.com
+# ✓ https://miner.example.com is miner 5… serving qwen/qwen3-8b
+# wrote miners/testnet/5….json: commit it and open a pull request
+```
+
+Or write `miners/testnet/<account>.json` by hand:
 
 ```json
 {
@@ -19,14 +28,11 @@ Open a pull request that adds one file per miner: `miners/testnet/<account>.json
 }
 ```
 
-Don't know the account? Put any placeholder account in the file and run the local check. If the endpoint is a miner, the error message names the account it serves.
+and check it with `node scripts/check-pr.mjs --local miners/testnet/<account>.json`.
 
-## 3. Check it locally (optional), then open the PR
+## 3. Open the pull request
 
-```sh
-npm ci
-node scripts/check-pr.mjs --local miners/testnet/<account>.json
-```
+Add only entry files. The bot comments with the result, and re-runs on every push.
 
 ## What the bot checks
 
