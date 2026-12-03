@@ -1,6 +1,6 @@
 {
   "account": "5DFJGM2vDaAUe5pnhdUz9wUB4kyioBQLhMtBTuHiN2ryyS4w",
-  "endpoint": "https://miner4.anguschen.org",
+  "endpoint": "https://miner4.anguschen.org:8443",
   "source": "github-issue",
   "references": [
     "https://github.com/flop-labs/network/issues/1884#issuecomment-7341075365",
