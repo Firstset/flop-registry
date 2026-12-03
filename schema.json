@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Firstset/flop-registry/schema/miner.schema.json",
+  "title": "FLOP miner registry entry (schema version 1)",
+  "description": "One file per miner at miners/<network>/<account>.json. Every field is checked against the miner and the chain; the entry says nothing about who operates the miner.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["account", "endpoint"],
+  "properties": {
+    "account": {
+      "type": "string",
+      "pattern": "^5[1-9A-HJ-NP-Za-km-z]{47}$",
+      "description": "Miner account (SS58, prefix 42). Must equal the file name and the account the endpoint proves."
+    },
+    "endpoint": {
+      "type": "string",
+      "pattern": "^https://[a-z0-9.-]+(:[0-9]{1,5})?$",
+      "description": "Session server origin: https, lowercase host, optional port, no path or trailing slash."
+    },
+    "source": {
+      "enum": ["submitted", "github-issue", "scan"],
+      "description": "How the entry was found. Defaults to submitted."
+    },
+    "references": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^https://" },
+      "maxItems": 10,
+      "description": "Public pages where the endpoint was found (discovery provenance)."
+    }
+  }
+}
