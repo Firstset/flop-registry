@@ -1,0 +1,11 @@
+{
+  "account": "5FWjvohLdQ8yWtDq2UUgiqqA1HLzzYH6sW95uBJ7GzPGrFoa",
+  "endpoint": "https://gpu-node.tail4ed740.ts.net:8443",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7291590367",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7316976494",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7318913123",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7332706696"
+  ]
+}
