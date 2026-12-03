@@ -64,10 +64,13 @@ jobs:
           git diff --cached --quiet || git commit -q -m "snapshot $(date -u +%F): $(jq -c .counts registry.json)"
           git push -q origin data
 
+      - name: Stage snapshot for the prune job
+        run: mkdir -p snapshot && cp ../published/registry.json snapshot/registry.json
+
       - uses: actions/upload-artifact@v7
         with:
           name: snapshot
-          path: ../published/registry.json
+          path: snapshot/registry.json
 
   prune:
     needs: snapshot
