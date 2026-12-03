@@ -8,7 +8,10 @@ if git diff --quiet -- miners/ && [ -z "$(git ls-files --others --exclude-standa
 fi
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-git switch -C "$branch"
+# Build on the latest main: a branch that differs from main in workflow files is treated as a
+# workflow edit, which GITHUB_TOKEN may not push. Changes under miners/ carry over.
+git fetch -q origin main
+git checkout -q -B "$branch" origin/main
 git add -A miners/
 git commit -q -m "$title"
 git push -q -f origin "$branch"
