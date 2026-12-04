@@ -1,3 +1,3 @@
 # Workflows run with repository tokens (check-pr.yml uses pull_request_target): changes need a
 # code owner's review. Never add a step that checks out or runs pull request code.
-/.github/ @bernatfp
+/.github/ @bernatfp @gluckzhang
