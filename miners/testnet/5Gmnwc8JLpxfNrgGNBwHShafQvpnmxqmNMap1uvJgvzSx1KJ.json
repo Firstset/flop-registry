@@ -1,0 +1,9 @@
+{
+  "account": "5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ",
+  "endpoint": "https://m11.euinfer.stream",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2549#issuecomment-7408446805",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7412840076"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "account": "5DLMZtB5it7s6DZRmd98ABzfY8zPx9JBAAcvCtgXTL4ttSkC",
+  "endpoint": "https://flop-miner.agentchainlab.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7291812259",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7315567855",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7317746490"
+  ]
+}

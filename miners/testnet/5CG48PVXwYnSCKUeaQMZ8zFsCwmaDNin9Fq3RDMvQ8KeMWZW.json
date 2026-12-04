@@ -1,0 +1,8 @@
+{
+  "account": "5CG48PVXwYnSCKUeaQMZ8zFsCwmaDNin9Fq3RDMvQ8KeMWZW",
+  "endpoint": "https://dipper-krypton-panda.ngrok-free.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7402673980"
+  ]
+}
