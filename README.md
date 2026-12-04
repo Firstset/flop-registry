@@ -50,7 +50,7 @@ Settings (repositories, search queries, ports, denylists, prune threshold) are i
 ## Use the verifier in your own code
 
 ```sh
-npm install github:Firstset/flop-registry#v0.1.0
+npm install github:Firstset/flop-registry#v0.2.0
 ```
 
 ```js
@@ -58,6 +58,9 @@ import { connect, verifyMiner } from "flop-registry/verify";
 const ctx = await connect("testnet");
 const result = await verifyMiner(ctx, { endpoint: "https://flop-testnet.firstset.xyz" });
 ```
+
+- `proveEndpoint` (and `verifyMiner`'s `proof`) include `raw: { challenge, proof }`: the fresh challenge and the signed proof as received, so it can be stored and re-verified later with `verifyProof(ctx, raw)`. The signature binds the proof to the challenge, not to a time.
+- `verifyOffer(ctx, row)` checks a mailbox offer's miner signature. Only `row.offer` is signed; other fields in the row (e.g. `onChainFacts`) are not.
 
 The entry schema, the snapshot format (`schemaVersion`) and these exports are versioned with semver tags.
 
