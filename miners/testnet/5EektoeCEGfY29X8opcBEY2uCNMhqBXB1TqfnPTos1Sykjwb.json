@@ -1,0 +1,9 @@
+{
+  "account": "5EektoeCEGfY29X8opcBEY2uCNMhqBXB1TqfnPTos1Sykjwb",
+  "endpoint": "https://miner17.flopturnriver.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7393009135",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7398471473"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "account": "5E7wPZ2ruU2mpaSTLSEgD57AsLJehYfxsxaXAZ6B5rpZDpXr",
+  "endpoint": "https://miner16.anguschen.org:8443",
+  "source": "scan",
+  "references": [
+    "https://miner16.anguschen.org"
+  ]
+}

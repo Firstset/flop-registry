@@ -1,0 +1,11 @@
+{
+  "account": "5FXByG7uV9wqynhbuADUAgo4Tsda539QdojCdBMo8LRBLPDL",
+  "endpoint": "https://miner12.95-216-35-23.sslip.io",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7382729496",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7382750230",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7383495152",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7407899990"
+  ]
+}

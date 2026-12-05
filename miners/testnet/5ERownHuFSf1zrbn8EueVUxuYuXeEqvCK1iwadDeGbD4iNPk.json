@@ -1,0 +1,9 @@
+{
+  "account": "5ERownHuFSf1zrbn8EueVUxuYuXeEqvCK1iwadDeGbD4iNPk",
+  "endpoint": "https://miner1.passingthrough.studio",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7368418477",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7369784236"
+  ]
+}

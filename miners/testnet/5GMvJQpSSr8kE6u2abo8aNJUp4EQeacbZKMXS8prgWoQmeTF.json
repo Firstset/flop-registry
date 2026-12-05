@@ -1,0 +1,12 @@
+{
+  "account": "5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF",
+  "endpoint": "https://m16.euinfer.stream",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7378606267",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7378665160",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7378830183",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7405984844",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7406027611"
+  ]
+}
