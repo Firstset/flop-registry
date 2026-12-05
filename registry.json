@@ -2,23 +2,45 @@
   "schemaVersion": 1,
   "network": "testnet",
   "genesisHash": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
-  "generatedAt": "2026-12-04T13:56:28.593Z",
+  "generatedAt": "2026-12-05T11:24:45.343Z",
   "counts": {
-    "total": 431,
-    "ok": 291,
-    "notReady": 81,
-    "error": 59
+    "total": 484,
+    "ok": 347,
+    "notReady": 67,
+    "error": 70
   },
   "miners": [
+    {
+      "account": "5C4oxXfLDrsboGPwNrzVJkHEwVwUdimoaHJ3nmJfkrnJBUoM",
+      "endpoint": "https://miner11.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
+      "consecutiveFailures": 0
+    },
     {
       "account": "5C55UPytRf9DBapk8BiDUXWUzGv2sdcj3snpCcas3pRCqUZS",
       "endpoint": "https://saves-brussels-hong-trail.trycloudflare.com",
       "source": "github-issue",
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:34.185Z",
-      "lastOkAt": "2026-12-04T13:55:34.185Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5C57FeLEU5YFuLMMpm4mLC4EQRHcrVAjzD5agBsJriKNkwkT",
+      "endpoint": "https://flop-testnet-tsc-v10-11-prl.xunlian.co",
+      "source": "github-issue",
+      "status": "not-ready",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.520",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -28,8 +50,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -39,8 +61,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -48,10 +70,10 @@
       "endpoint": "https://m44.flopmesh.com",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -61,8 +83,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -72,8 +94,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -83,8 +105,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -92,10 +114,21 @@
       "endpoint": "https://miner.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5CAzKH7iUgb5yxCVUUJ9gx3aN1iXaUT2AFMVqAhkFaFbBZKq",
+      "endpoint": "https://m22.euinfer.stream",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -105,8 +138,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.520",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
     },
     {
@@ -116,9 +149,21 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": "2026-12-05T11:24:06.882Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5CD96FHFfkY4VsHYUQDjnusEcTprdChXhMdyxc5yUaxzixP7",
+      "endpoint": "https://delighted-vintage-bullion.ngrok-free.dev",
+      "source": "github-issue",
+      "status": "error",
+      "error": "The operation was aborted due to timeout",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:06.882Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5CDDawi7y348TyNhwZxzi8NaKt1xw8B8fAcGZT1K2QUMAKkG",
@@ -127,43 +172,53 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CDhNxRCrbEdbdXjWXE1pSjfTiEkAPSHMYw5wXDKpfX5WtZ6",
       "endpoint": "https://ipj-flop-miner.duckdns.org",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5CG48PVXwYnSCKUeaQMZ8zFsCwmaDNin9Fq3RDMvQ8KeMWZW",
+      "endpoint": "https://dipper-krypton-panda.ngrok-free.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CGSLH4cv2tBxMSF7hwLeQtahmWY35YeBCJbn4C2mJWaGV2j",
       "endpoint": "https://flop-miner-04.44165165.xyz",
       "source": "github-issue",
-      "status": "ok",
-      "model": "qwen/qwen3-4b",
+      "status": "not-ready",
+      "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CHv6gfhdijG4MpRsDSAEgy6mDd4wAuZuuwKWpEFi6QcvxKP",
       "endpoint": "https://m12.flopmesh.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-03T14:18:15.309Z",
-      "consecutiveFailures": 1
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5CJYbp8DC2MBFX1FWNR9x3GnJGDeQ1Jx9Ej4jgT2dj9pCeZp",
@@ -172,21 +227,31 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5CJnERmNxEdg7apDgDUY6FYfRq6ttut2AcK5PJcuyNYTtM1A",
+      "endpoint": "https://m09.euinfer.stream",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-4b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CJwUYXBXwbi2k3T7z8ZL3wgbGjTRPskiriQzhNGsFK4hy3M",
       "endpoint": "https://m6.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 503",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-03T14:18:15.309Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5CLZPDADxCbkvpVnYRb4yCQ5KX7VbzCeqnGZyHwruzB4YTjF",
@@ -195,8 +260,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
+      "lastOkAt": "2026-12-05T11:24:06.883Z",
       "consecutiveFailures": 0
     },
     {
@@ -207,9 +272,9 @@
       "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:06.883Z",
       "lastOkAt": "2026-12-03T14:18:15.309Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5CMTALmcubWJgTfnCQddSqgkurPb7ujgBqubQ2rdvKC7DZFo",
@@ -219,9 +284,9 @@
       "error": "info-proof HTTP 503",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:07.770Z",
       "lastOkAt": "2026-12-03T14:18:15.309Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5CMTBWt4dBheXwVZv2McnWxSt9ko1mBgGi4hrDXfiKk1f74p",
@@ -231,9 +296,9 @@
       "error": "getaddrinfo ENOTFOUND result-backup-forum-zshops.trycloudflare.com",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:07.871Z",
       "lastOkAt": null,
-      "consecutiveFailures": 3
+      "consecutiveFailures": 4
     },
     {
       "account": "5CMV6XE1R1nCoc2wCdni6Hy2GFJ4T55QAdbwbYHsaTUjrqRr",
@@ -242,8 +307,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:07.884Z",
+      "lastOkAt": "2026-12-05T11:24:07.884Z",
       "consecutiveFailures": 0
     },
     {
@@ -253,20 +318,32 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:07.886Z",
+      "lastOkAt": "2026-12-05T11:24:07.886Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CRk9v1q7nhBBAW3hhGrU7ENFkmxgKeGBsGMJwbw5ZfXqELK",
       "endpoint": "https://m2.thisisflop.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:07.886Z",
+      "lastOkAt": "2026-12-05T11:24:07.886Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5CRsyUfBYa3UciiGEMSSKxkNfvSHRktzwY66MefmZqxFxVDb",
+      "endpoint": "https://neuf-09.trenddddd.com",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:07.968Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5CRwsfR6FXPpR1yK8oywYziK5GmhW6EwWppUMxTHBjka3ugL",
@@ -275,19 +352,30 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:34.186Z",
-      "lastOkAt": "2026-12-04T13:55:34.186Z",
+      "checkedAt": "2026-12-05T11:24:07.968Z",
+      "lastOkAt": "2026-12-05T11:24:07.968Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CRyinwgvwQ93bLPuYWKEvh8E2BPxcv2DBv6q9EgrR6Cuibd",
       "endpoint": "https://t-miner.husonode.xyz",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:34.918Z",
-      "lastOkAt": "2026-12-04T13:55:34.918Z",
+      "checkedAt": "2026-12-05T11:24:08.159Z",
+      "lastOkAt": "2026-12-05T11:24:08.159Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5CSBkmuPXpYj1rvr2mLaqogwsgSgBmP6NFyBSXbQ3TYta6nq",
+      "endpoint": "https://miner04.95-216-35-23.sslip.io",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:08.159Z",
+      "lastOkAt": "2026-12-05T11:24:08.159Z",
       "consecutiveFailures": 0
     },
     {
@@ -298,9 +386,32 @@
       "error": "info-proof HTTP 502",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:35.728Z",
+      "checkedAt": "2026-12-05T11:24:08.162Z",
       "lastOkAt": null,
-      "consecutiveFailures": 3
+      "consecutiveFailures": 4
+    },
+    {
+      "account": "5CSj4fym3Qa6eejsW7DaWNP7xQzjvRkifrvdV7YyYJLMszMD",
+      "endpoint": "https://flop-miner-02.44165165.xyz",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:08.225Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
+    },
+    {
+      "account": "5CSqSRJzNagP2P4ZaGvTbvvTi75x39y82pMuGgupPwTLfFT3",
+      "endpoint": "https://antju5.5-am.fr",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:08.271Z",
+      "lastOkAt": "2026-12-05T11:24:08.271Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5CSqTjfsAhr1GgLMNkej3eCfPXsH2sfTNgmFRkVUArTQH4c2",
@@ -309,8 +420,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:35.765Z",
-      "lastOkAt": "2026-12-04T13:55:35.765Z",
+      "checkedAt": "2026-12-05T11:24:08.274Z",
+      "lastOkAt": "2026-12-05T11:24:08.274Z",
       "consecutiveFailures": 0
     },
     {
@@ -320,19 +431,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:35.765Z",
-      "lastOkAt": "2026-12-04T13:55:35.765Z",
+      "checkedAt": "2026-12-05T11:24:08.276Z",
+      "lastOkAt": "2026-12-05T11:24:08.276Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CURWY8CRR5EB7pfkGX7DcLgECKTVhaa9X7KP1fBtwL8Vn14",
       "endpoint": "https://div-02.trenddddd.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:35.766Z",
-      "lastOkAt": "2026-12-04T13:55:35.766Z",
+      "checkedAt": "2026-12-05T11:24:08.277Z",
+      "lastOkAt": "2026-12-05T11:24:08.277Z",
       "consecutiveFailures": 0
     },
     {
@@ -342,8 +453,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:35.781Z",
-      "lastOkAt": "2026-12-04T13:55:35.781Z",
+      "checkedAt": "2026-12-05T11:24:08.356Z",
+      "lastOkAt": "2026-12-05T11:24:08.356Z",
       "consecutiveFailures": 0
     },
     {
@@ -353,8 +464,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:35.784Z",
-      "lastOkAt": "2026-12-04T13:55:35.784Z",
+      "checkedAt": "2026-12-05T11:24:08.417Z",
+      "lastOkAt": "2026-12-05T11:24:08.417Z",
       "consecutiveFailures": 0
     },
     {
@@ -364,8 +475,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:35.899Z",
-      "lastOkAt": "2026-12-04T13:55:35.899Z",
+      "checkedAt": "2026-12-05T11:24:08.475Z",
+      "lastOkAt": "2026-12-05T11:24:08.475Z",
       "consecutiveFailures": 0
     },
     {
@@ -373,10 +484,10 @@
       "endpoint": "https://miner6.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:35.939Z",
-      "lastOkAt": "2026-12-04T13:55:35.939Z",
+      "checkedAt": "2026-12-05T11:24:08.579Z",
+      "lastOkAt": "2026-12-05T11:24:08.579Z",
       "consecutiveFailures": 0
     },
     {
@@ -384,22 +495,22 @@
       "endpoint": "https://m20.mn.brilliantnodes.com",
       "source": "github-issue",
       "status": "error",
-      "error": "info-proof HTTP 503",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.042Z",
+      "checkedAt": "2026-12-05T11:24:08.579Z",
       "lastOkAt": "2026-12-03T14:18:17.181Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5CaVC1wTW7cUMA7povWfyvVinrLQXFKSRYSTEjCfLjyfqNfP",
       "endpoint": "https://miner2.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.123Z",
-      "lastOkAt": "2026-12-04T13:55:36.123Z",
+      "checkedAt": "2026-12-05T11:24:08.631Z",
+      "lastOkAt": "2026-12-05T11:24:08.631Z",
       "consecutiveFailures": 0
     },
     {
@@ -410,9 +521,20 @@
       "error": "info-proof HTTP 530",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:36.209Z",
+      "checkedAt": "2026-12-05T11:24:08.636Z",
       "lastOkAt": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
+    },
+    {
+      "account": "5CcD5CkAUt46L4dRrofGDQfhMU1kD6ugNYQohxLs4CWKUKn5",
+      "endpoint": "https://miner14.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:08.649Z",
+      "lastOkAt": "2026-12-05T11:24:08.649Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5CcjwftVMgWxdJV8Bfv5jPpVcuXyLFUgvAxibPnpDDxVjUbx",
@@ -421,32 +543,31 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:36.214Z",
-      "lastOkAt": "2026-12-04T13:55:36.214Z",
+      "checkedAt": "2026-12-05T11:24:08.660Z",
+      "lastOkAt": "2026-12-05T11:24:08.660Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CdDCcBiQ5nbRz3b77RhMg61hue2PmjRzhpcUoLjmjhH23Cn",
       "endpoint": "https://miner1.staysalty.app",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-8b",
-      "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:36.341Z",
-      "lastOkAt": "2026-12-04T13:55:36.341Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:08.714Z",
+      "lastOkAt": "2026-12-05T11:24:08.714Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CdHhy95gY2Nh3YcFkirAVrasK8kzZxStfPRZ3AtebXksE7D",
       "endpoint": "https://m2.flopminer.bid:8443",
       "source": "scan",
-      "status": "error",
-      "error": "info-proof HTTP 530",
-      "model": null,
-      "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:36.354Z",
-      "lastOkAt": null,
-      "consecutiveFailures": 1
+      "status": "not-ready",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:08.737Z",
+      "lastOkAt": "2026-12-05T11:24:08.737Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5CfxzCcygTQprDvpFCvPBhhHdFeQrSrSFLhitr8N3eE6JS8S",
@@ -455,8 +576,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.430Z",
-      "lastOkAt": "2026-12-04T13:55:36.430Z",
+      "checkedAt": "2026-12-05T11:24:08.821Z",
+      "lastOkAt": "2026-12-05T11:24:08.821Z",
       "consecutiveFailures": 0
     },
     {
@@ -464,12 +585,12 @@
       "endpoint": "https://m8.mn.brilliantnodes.com",
       "source": "github-issue",
       "status": "error",
-      "error": "info-proof HTTP 503",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.454Z",
+      "checkedAt": "2026-12-05T11:24:08.834Z",
       "lastOkAt": "2026-12-03T14:18:17.382Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5CmAt71WXCNoeQspBfjAcB3WMqAFGtTaEFMqFM9fGGygNSms",
@@ -478,8 +599,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:36.469Z",
-      "lastOkAt": "2026-12-04T13:55:36.469Z",
+      "checkedAt": "2026-12-05T11:24:08.910Z",
+      "lastOkAt": "2026-12-05T11:24:08.910Z",
       "consecutiveFailures": 0
     },
     {
@@ -489,8 +610,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:36.493Z",
-      "lastOkAt": "2026-12-04T13:55:36.493Z",
+      "checkedAt": "2026-12-05T11:24:08.918Z",
+      "lastOkAt": "2026-12-05T11:24:08.918Z",
       "consecutiveFailures": 0
     },
     {
@@ -500,32 +621,31 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:55:36.525Z",
-      "lastOkAt": "2026-12-04T13:55:36.525Z",
+      "checkedAt": "2026-12-05T11:24:08.945Z",
+      "lastOkAt": "2026-12-05T11:24:08.945Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CoevT5Xgfh7QSHfLMZENReLWC9ULkWVPRQrDLiMjLkU9DiB",
       "endpoint": "https://s5.h6t4z8c3.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:36.543Z",
-      "lastOkAt": "2026-12-04T13:55:36.543Z",
+      "checkedAt": "2026-12-05T11:24:08.948Z",
+      "lastOkAt": "2026-12-05T11:24:08.948Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Cok1XjtrNotSHmTNEHts1fLN8rN4gSoUxekw3yigKRA8rvz",
       "endpoint": "https://m11.flopmesh.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.575Z",
-      "lastOkAt": "2026-12-03T14:18:17.666Z",
-      "consecutiveFailures": 1
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:08.990Z",
+      "lastOkAt": "2026-12-05T11:24:08.990Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5CoqW8nTc8xEWAmYmpUS1xh2qs6UiyYfDbGi4ct971zstS5e",
@@ -534,8 +654,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.695Z",
-      "lastOkAt": "2026-12-04T13:55:36.695Z",
+      "checkedAt": "2026-12-05T11:24:09.001Z",
+      "lastOkAt": "2026-12-05T11:24:09.001Z",
       "consecutiveFailures": 0
     },
     {
@@ -545,8 +665,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.737Z",
-      "lastOkAt": "2026-12-04T13:55:36.737Z",
+      "checkedAt": "2026-12-05T11:24:09.099Z",
+      "lastOkAt": "2026-12-05T11:24:09.099Z",
       "consecutiveFailures": 0
     },
     {
@@ -555,20 +675,20 @@
       "source": "github-issue",
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
-      "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:36.737Z",
-      "lastOkAt": "2026-12-04T13:55:36.737Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:09.146Z",
+      "lastOkAt": "2026-12-05T11:24:09.146Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Cqw1oKqvy32hW54jHQdf7fjEdVb42VKnnNKtMRvhHyWNbK2",
       "endpoint": "https://s4.k45tv9j2.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.741Z",
-      "lastOkAt": "2026-12-04T13:55:36.741Z",
+      "checkedAt": "2026-12-05T11:24:09.148Z",
+      "lastOkAt": "2026-12-05T11:24:09.148Z",
       "consecutiveFailures": 0
     },
     {
@@ -578,8 +698,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:36.848Z",
-      "lastOkAt": "2026-12-04T13:55:36.848Z",
+      "checkedAt": "2026-12-05T11:24:09.220Z",
+      "lastOkAt": "2026-12-05T11:24:09.220Z",
       "consecutiveFailures": 0
     },
     {
@@ -589,8 +709,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:36.878Z",
-      "lastOkAt": "2026-12-04T13:55:36.878Z",
+      "checkedAt": "2026-12-05T11:24:09.300Z",
+      "lastOkAt": "2026-12-05T11:24:09.300Z",
       "consecutiveFailures": 0
     },
     {
@@ -600,8 +720,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:36.929Z",
-      "lastOkAt": "2026-12-04T13:55:36.929Z",
+      "checkedAt": "2026-12-05T11:24:09.384Z",
+      "lastOkAt": "2026-12-05T11:24:09.384Z",
       "consecutiveFailures": 0
     },
     {
@@ -611,8 +731,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:37.173Z",
-      "lastOkAt": "2026-12-04T13:55:37.173Z",
+      "checkedAt": "2026-12-05T11:24:09.445Z",
+      "lastOkAt": "2026-12-05T11:24:09.445Z",
       "consecutiveFailures": 0
     },
     {
@@ -622,19 +742,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:37.204Z",
-      "lastOkAt": "2026-12-04T13:55:37.204Z",
+      "checkedAt": "2026-12-05T11:24:09.460Z",
+      "lastOkAt": "2026-12-05T11:24:09.460Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5CvzyYHYvxLSMEskqySvUxzkEGz48YjR6oQchsKkG58SLSv4",
       "endpoint": "https://s6.h6t4z8c3.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:37.305Z",
-      "lastOkAt": "2026-12-04T13:55:37.305Z",
+      "checkedAt": "2026-12-05T11:24:09.554Z",
+      "lastOkAt": "2026-12-05T11:24:09.554Z",
       "consecutiveFailures": 0
     },
     {
@@ -645,9 +765,9 @@
       "error": "getaddrinfo ENOTFOUND taylor-bald-televisions-suggests.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:37.354Z",
+      "checkedAt": "2026-12-05T11:24:09.555Z",
       "lastOkAt": "2026-12-03T14:18:18.544Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5CwoGzQsnCXEM1q6aRgvpZVwDFfw87XGvEfEiaArJNRXzaGd",
@@ -656,8 +776,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:37.374Z",
-      "lastOkAt": "2026-12-04T13:55:37.374Z",
+      "checkedAt": "2026-12-05T11:24:09.564Z",
+      "lastOkAt": "2026-12-05T11:24:09.564Z",
       "consecutiveFailures": 0
     },
     {
@@ -667,8 +787,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:37.406Z",
-      "lastOkAt": "2026-12-04T13:55:37.406Z",
+      "checkedAt": "2026-12-05T11:24:09.648Z",
+      "lastOkAt": "2026-12-05T11:24:09.648Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5CyhkznxDc7Lr2rZ4WHXTSQh4Ep42b4cK8P2SwU8NAE6poQD",
+      "endpoint": "https://flop-miner.qx-lab.com",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-1.7b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:09.649Z",
+      "lastOkAt": "2026-12-05T11:24:09.649Z",
       "consecutiveFailures": 0
     },
     {
@@ -676,12 +807,12 @@
       "endpoint": "https://m9.mn.brilliantnodes.com",
       "source": "github-issue",
       "status": "error",
-      "error": "info-proof HTTP 503",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:37.600Z",
+      "checkedAt": "2026-12-05T11:24:09.663Z",
       "lastOkAt": "2026-12-03T14:18:18.686Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5D2NGSkTwrDobJHBusty95Tst9BvV6AE5tqGgBAvvAtH6QQx",
@@ -690,8 +821,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:37.608Z",
-      "lastOkAt": "2026-12-04T13:55:37.608Z",
+      "checkedAt": "2026-12-05T11:24:09.686Z",
+      "lastOkAt": "2026-12-05T11:24:09.686Z",
       "consecutiveFailures": 0
     },
     {
@@ -701,8 +832,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.599",
-      "checkedAt": "2026-12-04T13:55:37.629Z",
-      "lastOkAt": "2026-12-04T13:55:37.629Z",
+      "checkedAt": "2026-12-05T11:24:09.731Z",
+      "lastOkAt": "2026-12-05T11:24:09.731Z",
       "consecutiveFailures": 0
     },
     {
@@ -713,19 +844,19 @@
       "error": "getaddrinfo ENOTFOUND standard-expense-registered-vertex.trycloudflare.com",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:37.677Z",
+      "checkedAt": "2026-12-05T11:24:09.749Z",
       "lastOkAt": "2026-12-03T14:18:18.950Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5D2vfXZhs8TJTxKQwWsJAsZc28DRk9xezyKWNQQoXaHvpfFE",
       "endpoint": "https://s0.h6t4z8c3.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:37.912Z",
-      "lastOkAt": "2026-12-04T13:55:37.912Z",
+      "checkedAt": "2026-12-05T11:24:09.749Z",
+      "lastOkAt": "2026-12-05T11:24:09.749Z",
       "consecutiveFailures": 0
     },
     {
@@ -735,9 +866,21 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:38.008Z",
-      "lastOkAt": "2026-12-04T13:55:38.008Z",
+      "checkedAt": "2026-12-05T11:24:09.760Z",
+      "lastOkAt": "2026-12-05T11:24:09.760Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5D52k6RyWU6Ld8zuys8KZ2E1DfuzLVF9W8S6nxw5CvEZewN4",
+      "endpoint": "https://gpu19.miningflop.com",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:09.954Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5D5LGDTuwBDgpYTpTikk6v6xmUYrmMr5cvRHJff6Ezm1HVYP",
@@ -746,30 +889,31 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:38.152Z",
-      "lastOkAt": "2026-12-04T13:55:38.152Z",
+      "checkedAt": "2026-12-05T11:24:09.999Z",
+      "lastOkAt": "2026-12-05T11:24:09.999Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5D5ZT5DzRA8VTdgNTHq4MLgeuXRdewD3zV9CevXDAHPqS7Wm",
       "endpoint": "https://flop.84.54.185.143.sslip.io:9443",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:38.169Z",
+      "checkedAt": "2026-12-05T11:24:10.046Z",
       "lastOkAt": "2026-12-04T13:55:38.169Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5D78ESNUQV9xmzQWoLPmkiQBb4MvQjefebSBQk4Q5rZhqmQY",
       "endpoint": "https://s7.h6t4z8c3.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:38.176Z",
-      "lastOkAt": "2026-12-04T13:55:38.176Z",
+      "checkedAt": "2026-12-05T11:24:10.088Z",
+      "lastOkAt": "2026-12-05T11:24:10.088Z",
       "consecutiveFailures": 0
     },
     {
@@ -779,8 +923,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:38.421Z",
-      "lastOkAt": "2026-12-04T13:55:38.421Z",
+      "checkedAt": "2026-12-05T11:24:10.124Z",
+      "lastOkAt": "2026-12-05T11:24:10.124Z",
       "consecutiveFailures": 0
     },
     {
@@ -791,9 +935,9 @@
       "error": "info-proof HTTP 503",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:38.531Z",
+      "checkedAt": "2026-12-05T11:24:10.156Z",
       "lastOkAt": "2026-12-03T14:18:19.695Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5D8KCjKZTc1rvu8BcDudyj5eF5L6poxgQvRppxvod1m7USMz",
@@ -802,19 +946,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:38.535Z",
-      "lastOkAt": "2026-12-04T13:55:38.535Z",
+      "checkedAt": "2026-12-05T11:24:10.166Z",
+      "lastOkAt": "2026-12-05T11:24:10.166Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5D9r6vTKeX1VmuWiqiEdDknmaR8BSMcwCpvwyco2bL9teQXS",
       "endpoint": "https://m10.scfxnodes.com",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-30b-a3b-fp8",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:38.591Z",
-      "lastOkAt": "2026-12-04T13:55:38.591Z",
+      "checkedAt": "2026-12-05T11:24:10.202Z",
+      "lastOkAt": "2026-12-05T11:24:10.202Z",
       "consecutiveFailures": 0
     },
     {
@@ -822,10 +966,10 @@
       "endpoint": "https://miner8.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:38.970Z",
-      "lastOkAt": "2026-12-04T13:55:38.970Z",
+      "checkedAt": "2026-12-05T11:24:10.250Z",
+      "lastOkAt": "2026-12-05T11:24:10.250Z",
       "consecutiveFailures": 0
     },
     {
@@ -835,8 +979,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:38.990Z",
-      "lastOkAt": "2026-12-04T13:55:38.990Z",
+      "checkedAt": "2026-12-05T11:24:10.261Z",
+      "lastOkAt": "2026-12-05T11:24:10.261Z",
       "consecutiveFailures": 0
     },
     {
@@ -846,8 +990,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:39.102Z",
-      "lastOkAt": "2026-12-04T13:55:39.102Z",
+      "checkedAt": "2026-12-05T11:24:10.331Z",
+      "lastOkAt": "2026-12-05T11:24:10.331Z",
       "consecutiveFailures": 0
     },
     {
@@ -857,8 +1001,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:39.325Z",
-      "lastOkAt": "2026-12-04T13:55:39.325Z",
+      "checkedAt": "2026-12-05T11:24:10.390Z",
+      "lastOkAt": "2026-12-05T11:24:10.390Z",
       "consecutiveFailures": 0
     },
     {
@@ -868,20 +1012,32 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:39.415Z",
-      "lastOkAt": "2026-12-04T13:55:39.415Z",
+      "checkedAt": "2026-12-05T11:24:10.521Z",
+      "lastOkAt": "2026-12-05T11:24:10.521Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DChJcq5bU6vtX78WRN9Uit6jGF9rbK16DiyGeqC5PhKSu33",
       "endpoint": "https://miner11.anguschen.org",
       "source": "github-issue",
-      "status": "not-ready",
-      "model": "qwen/qwen2.5-14b-instruct",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:39.585Z",
-      "lastOkAt": "2026-12-04T13:55:39.585Z",
+      "checkedAt": "2026-12-05T11:24:10.582Z",
+      "lastOkAt": "2026-12-05T11:24:10.582Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5DD7YJqVsAP9B9THTDfoTBSRmM74b1jjpy3zxL5ZZNpKJUP4",
+      "endpoint": "https://gpu9.miningflop.com",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:10.604Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5DDK9GHFnvcVypcLQLn2YwV8JRUckmp5eCcg8dX8UdSTpmCr",
@@ -891,9 +1047,9 @@
       "error": "info-proof HTTP 503",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:39.628Z",
+      "checkedAt": "2026-12-05T11:24:10.617Z",
       "lastOkAt": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5DDLk18CYhbi4nTkbhs7gv9AmymTN6LuWmpVmGirsnBpMqHL",
@@ -903,9 +1059,9 @@
       "error": "getaddrinfo ENOTFOUND flop-miner.taila1ff49.ts.net",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:39.730Z",
+      "checkedAt": "2026-12-05T11:24:10.651Z",
       "lastOkAt": "2026-12-03T14:18:20.441Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5DDVJDD2vAUP27MM1AWWL2SmUrm2iRufbGHCRXwcSAwUft8B",
@@ -914,44 +1070,53 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:39.747Z",
-      "lastOkAt": "2026-12-04T13:55:39.747Z",
+      "checkedAt": "2026-12-05T11:24:10.682Z",
+      "lastOkAt": "2026-12-05T11:24:10.682Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DFJGM2vDaAUe5pnhdUz9wUB4kyioBQLhMtBTuHiN2ryyS4w",
       "endpoint": "https://miner4.anguschen.org",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
-      "model": "qwen/qwen2.5-7b-instruct",
+      "status": "ok",
+      "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:39.915Z",
-      "lastOkAt": "2026-12-03T14:18:20.605Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:10.690Z",
+      "lastOkAt": "2026-12-05T11:24:10.690Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5DFXhphe81gqaorybS3iKA4VTVLFqBJvrs8QeGK52NXfm9JQ",
       "endpoint": "https://ada-01.trenddddd.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:40.005Z",
-      "lastOkAt": "2026-12-04T13:55:40.005Z",
+      "checkedAt": "2026-12-05T11:24:10.724Z",
+      "lastOkAt": "2026-12-05T11:24:10.724Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DFvchocwobEYmNuWgDrAEzbZBgrDUKREfwuiQfvzNDH4mmB",
       "endpoint": "https://m13.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 503",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:40.008Z",
-      "lastOkAt": "2026-12-03T14:18:20.687Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:10.816Z",
+      "lastOkAt": "2026-12-05T11:24:10.816Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5DHYYArdYK6iG7symnWJCUojYKiMdcoBkPWnFxKJKxESbxTt",
+      "endpoint": "https://miner12.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:10.825Z",
+      "lastOkAt": "2026-12-05T11:24:10.825Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5DHiixKYqPWcLi8qpAF9fUGbAAvyR98QcegdZPWdWrwLp2QW",
@@ -960,8 +1125,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:40.020Z",
-      "lastOkAt": "2026-12-04T13:55:40.020Z",
+      "checkedAt": "2026-12-05T11:24:10.857Z",
+      "lastOkAt": "2026-12-05T11:24:10.857Z",
       "consecutiveFailures": 0
     },
     {
@@ -971,8 +1136,19 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.520",
-      "checkedAt": "2026-12-04T13:55:40.068Z",
-      "lastOkAt": "2026-12-04T13:55:40.068Z",
+      "checkedAt": "2026-12-05T11:24:11.014Z",
+      "lastOkAt": "2026-12-05T11:24:11.014Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5DLMZtB5it7s6DZRmd98ABzfY8zPx9JBAAcvCtgXTL4ttSkC",
+      "endpoint": "https://flop-miner.agentchainlab.com",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-1.7b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:11.046Z",
+      "lastOkAt": "2026-12-05T11:24:11.046Z",
       "consecutiveFailures": 0
     },
     {
@@ -982,8 +1158,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:55:40.220Z",
-      "lastOkAt": "2026-12-04T13:55:40.220Z",
+      "checkedAt": "2026-12-05T11:24:11.062Z",
+      "lastOkAt": "2026-12-05T11:24:11.062Z",
       "consecutiveFailures": 0
     },
     {
@@ -993,9 +1169,21 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:40.347Z",
-      "lastOkAt": "2026-12-04T13:55:40.347Z",
+      "checkedAt": "2026-12-05T11:24:11.063Z",
+      "lastOkAt": "2026-12-05T11:24:11.063Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5DMKL3nx6cbTEgeYp4vB1oHLeBi93QMshvmBgWJ2QZQXxEQQ",
+      "endpoint": "https://m17.euinfer.stream",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:11.069Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5DMKf8ra2HZZEEZrCqgCiJPFVcPsmAeVDdXVKQjy4bdiVhH7",
@@ -1004,8 +1192,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:40.508Z",
-      "lastOkAt": "2026-12-04T13:55:40.508Z",
+      "checkedAt": "2026-12-05T11:24:11.201Z",
+      "lastOkAt": "2026-12-05T11:24:11.201Z",
       "consecutiveFailures": 0
     },
     {
@@ -1015,8 +1203,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:40.513Z",
-      "lastOkAt": "2026-12-04T13:55:40.513Z",
+      "checkedAt": "2026-12-05T11:24:11.266Z",
+      "lastOkAt": "2026-12-05T11:24:11.266Z",
       "consecutiveFailures": 0
     },
     {
@@ -1026,9 +1214,21 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:40.549Z",
-      "lastOkAt": "2026-12-04T13:55:40.549Z",
+      "checkedAt": "2026-12-05T11:24:11.336Z",
+      "lastOkAt": "2026-12-05T11:24:11.336Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5DP5wLj8K98AshnV1ZGxdB6UhyNSWyh9evpxcWrqKHfEbTLN",
+      "endpoint": "https://neuf-08.trenddddd.com",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:11.383Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5DP8nMJK2znTUpEg2LNSaNyrXA347XiacrmDUwH7RkyxViNy",
@@ -1037,8 +1237,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:40.642Z",
-      "lastOkAt": "2026-12-04T13:55:40.642Z",
+      "checkedAt": "2026-12-05T11:24:11.418Z",
+      "lastOkAt": "2026-12-05T11:24:11.418Z",
       "consecutiveFailures": 0
     },
     {
@@ -1048,9 +1248,21 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:40.647Z",
-      "lastOkAt": "2026-12-04T13:55:40.647Z",
+      "checkedAt": "2026-12-05T11:24:11.425Z",
+      "lastOkAt": "2026-12-05T11:24:11.425Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5DS2wGkKoHnboFCNiKYMAGty7wNFXW5Y31RM3juJkxDVoD6h",
+      "endpoint": "https://miner3.139-180-221-243.sslip.io",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:11.538Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5DUjTc5jG7iaAk2FxwVHrfewX4JdLJ4VryCGb9NW97UfBhZw",
@@ -1059,31 +1271,44 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:40.691Z",
-      "lastOkAt": "2026-12-04T13:55:40.691Z",
+      "checkedAt": "2026-12-05T11:24:11.551Z",
+      "lastOkAt": "2026-12-05T11:24:11.551Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DV6yvZPMfkKs2uSZ2U568cPf5or9VydQ7X51j1v2RXHDesD",
       "endpoint": "https://flop-1.market.chip-in.exchange",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:40.704Z",
+      "checkedAt": "2026-12-05T11:24:11.636Z",
       "lastOkAt": "2026-12-04T13:55:40.704Z",
+      "consecutiveFailures": 1
+    },
+    {
+      "account": "5DVGxTrkhFHHXGvW9qrpoYVxLeEVrP5773kLSnyCGWL332AL",
+      "endpoint": "https://miner.shachopra.xyz",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-4b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:11.639Z",
+      "lastOkAt": "2026-12-05T11:24:11.639Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DXBdwW8KVSgzYMmWchWVxzr2prum1VYXtbx1K6irNdtFZzG",
       "endpoint": "https://m2.gridnode-ops.net",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "The operation was aborted due to timeout",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:40.724Z",
+      "checkedAt": "2026-12-05T11:24:11.692Z",
       "lastOkAt": "2026-12-04T13:55:40.724Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5DXEqBtRXauhQEE5PtC5XPZsjHk3evyyNwXenN4qRZsM7QTu",
@@ -1092,8 +1317,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:40.746Z",
-      "lastOkAt": "2026-12-04T13:55:40.746Z",
+      "checkedAt": "2026-12-05T11:24:11.701Z",
+      "lastOkAt": "2026-12-05T11:24:11.701Z",
       "consecutiveFailures": 0
     },
     {
@@ -1103,8 +1328,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:40.789Z",
-      "lastOkAt": "2026-12-04T13:55:40.789Z",
+      "checkedAt": "2026-12-05T11:24:11.731Z",
+      "lastOkAt": "2026-12-05T11:24:11.731Z",
       "consecutiveFailures": 0
     },
     {
@@ -1114,8 +1339,19 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:40.808Z",
-      "lastOkAt": "2026-12-04T13:55:40.808Z",
+      "checkedAt": "2026-12-05T11:24:11.746Z",
+      "lastOkAt": "2026-12-05T11:24:11.746Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5Da2G4RfWwodXzgTrNQZcPBfxYfvmrv9dXTeD7nLj9vW7iKp",
+      "endpoint": "https://antju6.5-am.fr",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:11.746Z",
+      "lastOkAt": "2026-12-05T11:24:11.746Z",
       "consecutiveFailures": 0
     },
     {
@@ -1125,8 +1361,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:40.838Z",
-      "lastOkAt": "2026-12-04T13:55:40.838Z",
+      "checkedAt": "2026-12-05T11:24:11.788Z",
+      "lastOkAt": "2026-12-05T11:24:11.788Z",
       "consecutiveFailures": 0
     },
     {
@@ -1136,8 +1372,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:40.957Z",
-      "lastOkAt": "2026-12-04T13:55:40.957Z",
+      "checkedAt": "2026-12-05T11:24:11.813Z",
+      "lastOkAt": "2026-12-05T11:24:11.813Z",
       "consecutiveFailures": 0
     },
     {
@@ -1147,8 +1383,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:41.056Z",
-      "lastOkAt": "2026-12-04T13:55:41.056Z",
+      "checkedAt": "2026-12-05T11:24:11.905Z",
+      "lastOkAt": "2026-12-05T11:24:11.905Z",
       "consecutiveFailures": 0
     },
     {
@@ -1158,8 +1394,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:41.057Z",
-      "lastOkAt": "2026-12-04T13:55:41.057Z",
+      "checkedAt": "2026-12-05T11:24:12.068Z",
+      "lastOkAt": "2026-12-05T11:24:12.068Z",
       "consecutiveFailures": 0
     },
     {
@@ -1169,8 +1405,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:41.185Z",
-      "lastOkAt": "2026-12-04T13:55:41.185Z",
+      "checkedAt": "2026-12-05T11:24:12.089Z",
+      "lastOkAt": "2026-12-05T11:24:12.089Z",
       "consecutiveFailures": 0
     },
     {
@@ -1180,8 +1416,8 @@
       "status": "ok",
       "model": "qwen/qwen2.5-coder-7b-instruct",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:41.228Z",
-      "lastOkAt": "2026-12-04T13:55:41.228Z",
+      "checkedAt": "2026-12-05T11:24:12.182Z",
+      "lastOkAt": "2026-12-05T11:24:12.182Z",
       "consecutiveFailures": 0
     },
     {
@@ -1191,20 +1427,21 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:41.276Z",
-      "lastOkAt": "2026-12-04T13:55:41.276Z",
+      "checkedAt": "2026-12-05T11:24:12.205Z",
+      "lastOkAt": "2026-12-05T11:24:12.205Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DhduNk6AjMhqEgqz6oy5HhYJyntMZvMm9zSVbbaqyFePivT",
       "endpoint": "https://ebooks-tend-contemporary-eye.trycloudflare.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "getaddrinfo ENOTFOUND ebooks-tend-contemporary-eye.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:41.301Z",
+      "checkedAt": "2026-12-05T11:24:12.345Z",
       "lastOkAt": "2026-12-04T13:55:41.301Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5Di4U8NFwHajaY1bJs9m2hwGQDtPxp46DjTomfWL2xEux852",
@@ -1213,32 +1450,32 @@
       "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:41.340Z",
-      "lastOkAt": "2026-12-04T13:55:41.340Z",
+      "checkedAt": "2026-12-05T11:24:12.355Z",
+      "lastOkAt": "2026-12-05T11:24:12.355Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DjvwzULeqMSG1bKsdnEyUC9T12BUD5mUcGyjRLUW2KHccPA",
       "endpoint": "https://leads-valves-armstrong-teddy.trycloudflare.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "getaddrinfo ENOTFOUND leads-valves-armstrong-teddy.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:41.464Z",
+      "checkedAt": "2026-12-05T11:24:12.365Z",
       "lastOkAt": "2026-12-04T13:55:41.464Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5Dk2Lu4gaHmArPKdcKUmUaKT7jF6jEgR11giW56PYCJLGPoM",
       "endpoint": "https://m13.flopmesh.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:41.582Z",
-      "lastOkAt": "2026-12-03T14:18:22.642Z",
-      "consecutiveFailures": 1
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:12.375Z",
+      "lastOkAt": "2026-12-05T11:24:12.375Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5Dk46tPDywAwydZ7N2nUcsNFAnmZV7WJnR6N15uNvUZmxJ9q",
@@ -1247,8 +1484,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:41.637Z",
-      "lastOkAt": "2026-12-04T13:55:41.637Z",
+      "checkedAt": "2026-12-05T11:24:12.395Z",
+      "lastOkAt": "2026-12-05T11:24:12.395Z",
       "consecutiveFailures": 0
     },
     {
@@ -1258,8 +1495,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:41.816Z",
-      "lastOkAt": "2026-12-04T13:55:41.816Z",
+      "checkedAt": "2026-12-05T11:24:12.438Z",
+      "lastOkAt": "2026-12-05T11:24:12.438Z",
       "consecutiveFailures": 0
     },
     {
@@ -1269,19 +1506,19 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:41.908Z",
-      "lastOkAt": "2026-12-04T13:55:41.908Z",
+      "checkedAt": "2026-12-05T11:24:12.438Z",
+      "lastOkAt": "2026-12-05T11:24:12.438Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DoYDHw4RsbscJFQiu8gbaGKPtpkDXgz2mRWwVs2urGqFXuD",
       "endpoint": "https://m14.flopmesh.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:41.959Z",
-      "lastOkAt": "2026-12-04T13:55:41.959Z",
+      "checkedAt": "2026-12-05T11:24:12.462Z",
+      "lastOkAt": "2026-12-05T11:24:12.462Z",
       "consecutiveFailures": 0
     },
     {
@@ -1291,20 +1528,21 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:41.962Z",
-      "lastOkAt": "2026-12-04T13:55:41.962Z",
+      "checkedAt": "2026-12-05T11:24:12.514Z",
+      "lastOkAt": "2026-12-05T11:24:12.514Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy",
       "endpoint": "https://45-76-177-85.sslip.io",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.199Z",
+      "checkedAt": "2026-12-05T11:24:12.635Z",
       "lastOkAt": "2026-12-04T13:55:42.199Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5DtQTVmhWTueXAN9GjenbKXEgQp2sdFuLUaSHuCCupJZQeGn",
@@ -1313,8 +1551,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:42.219Z",
-      "lastOkAt": "2026-12-04T13:55:42.219Z",
+      "checkedAt": "2026-12-05T11:24:12.732Z",
+      "lastOkAt": "2026-12-05T11:24:12.732Z",
       "consecutiveFailures": 0
     },
     {
@@ -1325,9 +1563,9 @@
       "error": "getaddrinfo ENOTFOUND financing-local-asn-barrel.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.226Z",
+      "checkedAt": "2026-12-05T11:24:12.796Z",
       "lastOkAt": "2026-12-03T14:18:22.799Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5DtrqJkY7rQtvoMb9DhaYK7FMsQQua95L4MnTLgpofVSrinX",
@@ -1337,9 +1575,9 @@
       "error": "info-proof HTTP 503",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:42.269Z",
+      "checkedAt": "2026-12-05T11:24:12.803Z",
       "lastOkAt": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5DvGRrg2k1AZXikpAkWamfMevJtWbU4tEuDbKgoNeBL8CPEy",
@@ -1348,8 +1586,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:42.307Z",
-      "lastOkAt": "2026-12-04T13:55:42.307Z",
+      "checkedAt": "2026-12-05T11:24:12.805Z",
+      "lastOkAt": "2026-12-05T11:24:12.805Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5DvLc9KPyKpGxdtS5jTCLZbNKWCRNwTpL5tgJhd3Lh4uXFSj",
+      "endpoint": "https://rosielabs.xyz:8443",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:12.885Z",
+      "lastOkAt": "2026-12-05T11:24:12.885Z",
       "consecutiveFailures": 0
     },
     {
@@ -1359,8 +1608,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:42.307Z",
-      "lastOkAt": "2026-12-04T13:55:42.307Z",
+      "checkedAt": "2026-12-05T11:24:13.139Z",
+      "lastOkAt": "2026-12-05T11:24:13.139Z",
       "consecutiveFailures": 0
     },
     {
@@ -1370,8 +1619,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:42.311Z",
-      "lastOkAt": "2026-12-04T13:55:42.311Z",
+      "checkedAt": "2026-12-05T11:24:13.184Z",
+      "lastOkAt": "2026-12-05T11:24:13.184Z",
       "consecutiveFailures": 0
     },
     {
@@ -1381,8 +1630,19 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:42.326Z",
-      "lastOkAt": "2026-12-04T13:55:42.326Z",
+      "checkedAt": "2026-12-05T11:24:13.211Z",
+      "lastOkAt": "2026-12-05T11:24:13.211Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5DwPABXsCZXCaHHfSH7NTeffPh6Dp58shztkhuYmoMHGsZSR",
+      "endpoint": "https://miner23.95-216-35-23.sslip.io",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:13.230Z",
+      "lastOkAt": "2026-12-05T11:24:13.230Z",
       "consecutiveFailures": 0
     },
     {
@@ -1392,43 +1652,55 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.517Z",
-      "lastOkAt": "2026-12-04T13:55:42.517Z",
+      "checkedAt": "2026-12-05T11:24:13.303Z",
+      "lastOkAt": "2026-12-05T11:24:13.303Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5DySPpnhGjgVQakwreKxqmsQL4grFK5aThnE5Dr6U7fc7kE7",
       "endpoint": "https://flop-ogy.sytes.net",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "getaddrinfo ENOTFOUND flop-ogy.sytes.net",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:42.581Z",
+      "checkedAt": "2026-12-05T11:24:13.540Z",
       "lastOkAt": "2026-12-04T13:55:42.581Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5DykR66LTabd1mZP1pAd5vwcW6Kn9ejWNpYYNKJSAttGiQiL",
       "endpoint": "https://m1.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.614Z",
+      "checkedAt": "2026-12-05T11:24:13.589Z",
       "lastOkAt": "2026-12-04T13:55:42.614Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5DynedNnc9nch8jWybqbThGDEpd3TgBhGzvnmyTGYeoXK6zq",
       "endpoint": "https://m11.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 503",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.658Z",
-      "lastOkAt": "2026-12-03T14:18:23.214Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:13.593Z",
+      "lastOkAt": "2026-12-05T11:24:13.593Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5DysR5oN28hEnrhM39spRnYp6FoDuGxXnmNTuEThV2UZhx1z",
+      "endpoint": "https://m20.euinfer.stream",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-4b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:13.617Z",
+      "lastOkAt": "2026-12-05T11:24:13.617Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5E1WGpfPiM7QeUo1cmxpDxk9HeppXC16cQaExMgbxxkMaxU7",
@@ -1438,9 +1710,9 @@
       "error": "getaddrinfo ENOTFOUND warrant-waters-charged-pour.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.679Z",
+      "checkedAt": "2026-12-05T11:24:13.623Z",
       "lastOkAt": "2026-12-03T14:18:23.220Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5E48ULbqxts6RSDge3mHyvk9SUDzk7w76GR9gCxvLfasNzfw",
@@ -1448,9 +1720,9 @@
       "source": "github-issue",
       "status": "ok",
       "model": "qwen/qwen3-14b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.689Z",
-      "lastOkAt": "2026-12-04T13:55:42.689Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:13.669Z",
+      "lastOkAt": "2026-12-05T11:24:13.669Z",
       "consecutiveFailures": 0
     },
     {
@@ -1458,10 +1730,10 @@
       "endpoint": "https://miner5.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.700Z",
-      "lastOkAt": "2026-12-04T13:55:42.700Z",
+      "checkedAt": "2026-12-05T11:24:13.726Z",
+      "lastOkAt": "2026-12-05T11:24:13.726Z",
       "consecutiveFailures": 0
     },
     {
@@ -1472,19 +1744,19 @@
       "error": "getaddrinfo ENOTFOUND season-texture-hills-per.trycloudflare.com",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.875Z",
+      "checkedAt": "2026-12-05T11:24:13.726Z",
       "lastOkAt": "2026-12-03T14:18:23.457Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5E4ZJeXuv8YMjd36cgKueuFR8vdoKWKSHAhdMtSGuKT1Cr6G",
       "endpoint": "https://old3n-flop.duckdns.org",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen2.5-coder-7b-instruct",
-      "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:42.884Z",
-      "lastOkAt": "2026-12-04T13:55:42.884Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:13.738Z",
+      "lastOkAt": "2026-12-05T11:24:13.738Z",
       "consecutiveFailures": 0
     },
     {
@@ -1494,8 +1766,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.893Z",
-      "lastOkAt": "2026-12-04T13:55:42.893Z",
+      "checkedAt": "2026-12-05T11:24:13.742Z",
+      "lastOkAt": "2026-12-05T11:24:13.742Z",
       "consecutiveFailures": 0
     },
     {
@@ -1505,8 +1777,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:42.955Z",
-      "lastOkAt": "2026-12-04T13:55:42.955Z",
+      "checkedAt": "2026-12-05T11:24:13.901Z",
+      "lastOkAt": "2026-12-05T11:24:13.901Z",
       "consecutiveFailures": 0
     },
     {
@@ -1516,8 +1788,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:42.982Z",
-      "lastOkAt": "2026-12-04T13:55:42.982Z",
+      "checkedAt": "2026-12-05T11:24:13.928Z",
+      "lastOkAt": "2026-12-05T11:24:13.928Z",
       "consecutiveFailures": 0
     },
     {
@@ -1525,10 +1797,10 @@
       "endpoint": "https://antju2.5-am.fr",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:43.008Z",
-      "lastOkAt": "2026-12-04T13:55:43.008Z",
+      "checkedAt": "2026-12-05T11:24:13.944Z",
+      "lastOkAt": "2026-12-05T11:24:13.944Z",
       "consecutiveFailures": 0
     },
     {
@@ -1539,9 +1811,20 @@
       "error": "fetch failed",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:43.011Z",
+      "checkedAt": "2026-12-05T11:24:14.139Z",
       "lastOkAt": "2026-12-03T14:18:23.813Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
+    },
+    {
+      "account": "5E7wPZ2ruU2mpaSTLSEgD57AsLJehYfxsxaXAZ6B5rpZDpXr",
+      "endpoint": "https://miner16.anguschen.org:8443",
+      "source": "scan",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:14.276Z",
+      "lastOkAt": "2026-12-05T11:24:14.276Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5E9jQB2gRdaxVQR9ahGYoiayxGBKyDooHncfkfZV2fZe8sdD",
@@ -1550,8 +1833,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:43.035Z",
-      "lastOkAt": "2026-12-04T13:55:43.035Z",
+      "checkedAt": "2026-12-05T11:24:14.281Z",
+      "lastOkAt": "2026-12-05T11:24:14.281Z",
       "consecutiveFailures": 0
     },
     {
@@ -1561,8 +1844,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.599",
-      "checkedAt": "2026-12-04T13:55:43.041Z",
-      "lastOkAt": "2026-12-04T13:55:43.041Z",
+      "checkedAt": "2026-12-05T11:24:14.357Z",
+      "lastOkAt": "2026-12-05T11:24:14.357Z",
       "consecutiveFailures": 0
     },
     {
@@ -1572,8 +1855,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:43.131Z",
-      "lastOkAt": "2026-12-04T13:55:43.131Z",
+      "checkedAt": "2026-12-05T11:24:14.441Z",
+      "lastOkAt": "2026-12-05T11:24:14.441Z",
       "consecutiveFailures": 0
     },
     {
@@ -1581,10 +1864,10 @@
       "endpoint": "https://miner10.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:43.148Z",
-      "lastOkAt": "2026-12-04T13:55:43.148Z",
+      "checkedAt": "2026-12-05T11:24:14.474Z",
+      "lastOkAt": "2026-12-05T11:24:14.474Z",
       "consecutiveFailures": 0
     },
     {
@@ -1595,9 +1878,9 @@
       "error": "info-proof HTTP 503",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:43.282Z",
+      "checkedAt": "2026-12-05T11:24:14.521Z",
       "lastOkAt": null,
-      "consecutiveFailures": 3
+      "consecutiveFailures": 4
     },
     {
       "account": "5ECkkNHPvc3FKnXtrFw9i32X7YPRyK2GRgjWdh8r1qhppAiZ",
@@ -1607,9 +1890,9 @@
       "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:43.329Z",
+      "checkedAt": "2026-12-05T11:24:14.533Z",
       "lastOkAt": "2026-12-03T14:18:24.145Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5ED21ZHJQ5oPTMJXNNsB6d7HGb6CSibw3PB2JwGTVQacRsfL",
@@ -1618,8 +1901,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:43.355Z",
-      "lastOkAt": "2026-12-04T13:55:43.355Z",
+      "checkedAt": "2026-12-05T11:24:14.591Z",
+      "lastOkAt": "2026-12-05T11:24:14.591Z",
       "consecutiveFailures": 0
     },
     {
@@ -1629,8 +1912,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:43.445Z",
-      "lastOkAt": "2026-12-04T13:55:43.445Z",
+      "checkedAt": "2026-12-05T11:24:14.727Z",
+      "lastOkAt": "2026-12-05T11:24:14.727Z",
       "consecutiveFailures": 0
     },
     {
@@ -1640,19 +1923,19 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:43.619Z",
-      "lastOkAt": "2026-12-04T13:55:43.619Z",
+      "checkedAt": "2026-12-05T11:24:14.922Z",
+      "lastOkAt": "2026-12-05T11:24:14.922Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5EF4pVjyGAxeKqQNs4Ht6JqsvkRtrafpejdYvT3ozZ33U9et",
       "endpoint": "https://neuf-05.trenddddd.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:43.632Z",
-      "lastOkAt": "2026-12-04T13:55:43.632Z",
+      "checkedAt": "2026-12-05T11:24:14.968Z",
+      "lastOkAt": "2026-12-05T11:24:14.968Z",
       "consecutiveFailures": 0
     },
     {
@@ -1662,8 +1945,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:43.697Z",
-      "lastOkAt": "2026-12-04T13:55:43.697Z",
+      "checkedAt": "2026-12-05T11:24:15.055Z",
+      "lastOkAt": "2026-12-05T11:24:15.055Z",
       "consecutiveFailures": 0
     },
     {
@@ -1673,8 +1956,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:43.709Z",
-      "lastOkAt": "2026-12-04T13:55:43.709Z",
+      "checkedAt": "2026-12-05T11:24:15.080Z",
+      "lastOkAt": "2026-12-05T11:24:15.080Z",
       "consecutiveFailures": 0
     },
     {
@@ -1684,8 +1967,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:43.826Z",
-      "lastOkAt": "2026-12-04T13:55:43.826Z",
+      "checkedAt": "2026-12-05T11:24:15.121Z",
+      "lastOkAt": "2026-12-05T11:24:15.121Z",
       "consecutiveFailures": 0
     },
     {
@@ -1695,8 +1978,8 @@
       "status": "ok",
       "model": "qwen/qwen2.5-7b-instruct",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:43.840Z",
-      "lastOkAt": "2026-12-04T13:55:43.840Z",
+      "checkedAt": "2026-12-05T11:24:15.145Z",
+      "lastOkAt": "2026-12-05T11:24:15.145Z",
       "consecutiveFailures": 0
     },
     {
@@ -1706,8 +1989,19 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:44.037Z",
-      "lastOkAt": "2026-12-04T13:55:44.037Z",
+      "checkedAt": "2026-12-05T11:24:15.291Z",
+      "lastOkAt": "2026-12-05T11:24:15.291Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5ELExwcBf15VdmdKR3e84jU8P3HxTugpaJ4nUDwBjkGEfJRn",
+      "endpoint": "https://miner02.omoide33.com",
+      "source": "github-issue",
+      "status": "not-ready",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:15.380Z",
+      "lastOkAt": "2026-12-05T11:24:15.380Z",
       "consecutiveFailures": 0
     },
     {
@@ -1715,10 +2009,10 @@
       "endpoint": "https://miner4.flopturnriver.dev",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-8b",
+      "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:44.078Z",
-      "lastOkAt": "2026-12-04T13:55:44.078Z",
+      "checkedAt": "2026-12-05T11:24:15.498Z",
+      "lastOkAt": "2026-12-05T11:24:15.498Z",
       "consecutiveFailures": 0
     },
     {
@@ -1728,20 +2022,21 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:44.110Z",
-      "lastOkAt": "2026-12-04T13:55:44.110Z",
+      "checkedAt": "2026-12-05T11:24:15.510Z",
+      "lastOkAt": "2026-12-05T11:24:15.510Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5EM5wTBDVPJGLni2o2eSk1hssdsmFoXjjGSYJJ9cWJ5xNZFS",
       "endpoint": "https://miner5.139-180-221-243.sslip.io",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:44.269Z",
+      "checkedAt": "2026-12-05T11:24:15.557Z",
       "lastOkAt": "2026-12-04T13:55:44.269Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5ENXJTDmus1rxo5G6zryJ3jQUb5JNJJKmJ3rRvy6Y7Sk1T9M",
@@ -1750,8 +2045,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:44.303Z",
-      "lastOkAt": "2026-12-04T13:55:44.303Z",
+      "checkedAt": "2026-12-05T11:24:15.804Z",
+      "lastOkAt": "2026-12-05T11:24:15.804Z",
       "consecutiveFailures": 0
     },
     {
@@ -1761,31 +2056,30 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:44.373Z",
-      "lastOkAt": "2026-12-04T13:55:44.373Z",
+      "checkedAt": "2026-12-05T11:24:15.884Z",
+      "lastOkAt": "2026-12-05T11:24:15.884Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5ENdohhjj8DsXoDKWzNjxV2yXEYpqPgnRHisfUdUvKDv6vDQ",
       "endpoint": "https://m5.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 503",
-      "model": null,
-      "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:44.409Z",
-      "lastOkAt": null,
-      "consecutiveFailures": 1
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:15.938Z",
+      "lastOkAt": "2026-12-05T11:24:15.938Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5EPGrMsXQzgYKj54HGrvCmzsNbdhUEX3xs9PxqM3UzoP7wsg",
       "endpoint": "https://209-135-147-166.nip.io",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:44.620Z",
-      "lastOkAt": "2026-12-04T13:55:44.620Z",
+      "checkedAt": "2026-12-05T11:24:16.041Z",
+      "lastOkAt": "2026-12-05T11:24:16.041Z",
       "consecutiveFailures": 0
     },
     {
@@ -1795,19 +2089,19 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:44.688Z",
-      "lastOkAt": "2026-12-04T13:55:44.688Z",
+      "checkedAt": "2026-12-05T11:24:16.065Z",
+      "lastOkAt": "2026-12-05T11:24:16.065Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5ER5Y8xtEgUJvn5qHbvcQoUKq6czEYKEd1hjxGYiKCUK1knu",
       "endpoint": "https://miner2.sissokocheick.win",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:44.698Z",
-      "lastOkAt": "2026-12-04T13:55:44.698Z",
+      "checkedAt": "2026-12-05T11:24:16.291Z",
+      "lastOkAt": "2026-12-05T11:24:16.291Z",
       "consecutiveFailures": 0
     },
     {
@@ -1817,8 +2111,30 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:55:44.759Z",
-      "lastOkAt": "2026-12-04T13:55:44.759Z",
+      "checkedAt": "2026-12-05T11:24:16.356Z",
+      "lastOkAt": "2026-12-05T11:24:16.356Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5ERQeAhwBTq134xFcv7rizfUQyNQGrKRRJ9M247knGccYbRE",
+      "endpoint": "https://3qluykcj6m18a.clorecloud.net",
+      "source": "github-issue",
+      "status": "not-ready",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:16.402Z",
+      "lastOkAt": "2026-12-05T11:24:16.402Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5ERownHuFSf1zrbn8EueVUxuYuXeEqvCK1iwadDeGbD4iNPk",
+      "endpoint": "https://miner1.passingthrough.studio",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:16.417Z",
+      "lastOkAt": "2026-12-05T11:24:16.417Z",
       "consecutiveFailures": 0
     },
     {
@@ -1828,8 +2144,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:44.825Z",
-      "lastOkAt": "2026-12-04T13:55:44.825Z",
+      "checkedAt": "2026-12-05T11:24:16.417Z",
+      "lastOkAt": "2026-12-05T11:24:16.417Z",
       "consecutiveFailures": 0
     },
     {
@@ -1839,8 +2155,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:44.931Z",
-      "lastOkAt": "2026-12-04T13:55:44.931Z",
+      "checkedAt": "2026-12-05T11:24:16.538Z",
+      "lastOkAt": "2026-12-05T11:24:16.538Z",
       "consecutiveFailures": 0
     },
     {
@@ -1850,8 +2166,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:45.024Z",
-      "lastOkAt": "2026-12-04T13:55:45.024Z",
+      "checkedAt": "2026-12-05T11:24:16.541Z",
+      "lastOkAt": "2026-12-05T11:24:16.541Z",
       "consecutiveFailures": 0
     },
     {
@@ -1861,8 +2177,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:45.122Z",
-      "lastOkAt": "2026-12-04T13:55:45.122Z",
+      "checkedAt": "2026-12-05T11:24:16.549Z",
+      "lastOkAt": "2026-12-05T11:24:16.549Z",
       "consecutiveFailures": 0
     },
     {
@@ -1872,8 +2188,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:45.140Z",
-      "lastOkAt": "2026-12-04T13:55:45.140Z",
+      "checkedAt": "2026-12-05T11:24:16.594Z",
+      "lastOkAt": "2026-12-05T11:24:16.594Z",
       "consecutiveFailures": 0
     },
     {
@@ -1883,8 +2199,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:45.192Z",
-      "lastOkAt": "2026-12-04T13:55:45.192Z",
+      "checkedAt": "2026-12-05T11:24:16.854Z",
+      "lastOkAt": "2026-12-05T11:24:16.854Z",
       "consecutiveFailures": 0
     },
     {
@@ -1894,8 +2210,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:45.312Z",
-      "lastOkAt": "2026-12-04T13:55:45.312Z",
+      "checkedAt": "2026-12-05T11:24:16.857Z",
+      "lastOkAt": "2026-12-05T11:24:16.857Z",
       "consecutiveFailures": 0
     },
     {
@@ -1905,21 +2221,31 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:45.338Z",
-      "lastOkAt": "2026-12-04T13:55:45.338Z",
+      "checkedAt": "2026-12-05T11:24:16.948Z",
+      "lastOkAt": "2026-12-05T11:24:16.948Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5EZiha9jeRG6TPAEEbnDLW71m6tCqs9TVKwAUE6jidhncK4c",
       "endpoint": "https://miner.47.254.17.214.sslip.io",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 502",
+      "status": "ok",
       "model": "qwen/qwen3-1.7b",
-      "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:45.389Z",
-      "lastOkAt": "2026-12-03T14:18:25.700Z",
-      "consecutiveFailures": 1
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:17.018Z",
+      "lastOkAt": "2026-12-05T11:24:17.018Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5EaELrcKsSLRywjLmwCJ9ypVridoXU1YGywm1ppH198VdbwQ",
+      "endpoint": "https://trace-scratch-tell-benjamin.trycloudflare.com",
+      "source": "github-issue",
+      "status": "not-ready",
+      "model": "qwen/qwen3-4b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:17.024Z",
+      "lastOkAt": "2026-12-05T11:24:17.024Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5EboaiQZtiyqnK4XpLJ2dFcRv4Nm7RD5PpXdwSmthogZEgMi",
@@ -1928,8 +2254,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:45.418Z",
-      "lastOkAt": "2026-12-04T13:55:45.418Z",
+      "checkedAt": "2026-12-05T11:24:17.063Z",
+      "lastOkAt": "2026-12-05T11:24:17.063Z",
       "consecutiveFailures": 0
     },
     {
@@ -1939,8 +2265,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:45.546Z",
-      "lastOkAt": "2026-12-04T13:55:45.546Z",
+      "checkedAt": "2026-12-05T11:24:17.262Z",
+      "lastOkAt": "2026-12-05T11:24:17.262Z",
       "consecutiveFailures": 0
     },
     {
@@ -1950,8 +2276,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:45.563Z",
-      "lastOkAt": "2026-12-04T13:55:45.563Z",
+      "checkedAt": "2026-12-05T11:24:17.408Z",
+      "lastOkAt": "2026-12-05T11:24:17.408Z",
       "consecutiveFailures": 0
     },
     {
@@ -1961,8 +2287,19 @@
       "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:45.610Z",
-      "lastOkAt": "2026-12-04T13:55:45.610Z",
+      "checkedAt": "2026-12-05T11:24:17.463Z",
+      "lastOkAt": "2026-12-05T11:24:17.463Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5EektoeCEGfY29X8opcBEY2uCNMhqBXB1TqfnPTos1Sykjwb",
+      "endpoint": "https://miner17.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:17.622Z",
+      "lastOkAt": "2026-12-05T11:24:17.622Z",
       "consecutiveFailures": 0
     },
     {
@@ -1972,8 +2309,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:45.610Z",
-      "lastOkAt": "2026-12-04T13:55:45.610Z",
+      "checkedAt": "2026-12-05T11:24:17.828Z",
+      "lastOkAt": "2026-12-05T11:24:17.828Z",
       "consecutiveFailures": 0
     },
     {
@@ -1983,8 +2320,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:45.630Z",
-      "lastOkAt": "2026-12-04T13:55:45.630Z",
+      "checkedAt": "2026-12-05T11:24:17.834Z",
+      "lastOkAt": "2026-12-05T11:24:17.834Z",
       "consecutiveFailures": 0
     },
     {
@@ -1994,8 +2331,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:45.687Z",
-      "lastOkAt": "2026-12-04T13:55:45.687Z",
+      "checkedAt": "2026-12-05T11:24:17.841Z",
+      "lastOkAt": "2026-12-05T11:24:17.841Z",
       "consecutiveFailures": 0
     },
     {
@@ -2005,8 +2342,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:45.742Z",
-      "lastOkAt": "2026-12-04T13:55:45.742Z",
+      "checkedAt": "2026-12-05T11:24:17.857Z",
+      "lastOkAt": "2026-12-05T11:24:17.857Z",
       "consecutiveFailures": 0
     },
     {
@@ -2016,8 +2353,19 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:45.801Z",
-      "lastOkAt": "2026-12-04T13:55:45.801Z",
+      "checkedAt": "2026-12-05T11:24:17.878Z",
+      "lastOkAt": "2026-12-05T11:24:17.878Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5Ei6i5xHrCGLbLTPzf9LEswa4F4k5WucfBo3kPDWkgsYa9rf",
+      "endpoint": "https://miner15.anguschen.org",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:18.324Z",
+      "lastOkAt": "2026-12-05T11:24:18.324Z",
       "consecutiveFailures": 0
     },
     {
@@ -2025,10 +2373,10 @@
       "endpoint": "https://miner3.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen2.5-14b-instruct",
+      "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:45.922Z",
-      "lastOkAt": "2026-12-04T13:55:45.922Z",
+      "checkedAt": "2026-12-05T11:24:18.402Z",
+      "lastOkAt": "2026-12-05T11:24:18.402Z",
       "consecutiveFailures": 0
     },
     {
@@ -2038,8 +2386,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:45.997Z",
-      "lastOkAt": "2026-12-04T13:55:45.997Z",
+      "checkedAt": "2026-12-05T11:24:18.443Z",
+      "lastOkAt": "2026-12-05T11:24:18.443Z",
       "consecutiveFailures": 0
     },
     {
@@ -2050,9 +2398,9 @@
       "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:45.997Z",
+      "checkedAt": "2026-12-05T11:24:18.539Z",
       "lastOkAt": "2026-12-03T14:18:26.081Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5EnNUwGAK5oQtJMec39tQ4X2JhRNPXzi2tEr9VW257Jr5Pqb",
@@ -2061,8 +2409,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:46.070Z",
-      "lastOkAt": "2026-12-04T13:55:46.070Z",
+      "checkedAt": "2026-12-05T11:24:18.566Z",
+      "lastOkAt": "2026-12-05T11:24:18.566Z",
       "consecutiveFailures": 0
     },
     {
@@ -2072,8 +2420,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:46.149Z",
-      "lastOkAt": "2026-12-04T13:55:46.149Z",
+      "checkedAt": "2026-12-05T11:24:18.752Z",
+      "lastOkAt": "2026-12-05T11:24:18.752Z",
       "consecutiveFailures": 0
     },
     {
@@ -2083,8 +2431,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:46.185Z",
-      "lastOkAt": "2026-12-04T13:55:46.185Z",
+      "checkedAt": "2026-12-05T11:24:18.788Z",
+      "lastOkAt": "2026-12-05T11:24:18.788Z",
       "consecutiveFailures": 0
     },
     {
@@ -2094,8 +2442,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:46.325Z",
-      "lastOkAt": "2026-12-04T13:55:46.325Z",
+      "checkedAt": "2026-12-05T11:24:19.144Z",
+      "lastOkAt": "2026-12-05T11:24:19.144Z",
       "consecutiveFailures": 0
     },
     {
@@ -2103,12 +2451,12 @@
       "endpoint": "https://m01.agent66.xyz",
       "source": "github-issue",
       "status": "error",
-      "error": "endpoint serves account 5C7x9diUDCE16yibdTZD4zmqhhyiQGX2i5LED2UTbEJ6WZ6b, not 5EpiHrgEZYCFMKSg7TFFh2pM57bagKFDBoUa4L3UTQWZFtVt",
+      "error": "The operation was aborted due to timeout",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:46.389Z",
+      "checkedAt": "2026-12-05T11:24:19.268Z",
       "lastOkAt": "2026-12-03T14:18:26.277Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5EpzE3AKhuHjQ1oLhmpt9PfoZLy738DeBfKMb4yhyvmDYaan",
@@ -2117,8 +2465,8 @@
       "status": "not-ready",
       "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:46.452Z",
-      "lastOkAt": "2026-12-04T13:55:46.452Z",
+      "checkedAt": "2026-12-05T11:24:19.269Z",
+      "lastOkAt": "2026-12-05T11:24:19.269Z",
       "consecutiveFailures": 0
     },
     {
@@ -2128,32 +2476,31 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:46.558Z",
-      "lastOkAt": "2026-12-04T13:55:46.558Z",
+      "checkedAt": "2026-12-05T11:24:19.349Z",
+      "lastOkAt": "2026-12-05T11:24:19.349Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5EqwuRXMuR29nxHTsRxUKoXFBz8T49s9rYnkQr6FbyriBhW6",
       "endpoint": "https://ubuntu-server.tail2fc740.ts.net:8443",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:46.587Z",
-      "lastOkAt": "2026-12-04T13:55:46.587Z",
+      "checkedAt": "2026-12-05T11:24:19.574Z",
+      "lastOkAt": "2026-12-05T11:24:19.574Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5EshGq5g9Aoo4yUC9ipBBHUsXasZGXwywsbgS4NJMLo2fqnK",
       "endpoint": "https://antju3.5-am.fr",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
-      "model": null,
-      "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:46.768Z",
-      "lastOkAt": null,
-      "consecutiveFailures": 1
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:19.741Z",
+      "lastOkAt": "2026-12-05T11:24:19.741Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5Euw9SJ2a6B3LL7mFq1KyxfpdvYu6an6AvaXfJLbZ1mUUVfG",
@@ -2162,8 +2509,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:46.768Z",
-      "lastOkAt": "2026-12-04T13:55:46.768Z",
+      "checkedAt": "2026-12-05T11:24:19.840Z",
+      "lastOkAt": "2026-12-05T11:24:19.840Z",
       "consecutiveFailures": 0
     },
     {
@@ -2173,8 +2520,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:46.930Z",
-      "lastOkAt": "2026-12-04T13:55:46.930Z",
+      "checkedAt": "2026-12-05T11:24:19.929Z",
+      "lastOkAt": "2026-12-05T11:24:19.929Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5EvNxuHivmFmN9wvCN59jisiSbyXpX6tXbQDBhUPSUVtyXMe",
+      "endpoint": "https://m20.gpupark.xyz",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-4b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:20.224Z",
+      "lastOkAt": "2026-12-05T11:24:20.224Z",
       "consecutiveFailures": 0
     },
     {
@@ -2184,19 +2542,19 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:46.954Z",
-      "lastOkAt": "2026-12-04T13:55:46.954Z",
+      "checkedAt": "2026-12-05T11:24:20.264Z",
+      "lastOkAt": "2026-12-05T11:24:20.264Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Expp6xVz1tydNWjrJYBp9e7wWJeXsGZjsKjVoDgwRtFtmb2",
       "endpoint": "https://flop.0xhub.xyz",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-4b",
-      "workerVersion": "0.1.590",
-      "checkedAt": "2026-12-04T13:55:46.955Z",
-      "lastOkAt": "2026-12-04T13:55:46.955Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:20.435Z",
+      "lastOkAt": "2026-12-05T11:24:20.435Z",
       "consecutiveFailures": 0
     },
     {
@@ -2204,21 +2562,21 @@
       "endpoint": "https://miner7.anguschen.org",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-1.7b",
+      "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:46.956Z",
-      "lastOkAt": "2026-12-04T13:55:46.956Z",
+      "checkedAt": "2026-12-05T11:24:20.717Z",
+      "lastOkAt": "2026-12-05T11:24:20.717Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Ey8GcgQjFvmSGoWaMyZsaLZa5to34YYtFRZgQbK6v3b4dJL",
       "endpoint": "https://m38.flopmesh.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:46.989Z",
-      "lastOkAt": "2026-12-04T13:55:46.989Z",
+      "checkedAt": "2026-12-05T11:24:20.989Z",
+      "lastOkAt": "2026-12-05T11:24:20.989Z",
       "consecutiveFailures": 0
     },
     {
@@ -2228,19 +2586,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:47.018Z",
-      "lastOkAt": "2026-12-04T13:55:47.018Z",
+      "checkedAt": "2026-12-05T11:24:21.162Z",
+      "lastOkAt": "2026-12-05T11:24:21.162Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Eyat11Hyra77gR8GL3CJ2dBbiC4VYT9kFr5S9uaPbXwTeH7",
       "endpoint": "https://m3.gpupark.xyz",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:47.062Z",
-      "lastOkAt": "2026-12-04T13:55:47.062Z",
+      "checkedAt": "2026-12-05T11:24:21.225Z",
+      "lastOkAt": "2026-12-05T11:24:21.225Z",
       "consecutiveFailures": 0
     },
     {
@@ -2250,19 +2608,19 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:47.126Z",
-      "lastOkAt": "2026-12-04T13:55:47.126Z",
+      "checkedAt": "2026-12-05T11:24:21.589Z",
+      "lastOkAt": "2026-12-05T11:24:21.589Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5F1FL5HwwCR5jP35eB728eVh4YwqgfkJWtC8dP8M6xUNatVG",
       "endpoint": "https://m32.flopmesh.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:47.223Z",
-      "lastOkAt": "2026-12-04T13:55:47.223Z",
+      "checkedAt": "2026-12-05T11:24:21.590Z",
+      "lastOkAt": "2026-12-05T11:24:21.590Z",
       "consecutiveFailures": 0
     },
     {
@@ -2272,8 +2630,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:47.343Z",
-      "lastOkAt": "2026-12-04T13:55:47.343Z",
+      "checkedAt": "2026-12-05T11:24:21.722Z",
+      "lastOkAt": "2026-12-05T11:24:21.722Z",
       "consecutiveFailures": 0
     },
     {
@@ -2284,9 +2642,9 @@
       "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.520",
-      "checkedAt": "2026-12-04T13:55:47.378Z",
+      "checkedAt": "2026-12-05T11:24:21.910Z",
       "lastOkAt": "2026-12-03T14:18:27.034Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5F1qbb8ReZNYhqLAs5HkckPNkhtQnYWh3pMdthuqEEF61Gth",
@@ -2295,8 +2653,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:47.534Z",
-      "lastOkAt": "2026-12-04T13:55:47.534Z",
+      "checkedAt": "2026-12-05T11:24:21.972Z",
+      "lastOkAt": "2026-12-05T11:24:21.972Z",
       "consecutiveFailures": 0
     },
     {
@@ -2306,8 +2664,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:47.541Z",
-      "lastOkAt": "2026-12-04T13:55:47.541Z",
+      "checkedAt": "2026-12-05T11:24:22.034Z",
+      "lastOkAt": "2026-12-05T11:24:22.034Z",
       "consecutiveFailures": 0
     },
     {
@@ -2317,8 +2675,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:47.629Z",
-      "lastOkAt": "2026-12-04T13:55:47.629Z",
+      "checkedAt": "2026-12-05T11:24:22.135Z",
+      "lastOkAt": "2026-12-05T11:24:22.135Z",
       "consecutiveFailures": 0
     },
     {
@@ -2328,8 +2686,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:47.634Z",
-      "lastOkAt": "2026-12-04T13:55:47.634Z",
+      "checkedAt": "2026-12-05T11:24:22.522Z",
+      "lastOkAt": "2026-12-05T11:24:22.522Z",
       "consecutiveFailures": 0
     },
     {
@@ -2340,9 +2698,9 @@
       "error": "info-proof HTTP 530",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:47.683Z",
+      "checkedAt": "2026-12-05T11:24:22.634Z",
       "lastOkAt": null,
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5F546uWuGeFDivhYxwSKqP6z6q2wRhH37Fmz3y5YHMyVLYBS",
@@ -2351,8 +2709,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:47.700Z",
-      "lastOkAt": "2026-12-04T13:55:47.700Z",
+      "checkedAt": "2026-12-05T11:24:22.704Z",
+      "lastOkAt": "2026-12-05T11:24:22.704Z",
       "consecutiveFailures": 0
     },
     {
@@ -2362,8 +2720,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:47.867Z",
-      "lastOkAt": "2026-12-04T13:55:47.867Z",
+      "checkedAt": "2026-12-05T11:24:23.081Z",
+      "lastOkAt": "2026-12-05T11:24:23.081Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5F9562MogNXEN8bAeGyHrVhHNsKq8Q8Ku86LPrPAPQiiggh2",
+      "endpoint": "https://gpu8.miningflop.com",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:23.096Z",
+      "lastOkAt": "2026-12-05T11:24:23.096Z",
       "consecutiveFailures": 0
     },
     {
@@ -2373,8 +2742,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:47.879Z",
-      "lastOkAt": "2026-12-04T13:55:47.879Z",
+      "checkedAt": "2026-12-05T11:24:23.191Z",
+      "lastOkAt": "2026-12-05T11:24:23.191Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5F9MZHQErZjTj9KPoPj1ppMGWhncB6RJFHoXeUjPw8d8dJ9v",
+      "endpoint": "https://m02.euinfer.stream",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:23.340Z",
+      "lastOkAt": "2026-12-05T11:24:23.340Z",
       "consecutiveFailures": 0
     },
     {
@@ -2384,8 +2764,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:47.924Z",
-      "lastOkAt": "2026-12-04T13:55:47.924Z",
+      "checkedAt": "2026-12-05T11:24:23.364Z",
+      "lastOkAt": "2026-12-05T11:24:23.364Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5FC2MkKayjzuGYGzdPmAMTKiW1wKnNFysiGhLaFdTs7r4WPY",
+      "endpoint": "https://d502-g1.thisisflop.com",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-4b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:23.432Z",
+      "lastOkAt": "2026-12-05T11:24:23.432Z",
       "consecutiveFailures": 0
     },
     {
@@ -2396,9 +2787,9 @@
       "error": "fetch failed",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:48.017Z",
+      "checkedAt": "2026-12-05T11:24:23.432Z",
       "lastOkAt": "2026-12-03T14:18:27.396Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5FCWtR2RoEmTdgbuapEoJd9bjwL6o5Sj1qSUN1c5T8twonuC",
@@ -2407,8 +2798,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:48.035Z",
-      "lastOkAt": "2026-12-04T13:55:48.035Z",
+      "checkedAt": "2026-12-05T11:24:23.439Z",
+      "lastOkAt": "2026-12-05T11:24:23.439Z",
       "consecutiveFailures": 0
     },
     {
@@ -2418,8 +2809,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:48.121Z",
-      "lastOkAt": "2026-12-04T13:55:48.121Z",
+      "checkedAt": "2026-12-05T11:24:23.449Z",
+      "lastOkAt": "2026-12-05T11:24:23.449Z",
       "consecutiveFailures": 0
     },
     {
@@ -2429,8 +2820,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:48.212Z",
-      "lastOkAt": "2026-12-04T13:55:48.212Z",
+      "checkedAt": "2026-12-05T11:24:23.469Z",
+      "lastOkAt": "2026-12-05T11:24:23.469Z",
       "consecutiveFailures": 0
     },
     {
@@ -2440,8 +2831,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:48.237Z",
-      "lastOkAt": "2026-12-04T13:55:48.237Z",
+      "checkedAt": "2026-12-05T11:24:23.469Z",
+      "lastOkAt": "2026-12-05T11:24:23.469Z",
       "consecutiveFailures": 0
     },
     {
@@ -2449,10 +2840,10 @@
       "endpoint": "https://flop-5090.tailda37cc.ts.net",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-4b",
-      "workerVersion": "0.1.520-onejob.2",
-      "checkedAt": "2026-12-04T13:55:48.276Z",
-      "lastOkAt": "2026-12-04T13:55:48.276Z",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.520",
+      "checkedAt": "2026-12-05T11:24:23.501Z",
+      "lastOkAt": "2026-12-05T11:24:23.501Z",
       "consecutiveFailures": 0
     },
     {
@@ -2462,8 +2853,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:48.326Z",
-      "lastOkAt": "2026-12-04T13:55:48.326Z",
+      "checkedAt": "2026-12-05T11:24:23.521Z",
+      "lastOkAt": "2026-12-05T11:24:23.521Z",
       "consecutiveFailures": 0
     },
     {
@@ -2473,8 +2864,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:55:48.349Z",
-      "lastOkAt": "2026-12-04T13:55:48.349Z",
+      "checkedAt": "2026-12-05T11:24:23.558Z",
+      "lastOkAt": "2026-12-05T11:24:23.558Z",
       "consecutiveFailures": 0
     },
     {
@@ -2484,30 +2875,30 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:48.409Z",
-      "lastOkAt": "2026-12-04T13:55:48.409Z",
+      "checkedAt": "2026-12-05T11:24:23.578Z",
+      "lastOkAt": "2026-12-05T11:24:23.578Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5FKdNarEEMytZJzfXFfu7d76W9DF1ataKh6NCpQLHrGyHYZr",
       "endpoint": "https://m15.flopmesh.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:48.501Z",
-      "lastOkAt": "2026-12-04T13:55:48.501Z",
+      "checkedAt": "2026-12-05T11:24:23.595Z",
+      "lastOkAt": "2026-12-05T11:24:23.595Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5FKyU5W16rnc7F6T4NQEARYphddxqghc11sCfAYeeS3kZuGb",
       "endpoint": "https://s2.h6t4z8c3.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:48.558Z",
-      "lastOkAt": "2026-12-04T13:55:48.558Z",
+      "checkedAt": "2026-12-05T11:24:23.631Z",
+      "lastOkAt": "2026-12-05T11:24:23.631Z",
       "consecutiveFailures": 0
     },
     {
@@ -2517,8 +2908,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:48.602Z",
-      "lastOkAt": "2026-12-04T13:55:48.602Z",
+      "checkedAt": "2026-12-05T11:24:23.650Z",
+      "lastOkAt": "2026-12-05T11:24:23.650Z",
       "consecutiveFailures": 0
     },
     {
@@ -2529,19 +2920,19 @@
       "error": "info-proof HTTP 530",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:48.640Z",
+      "checkedAt": "2026-12-05T11:24:23.666Z",
       "lastOkAt": "2026-12-03T14:18:28.223Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5FLUdY64MA6SCwzQrJRLJPvCDCvmMn7zj2xrJi5ixEtU4n3n",
       "endpoint": "https://m42.flopmesh.com",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:48.697Z",
-      "lastOkAt": "2026-12-04T13:55:48.697Z",
+      "checkedAt": "2026-12-05T11:24:23.702Z",
+      "lastOkAt": "2026-12-05T11:24:23.702Z",
       "consecutiveFailures": 0
     },
     {
@@ -2551,8 +2942,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:48.722Z",
-      "lastOkAt": "2026-12-04T13:55:48.722Z",
+      "checkedAt": "2026-12-05T11:24:23.777Z",
+      "lastOkAt": "2026-12-05T11:24:23.777Z",
       "consecutiveFailures": 0
     },
     {
@@ -2562,8 +2953,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:48.796Z",
-      "lastOkAt": "2026-12-04T13:55:48.796Z",
+      "checkedAt": "2026-12-05T11:24:23.866Z",
+      "lastOkAt": "2026-12-05T11:24:23.866Z",
       "consecutiveFailures": 0
     },
     {
@@ -2573,8 +2964,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:48.884Z",
-      "lastOkAt": "2026-12-04T13:55:48.884Z",
+      "checkedAt": "2026-12-05T11:24:23.909Z",
+      "lastOkAt": "2026-12-05T11:24:23.909Z",
       "consecutiveFailures": 0
     },
     {
@@ -2584,8 +2975,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:48.956Z",
-      "lastOkAt": "2026-12-04T13:55:48.956Z",
+      "checkedAt": "2026-12-05T11:24:23.980Z",
+      "lastOkAt": "2026-12-05T11:24:23.980Z",
       "consecutiveFailures": 0
     },
     {
@@ -2596,19 +2987,19 @@
       "error": "getaddrinfo ENOTFOUND screening-rank-acne-media.trycloudflare.com",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:48.994Z",
+      "checkedAt": "2026-12-05T11:24:23.980Z",
       "lastOkAt": "2026-12-03T14:18:28.367Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5FQu8YdWnqcSCxFL4r6xRC4NsjK8DAj8nqV2nbhWrvGnQcDh",
       "endpoint": "https://flop-1660s.tail9e0c39.ts.net",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:49.008Z",
-      "lastOkAt": "2026-12-04T13:55:49.008Z",
+      "checkedAt": "2026-12-05T11:24:23.989Z",
+      "lastOkAt": "2026-12-05T11:24:23.989Z",
       "consecutiveFailures": 0
     },
     {
@@ -2618,8 +3009,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:49.033Z",
-      "lastOkAt": "2026-12-04T13:55:49.033Z",
+      "checkedAt": "2026-12-05T11:24:24.031Z",
+      "lastOkAt": "2026-12-05T11:24:24.031Z",
       "consecutiveFailures": 0
     },
     {
@@ -2629,8 +3020,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:49.210Z",
-      "lastOkAt": "2026-12-04T13:55:49.210Z",
+      "checkedAt": "2026-12-05T11:24:24.147Z",
+      "lastOkAt": "2026-12-05T11:24:24.147Z",
       "consecutiveFailures": 0
     },
     {
@@ -2640,8 +3031,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:49.325Z",
-      "lastOkAt": "2026-12-04T13:55:49.325Z",
+      "checkedAt": "2026-12-05T11:24:24.305Z",
+      "lastOkAt": "2026-12-05T11:24:24.305Z",
       "consecutiveFailures": 0
     },
     {
@@ -2651,19 +3042,19 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:49.342Z",
-      "lastOkAt": "2026-12-04T13:55:49.342Z",
+      "checkedAt": "2026-12-05T11:24:24.340Z",
+      "lastOkAt": "2026-12-05T11:24:24.340Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5FWjvohLdQ8yWtDq2UUgiqqA1HLzzYH6sW95uBJ7GzPGrFoa",
       "endpoint": "https://gpu-node.tail4ed740.ts.net:8443",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:49.404Z",
-      "lastOkAt": "2026-12-04T13:55:49.404Z",
+      "checkedAt": "2026-12-05T11:24:24.347Z",
+      "lastOkAt": "2026-12-05T11:24:24.347Z",
       "consecutiveFailures": 0
     },
     {
@@ -2674,9 +3065,20 @@
       "error": "getaddrinfo ENOTFOUND basic-assembly-rainbow-adaptive.trycloudflare.com",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:49.421Z",
+      "checkedAt": "2026-12-05T11:24:24.365Z",
       "lastOkAt": "2026-12-03T14:18:28.793Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
+    },
+    {
+      "account": "5FXByG7uV9wqynhbuADUAgo4Tsda539QdojCdBMo8LRBLPDL",
+      "endpoint": "https://miner12.95-216-35-23.sslip.io",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:24.384Z",
+      "lastOkAt": "2026-12-05T11:24:24.384Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5FYqbRV5WH5gj5hh2XMFMyKrcDhrnEe5ipMGtodngvRVbG78",
@@ -2685,8 +3087,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:49.434Z",
-      "lastOkAt": "2026-12-04T13:55:49.434Z",
+      "checkedAt": "2026-12-05T11:24:24.407Z",
+      "lastOkAt": "2026-12-05T11:24:24.407Z",
       "consecutiveFailures": 0
     },
     {
@@ -2696,8 +3098,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:49.440Z",
-      "lastOkAt": "2026-12-04T13:55:49.440Z",
+      "checkedAt": "2026-12-05T11:24:24.424Z",
+      "lastOkAt": "2026-12-05T11:24:24.424Z",
       "consecutiveFailures": 0
     },
     {
@@ -2707,8 +3109,19 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:49.600Z",
-      "lastOkAt": "2026-12-04T13:55:49.600Z",
+      "checkedAt": "2026-12-05T11:24:24.476Z",
+      "lastOkAt": "2026-12-05T11:24:24.476Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5FZiU2gzmCirfjvLw2QKAYsHLWCJBMk89RVEinQxPf9PcSp4",
+      "endpoint": "https://flopmary-large.kevalin.tech",
+      "source": "scan",
+      "status": "not-ready",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.557",
+      "checkedAt": "2026-12-05T11:24:24.487Z",
+      "lastOkAt": "2026-12-05T11:24:24.487Z",
       "consecutiveFailures": 0
     },
     {
@@ -2718,20 +3131,21 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:49.889Z",
-      "lastOkAt": "2026-12-04T13:55:49.889Z",
+      "checkedAt": "2026-12-05T11:24:24.496Z",
+      "lastOkAt": "2026-12-05T11:24:24.496Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Fc8syX4Z94Q8iqQjGiPASYoDZwX9ZJynpKkvQhDBHjPpdzw",
       "endpoint": "https://flop-3090.mail-revenco.workers.dev",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "info-proof HTTP 503",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.520",
-      "checkedAt": "2026-12-04T13:55:50.167Z",
+      "checkedAt": "2026-12-05T11:24:24.542Z",
       "lastOkAt": "2026-12-04T13:55:50.167Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5FcTTpD8QP4AB7FzgLHubuhwoHZUU17z5W2YdYHeTvJsX3Bb",
@@ -2740,8 +3154,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:50.176Z",
-      "lastOkAt": "2026-12-04T13:55:50.176Z",
+      "checkedAt": "2026-12-05T11:24:24.555Z",
+      "lastOkAt": "2026-12-05T11:24:24.555Z",
       "consecutiveFailures": 0
     },
     {
@@ -2751,8 +3165,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:50.203Z",
-      "lastOkAt": "2026-12-04T13:55:50.203Z",
+      "checkedAt": "2026-12-05T11:24:24.771Z",
+      "lastOkAt": "2026-12-05T11:24:24.771Z",
       "consecutiveFailures": 0
     },
     {
@@ -2760,12 +3174,12 @@
       "endpoint": "https://m16.mn.brilliantnodes.com",
       "source": "github-issue",
       "status": "error",
-      "error": "info-proof HTTP 503",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.213Z",
+      "checkedAt": "2026-12-05T11:24:24.818Z",
       "lastOkAt": "2026-12-03T14:18:30.566Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5FedoHJpgb3vG9nfTnDjGfrM5ErNiDS2wLxssRVB3Ep65VGM",
@@ -2774,8 +3188,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.252Z",
-      "lastOkAt": "2026-12-04T13:55:50.252Z",
+      "checkedAt": "2026-12-05T11:24:24.843Z",
+      "lastOkAt": "2026-12-05T11:24:24.843Z",
       "consecutiveFailures": 0
     },
     {
@@ -2785,19 +3199,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:50.298Z",
-      "lastOkAt": "2026-12-04T13:55:50.298Z",
+      "checkedAt": "2026-12-05T11:24:25.051Z",
+      "lastOkAt": "2026-12-05T11:24:25.051Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5FeizLYNCcgLRhbVu6weyzhjASoUDdgMzAPZntNAdQWJEeXF",
       "endpoint": "https://miner.uzoopapa.com",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:50.701Z",
-      "lastOkAt": "2026-12-04T13:55:50.701Z",
+      "checkedAt": "2026-12-05T11:24:25.087Z",
+      "lastOkAt": "2026-12-05T11:24:25.087Z",
       "consecutiveFailures": 0
     },
     {
@@ -2807,8 +3221,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.731Z",
-      "lastOkAt": "2026-12-04T13:55:50.731Z",
+      "checkedAt": "2026-12-05T11:24:25.135Z",
+      "lastOkAt": "2026-12-05T11:24:25.135Z",
       "consecutiveFailures": 0
     },
     {
@@ -2818,8 +3232,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:50.756Z",
-      "lastOkAt": "2026-12-04T13:55:50.756Z",
+      "checkedAt": "2026-12-05T11:24:25.139Z",
+      "lastOkAt": "2026-12-05T11:24:25.139Z",
       "consecutiveFailures": 0
     },
     {
@@ -2829,21 +3243,20 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:50.764Z",
-      "lastOkAt": "2026-12-04T13:55:50.764Z",
+      "checkedAt": "2026-12-05T11:24:25.140Z",
+      "lastOkAt": "2026-12-05T11:24:25.140Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5FhF6HTaijEdCw2sMHNbxbnLy6Ztt78UwLXyv4Tc3WjJ8GnU",
       "endpoint": "https://m24.flopmesh.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.792Z",
-      "lastOkAt": "2026-12-03T14:18:31.207Z",
-      "consecutiveFailures": 1
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:25.164Z",
+      "lastOkAt": "2026-12-05T11:24:25.164Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5FhWcieMmxQTPShrMwvirtjgDzYL8KSYg9bfimcgZG17RPkp",
@@ -2852,8 +3265,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.832Z",
-      "lastOkAt": "2026-12-04T13:55:50.832Z",
+      "checkedAt": "2026-12-05T11:24:25.182Z",
+      "lastOkAt": "2026-12-05T11:24:25.182Z",
       "consecutiveFailures": 0
     },
     {
@@ -2863,8 +3276,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.920Z",
-      "lastOkAt": "2026-12-04T13:55:50.920Z",
+      "checkedAt": "2026-12-05T11:24:25.232Z",
+      "lastOkAt": "2026-12-05T11:24:25.232Z",
       "consecutiveFailures": 0
     },
     {
@@ -2875,9 +3288,9 @@
       "error": "getaddrinfo ENOTFOUND wearing-ebooks-silk-guestbook.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.956Z",
+      "checkedAt": "2026-12-05T11:24:25.309Z",
       "lastOkAt": "2026-12-03T14:18:32.184Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5FjFpEtDf2hFvyuKwkLpwWMA4FiQLuuBhmsk38i9YM9J15RP",
@@ -2886,19 +3299,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:50.978Z",
-      "lastOkAt": "2026-12-04T13:55:50.978Z",
+      "checkedAt": "2026-12-05T11:24:25.318Z",
+      "lastOkAt": "2026-12-05T11:24:25.318Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5FjacfC43LucnouRWMDkzxpuifUcJJuypBsxSshdZH8YhL2k",
       "endpoint": "https://edge-30.f.tensormesh.app",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:51.201Z",
-      "lastOkAt": "2026-12-04T13:55:51.201Z",
+      "checkedAt": "2026-12-05T11:24:25.341Z",
+      "lastOkAt": "2026-12-05T11:24:25.341Z",
       "consecutiveFailures": 0
     },
     {
@@ -2908,8 +3321,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:51.239Z",
-      "lastOkAt": "2026-12-04T13:55:51.239Z",
+      "checkedAt": "2026-12-05T11:24:25.370Z",
+      "lastOkAt": "2026-12-05T11:24:25.370Z",
       "consecutiveFailures": 0
     },
     {
@@ -2919,8 +3332,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:51.379Z",
-      "lastOkAt": "2026-12-04T13:55:51.379Z",
+      "checkedAt": "2026-12-05T11:24:25.415Z",
+      "lastOkAt": "2026-12-05T11:24:25.415Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET",
+      "endpoint": "https://miner4.139-180-221-243.sslip.io",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:25.465Z",
+      "lastOkAt": "2026-12-05T11:24:25.465Z",
       "consecutiveFailures": 0
     },
     {
@@ -2930,8 +3354,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:51.387Z",
-      "lastOkAt": "2026-12-04T13:55:51.387Z",
+      "checkedAt": "2026-12-05T11:24:25.610Z",
+      "lastOkAt": "2026-12-05T11:24:25.610Z",
       "consecutiveFailures": 0
     },
     {
@@ -2941,8 +3365,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:51.495Z",
-      "lastOkAt": "2026-12-04T13:55:51.495Z",
+      "checkedAt": "2026-12-05T11:24:25.639Z",
+      "lastOkAt": "2026-12-05T11:24:25.639Z",
       "consecutiveFailures": 0
     },
     {
@@ -2952,8 +3376,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:51.495Z",
-      "lastOkAt": "2026-12-04T13:55:51.495Z",
+      "checkedAt": "2026-12-05T11:24:25.657Z",
+      "lastOkAt": "2026-12-05T11:24:25.657Z",
       "consecutiveFailures": 0
     },
     {
@@ -2963,8 +3387,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:51.618Z",
-      "lastOkAt": "2026-12-04T13:55:51.618Z",
+      "checkedAt": "2026-12-05T11:24:25.673Z",
+      "lastOkAt": "2026-12-05T11:24:25.673Z",
       "consecutiveFailures": 0
     },
     {
@@ -2974,8 +3398,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:51.623Z",
-      "lastOkAt": "2026-12-04T13:55:51.623Z",
+      "checkedAt": "2026-12-05T11:24:25.696Z",
+      "lastOkAt": "2026-12-05T11:24:25.696Z",
       "consecutiveFailures": 0
     },
     {
@@ -2985,8 +3409,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:51.753Z",
-      "lastOkAt": "2026-12-04T13:55:51.753Z",
+      "checkedAt": "2026-12-05T11:24:25.768Z",
+      "lastOkAt": "2026-12-05T11:24:25.768Z",
       "consecutiveFailures": 0
     },
     {
@@ -2996,8 +3420,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:51.813Z",
-      "lastOkAt": "2026-12-04T13:55:51.813Z",
+      "checkedAt": "2026-12-05T11:24:25.805Z",
+      "lastOkAt": "2026-12-05T11:24:25.805Z",
       "consecutiveFailures": 0
     },
     {
@@ -3007,8 +3431,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:51.837Z",
-      "lastOkAt": "2026-12-04T13:55:51.837Z",
+      "checkedAt": "2026-12-05T11:24:25.844Z",
+      "lastOkAt": "2026-12-05T11:24:25.844Z",
       "consecutiveFailures": 0
     },
     {
@@ -3018,8 +3442,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:51.997Z",
-      "lastOkAt": "2026-12-04T13:55:51.997Z",
+      "checkedAt": "2026-12-05T11:24:25.859Z",
+      "lastOkAt": "2026-12-05T11:24:25.859Z",
       "consecutiveFailures": 0
     },
     {
@@ -3030,9 +3454,9 @@
       "error": "getaddrinfo ENOTFOUND economies-smith-scanner-selecting.trycloudflare.com",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:52.062Z",
+      "checkedAt": "2026-12-05T11:24:25.873Z",
       "lastOkAt": null,
-      "consecutiveFailures": 3
+      "consecutiveFailures": 4
     },
     {
       "account": "5FxhTrkHWmhrpixPCiUXR6jFsxNG5dM61xr6FhC5eUdWbtBG",
@@ -3040,9 +3464,9 @@
       "source": "github-issue",
       "status": "ok",
       "model": "qwen/qwen3-14b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:52.076Z",
-      "lastOkAt": "2026-12-04T13:55:52.076Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:25.920Z",
+      "lastOkAt": "2026-12-05T11:24:25.920Z",
       "consecutiveFailures": 0
     },
     {
@@ -3052,8 +3476,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:52.104Z",
-      "lastOkAt": "2026-12-04T13:55:52.104Z",
+      "checkedAt": "2026-12-05T11:24:25.973Z",
+      "lastOkAt": "2026-12-05T11:24:25.973Z",
       "consecutiveFailures": 0
     },
     {
@@ -3063,8 +3487,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:52.143Z",
-      "lastOkAt": "2026-12-04T13:55:52.143Z",
+      "checkedAt": "2026-12-05T11:24:26.130Z",
+      "lastOkAt": "2026-12-05T11:24:26.130Z",
       "consecutiveFailures": 0
     },
     {
@@ -3074,9 +3498,21 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:52.236Z",
-      "lastOkAt": "2026-12-04T13:55:52.236Z",
+      "checkedAt": "2026-12-05T11:24:26.174Z",
+      "lastOkAt": "2026-12-05T11:24:26.174Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5G3WNwDfw3Bqy6eP2chwKr6mAbMgZUWV6S768sF99wV9aQQw",
+      "endpoint": "https://flop-miner.taile3231.ts.net",
+      "source": "github-issue",
+      "status": "error",
+      "error": "fetch failed",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:26.214Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5G3qHo2PmyT479SXxFuZa9tFnrBXa6qaorS3mjF5r1SoCGnR",
@@ -3085,8 +3521,8 @@
       "status": "ok",
       "model": "qwen/qwen2.5-coder-7b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:52.260Z",
-      "lastOkAt": "2026-12-04T13:55:52.260Z",
+      "checkedAt": "2026-12-05T11:24:26.242Z",
+      "lastOkAt": "2026-12-05T11:24:26.242Z",
       "consecutiveFailures": 0
     },
     {
@@ -3096,8 +3532,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:52.529Z",
-      "lastOkAt": "2026-12-04T13:55:52.529Z",
+      "checkedAt": "2026-12-05T11:24:26.245Z",
+      "lastOkAt": "2026-12-05T11:24:26.245Z",
       "consecutiveFailures": 0
     },
     {
@@ -3107,8 +3543,19 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:52.743Z",
-      "lastOkAt": "2026-12-04T13:55:52.743Z",
+      "checkedAt": "2026-12-05T11:24:26.255Z",
+      "lastOkAt": "2026-12-05T11:24:26.255Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5G6Vb8Pqc5QX4cbsuMFfEVpb4xca1gFoQPMiXDjbiC7AXvUG",
+      "endpoint": "https://antju4.5-am.fr",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:26.379Z",
+      "lastOkAt": "2026-12-05T11:24:26.379Z",
       "consecutiveFailures": 0
     },
     {
@@ -3118,8 +3565,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:52.760Z",
-      "lastOkAt": "2026-12-04T13:55:52.760Z",
+      "checkedAt": "2026-12-05T11:24:26.379Z",
+      "lastOkAt": "2026-12-05T11:24:26.379Z",
       "consecutiveFailures": 0
     },
     {
@@ -3129,8 +3576,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:55:52.795Z",
-      "lastOkAt": "2026-12-04T13:55:52.795Z",
+      "checkedAt": "2026-12-05T11:24:26.410Z",
+      "lastOkAt": "2026-12-05T11:24:26.410Z",
       "consecutiveFailures": 0
     },
     {
@@ -3140,20 +3587,21 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:52.939Z",
-      "lastOkAt": "2026-12-04T13:55:52.939Z",
+      "checkedAt": "2026-12-05T11:24:26.514Z",
+      "lastOkAt": "2026-12-05T11:24:26.514Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5G9MmkZ3g9haZSiTKCXaNKdHtfmWSRaL9wsRN3h9a4H364iF",
       "endpoint": "https://gilbert-lesson-tutorials-invite.trycloudflare.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "getaddrinfo ENOTFOUND gilbert-lesson-tutorials-invite.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:53.026Z",
+      "checkedAt": "2026-12-05T11:24:26.721Z",
       "lastOkAt": "2026-12-04T13:55:53.026Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5G9QfN84y2bkgZxuV4p6mv8GABi4d3qv7pfzhdKXQSvMhCxP",
@@ -3162,8 +3610,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:53.084Z",
-      "lastOkAt": "2026-12-04T13:55:53.084Z",
+      "checkedAt": "2026-12-05T11:24:26.730Z",
+      "lastOkAt": "2026-12-05T11:24:26.730Z",
       "consecutiveFailures": 0
     },
     {
@@ -3173,8 +3621,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:53.126Z",
-      "lastOkAt": "2026-12-04T13:55:53.126Z",
+      "checkedAt": "2026-12-05T11:24:26.746Z",
+      "lastOkAt": "2026-12-05T11:24:26.746Z",
       "consecutiveFailures": 0
     },
     {
@@ -3184,20 +3632,21 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:53.126Z",
-      "lastOkAt": "2026-12-04T13:55:53.126Z",
+      "checkedAt": "2026-12-05T11:24:26.782Z",
+      "lastOkAt": "2026-12-05T11:24:26.782Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GCFVPcdhZEnwikDG43idau8tE8zDZUz7RD61Re6AqWUPczb",
       "endpoint": "https://monoxide-perky-dividend.ngrok-free.dev",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "info-proof HTTP 404",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:53.156Z",
+      "checkedAt": "2026-12-05T11:24:26.899Z",
       "lastOkAt": "2026-12-04T13:55:53.156Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5GE1JMrJ8QmBTDF3kHmn4PxbbXgF4UvsiaKuLuBwbqoahUjm",
@@ -3206,8 +3655,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:53.179Z",
-      "lastOkAt": "2026-12-04T13:55:53.179Z",
+      "checkedAt": "2026-12-05T11:24:26.923Z",
+      "lastOkAt": "2026-12-05T11:24:26.923Z",
       "consecutiveFailures": 0
     },
     {
@@ -3217,8 +3666,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:53.309Z",
-      "lastOkAt": "2026-12-04T13:55:53.309Z",
+      "checkedAt": "2026-12-05T11:24:26.956Z",
+      "lastOkAt": "2026-12-05T11:24:26.956Z",
       "consecutiveFailures": 0
     },
     {
@@ -3228,8 +3677,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:53.327Z",
-      "lastOkAt": "2026-12-04T13:55:53.327Z",
+      "checkedAt": "2026-12-05T11:24:26.964Z",
+      "lastOkAt": "2026-12-05T11:24:26.964Z",
       "consecutiveFailures": 0
     },
     {
@@ -3240,9 +3689,9 @@
       "error": "fetch failed",
       "model": null,
       "workerVersion": null,
-      "checkedAt": "2026-12-04T13:55:53.398Z",
+      "checkedAt": "2026-12-05T11:24:26.969Z",
       "lastOkAt": null,
-      "consecutiveFailures": 3
+      "consecutiveFailures": 4
     },
     {
       "account": "5GFDCKnc8hsPiy99pvwK9okvGTUHTXypprY5TPZfhpS7VPX1",
@@ -3251,8 +3700,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:53.514Z",
-      "lastOkAt": "2026-12-04T13:55:53.514Z",
+      "checkedAt": "2026-12-05T11:24:26.993Z",
+      "lastOkAt": "2026-12-05T11:24:26.993Z",
       "consecutiveFailures": 0
     },
     {
@@ -3262,20 +3711,21 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:53.622Z",
-      "lastOkAt": "2026-12-04T13:55:53.622Z",
+      "checkedAt": "2026-12-05T11:24:27.059Z",
+      "lastOkAt": "2026-12-05T11:24:27.059Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GH3tcnJda81PCyktJExMAKezGFBZBuLFAWUJb236Cng9m26",
       "endpoint": "https://neuf-14.trenddddd.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:53.743Z",
+      "checkedAt": "2026-12-05T11:24:27.087Z",
       "lastOkAt": "2026-12-04T13:55:53.743Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5GHD3qMdWY5NM1ue41VAcymuyuSKFY13oHS4JUEV3jju2AqS",
@@ -3284,8 +3734,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:53.784Z",
-      "lastOkAt": "2026-12-04T13:55:53.784Z",
+      "checkedAt": "2026-12-05T11:24:27.129Z",
+      "lastOkAt": "2026-12-05T11:24:27.129Z",
       "consecutiveFailures": 0
     },
     {
@@ -3295,8 +3745,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:53.876Z",
-      "lastOkAt": "2026-12-04T13:55:53.876Z",
+      "checkedAt": "2026-12-05T11:24:27.129Z",
+      "lastOkAt": "2026-12-05T11:24:27.129Z",
       "consecutiveFailures": 0
     },
     {
@@ -3306,8 +3756,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:53.980Z",
-      "lastOkAt": "2026-12-04T13:55:53.980Z",
+      "checkedAt": "2026-12-05T11:24:27.331Z",
+      "lastOkAt": "2026-12-05T11:24:27.331Z",
       "consecutiveFailures": 0
     },
     {
@@ -3317,8 +3767,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:54.044Z",
-      "lastOkAt": "2026-12-04T13:55:54.044Z",
+      "checkedAt": "2026-12-05T11:24:27.341Z",
+      "lastOkAt": "2026-12-05T11:24:27.341Z",
       "consecutiveFailures": 0
     },
     {
@@ -3328,8 +3778,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:54.061Z",
-      "lastOkAt": "2026-12-04T13:55:54.061Z",
+      "checkedAt": "2026-12-05T11:24:27.362Z",
+      "lastOkAt": "2026-12-05T11:24:27.362Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5GHtBFt7mhVbmW51hHHvnXnXZjWyuUZbbXQMCts55QC6a9tN",
+      "endpoint": "https://139-180-221-243.sslip.io",
+      "source": "github-issue",
+      "status": "not-ready",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:27.362Z",
+      "lastOkAt": "2026-12-05T11:24:27.362Z",
       "consecutiveFailures": 0
     },
     {
@@ -3339,19 +3800,42 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:54.061Z",
-      "lastOkAt": "2026-12-04T13:55:54.061Z",
+      "checkedAt": "2026-12-05T11:24:27.425Z",
+      "lastOkAt": "2026-12-05T11:24:27.425Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5GLLCH4yuUCs8tyMTNF18MLB98mVPwccjvNzTQ5ABzVYimaC",
+      "endpoint": "https://flopminer1.bitctrl.io",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 502",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:27.530Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
+    },
+    {
+      "account": "5GMvJQpSSr8kE6u2abo8aNJUp4EQeacbZKMXS8prgWoQmeTF",
+      "endpoint": "https://m16.euinfer.stream",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-4b",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:27.584Z",
+      "lastOkAt": "2026-12-05T11:24:27.584Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GR25sirqtkkqErteRnGkWjJscEAranbhz86bFKU25tmdxNK",
       "endpoint": "https://m47.flopmesh.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:54.249Z",
-      "lastOkAt": "2026-12-04T13:55:54.249Z",
+      "checkedAt": "2026-12-05T11:24:27.655Z",
+      "lastOkAt": "2026-12-05T11:24:27.655Z",
       "consecutiveFailures": 0
     },
     {
@@ -3361,8 +3845,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.599",
-      "checkedAt": "2026-12-04T13:55:54.309Z",
-      "lastOkAt": "2026-12-04T13:55:54.309Z",
+      "checkedAt": "2026-12-05T11:24:27.655Z",
+      "lastOkAt": "2026-12-05T11:24:27.655Z",
       "consecutiveFailures": 0
     },
     {
@@ -3372,8 +3856,8 @@
       "status": "not-ready",
       "model": "qwen/qwen2.5-7b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:54.310Z",
-      "lastOkAt": "2026-12-04T13:55:54.310Z",
+      "checkedAt": "2026-12-05T11:24:27.679Z",
+      "lastOkAt": "2026-12-05T11:24:27.679Z",
       "consecutiveFailures": 0
     },
     {
@@ -3383,8 +3867,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:54.389Z",
-      "lastOkAt": "2026-12-04T13:55:54.389Z",
+      "checkedAt": "2026-12-05T11:24:27.792Z",
+      "lastOkAt": "2026-12-05T11:24:27.792Z",
       "consecutiveFailures": 0
     },
     {
@@ -3393,9 +3877,9 @@
       "source": "github-issue",
       "status": "ok",
       "model": "qwen/qwen2.5-14b-instruct",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:54.621Z",
-      "lastOkAt": "2026-12-04T13:55:54.621Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:27.810Z",
+      "lastOkAt": "2026-12-05T11:24:27.810Z",
       "consecutiveFailures": 0
     },
     {
@@ -3404,9 +3888,9 @@
       "source": "github-issue",
       "status": "ok",
       "model": "qwen/qwen3-8b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:54.688Z",
-      "lastOkAt": "2026-12-04T13:55:54.688Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:27.831Z",
+      "lastOkAt": "2026-12-05T11:24:27.831Z",
       "consecutiveFailures": 0
     },
     {
@@ -3416,8 +3900,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:54.733Z",
-      "lastOkAt": "2026-12-04T13:55:54.733Z",
+      "checkedAt": "2026-12-05T11:24:27.908Z",
+      "lastOkAt": "2026-12-05T11:24:27.908Z",
       "consecutiveFailures": 0
     },
     {
@@ -3425,10 +3909,10 @@
       "endpoint": "https://miner2.wakiyamap.dev",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen3-32b-fp8",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:54.783Z",
-      "lastOkAt": "2026-12-04T13:55:54.783Z",
+      "checkedAt": "2026-12-05T11:24:27.947Z",
+      "lastOkAt": "2026-12-05T11:24:27.947Z",
       "consecutiveFailures": 0
     },
     {
@@ -3438,8 +3922,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:54.790Z",
-      "lastOkAt": "2026-12-04T13:55:54.790Z",
+      "checkedAt": "2026-12-05T11:24:27.952Z",
+      "lastOkAt": "2026-12-05T11:24:27.952Z",
       "consecutiveFailures": 0
     },
     {
@@ -3449,8 +3933,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:54.932Z",
-      "lastOkAt": "2026-12-04T13:55:54.932Z",
+      "checkedAt": "2026-12-05T11:24:28.073Z",
+      "lastOkAt": "2026-12-05T11:24:28.073Z",
       "consecutiveFailures": 0
     },
     {
@@ -3460,8 +3944,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:55.037Z",
-      "lastOkAt": "2026-12-04T13:55:55.037Z",
+      "checkedAt": "2026-12-05T11:24:28.084Z",
+      "lastOkAt": "2026-12-05T11:24:28.084Z",
       "consecutiveFailures": 0
     },
     {
@@ -3471,52 +3955,63 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:55.204Z",
-      "lastOkAt": "2026-12-04T13:55:55.204Z",
+      "checkedAt": "2026-12-05T11:24:28.096Z",
+      "lastOkAt": "2026-12-05T11:24:28.096Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5GWuVgcoBp6C6ADhqdzbPzFF3LjPJmXonj6GjVrFZu95BQx5",
+      "endpoint": "https://miner01.omoide33.com",
+      "source": "github-issue",
+      "status": "not-ready",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:28.100Z",
+      "lastOkAt": "2026-12-05T11:24:28.100Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GYQqhXAwQ4JZEAC5ZKgyjbzFxzT2ycSE5DhHjPL4MzKC3r3",
       "endpoint": "https://miner.divinguniverse.com",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:55.399Z",
-      "lastOkAt": "2026-12-04T13:55:55.399Z",
+      "checkedAt": "2026-12-05T11:24:28.129Z",
+      "lastOkAt": "2026-12-05T11:24:28.129Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GYkfhrkmAf9VUGKYFS26nZDDGVb3sDJbxL1fHh2PDpBQJbd",
       "endpoint": "https://flop-miner.kwisteria.com:16753",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:55.431Z",
-      "lastOkAt": "2026-12-04T13:55:55.431Z",
+      "checkedAt": "2026-12-05T11:24:28.143Z",
+      "lastOkAt": "2026-12-05T11:24:28.143Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GZ5DL2XTsPHEhJFn3S1Q47nHiL3E6PDA6v9H167tfJt4Dus",
       "endpoint": "https://m36.flopmesh.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:56.061Z",
-      "lastOkAt": "2026-12-04T13:55:56.061Z",
+      "checkedAt": "2026-12-05T11:24:28.224Z",
+      "lastOkAt": "2026-12-05T11:24:28.224Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GZKTujFhLZPvhd1NZxpPU74dybYgXkg6f7w2C9p6Pht7p1A",
       "endpoint": "https://flop.spaceccowboy.dpdns.org",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:56.087Z",
-      "lastOkAt": "2026-12-04T13:55:56.087Z",
+      "checkedAt": "2026-12-05T11:24:28.244Z",
+      "lastOkAt": "2026-12-05T11:24:28.244Z",
       "consecutiveFailures": 0
     },
     {
@@ -3526,8 +4021,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:56.124Z",
-      "lastOkAt": "2026-12-04T13:55:56.124Z",
+      "checkedAt": "2026-12-05T11:24:28.297Z",
+      "lastOkAt": "2026-12-05T11:24:28.297Z",
       "consecutiveFailures": 0
     },
     {
@@ -3537,20 +4032,21 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:56.141Z",
-      "lastOkAt": "2026-12-04T13:55:56.141Z",
+      "checkedAt": "2026-12-05T11:24:28.374Z",
+      "lastOkAt": "2026-12-05T11:24:28.374Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GbgJ1jMh3ADdLELZEmas3rfwMGJaGVftZHdrP65scqEJg6a",
       "endpoint": "https://programme-hostel-navigation-planet.trycloudflare.com",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "getaddrinfo ENOTFOUND programme-hostel-navigation-planet.trycloudflare.com",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:56.141Z",
+      "checkedAt": "2026-12-05T11:24:28.592Z",
       "lastOkAt": "2026-12-04T13:55:56.141Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5GbvAQs2bB6Hhgpst6cxkFKrTjqcsU1SBV738dpiZTmbZyAn",
@@ -3559,8 +4055,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:56.352Z",
-      "lastOkAt": "2026-12-04T13:55:56.352Z",
+      "checkedAt": "2026-12-05T11:24:28.592Z",
+      "lastOkAt": "2026-12-05T11:24:28.592Z",
       "consecutiveFailures": 0
     },
     {
@@ -3570,8 +4066,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:56.453Z",
-      "lastOkAt": "2026-12-04T13:55:56.453Z",
+      "checkedAt": "2026-12-05T11:24:28.603Z",
+      "lastOkAt": "2026-12-05T11:24:28.603Z",
       "consecutiveFailures": 0
     },
     {
@@ -3581,8 +4077,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:56.469Z",
-      "lastOkAt": "2026-12-04T13:55:56.469Z",
+      "checkedAt": "2026-12-05T11:24:28.686Z",
+      "lastOkAt": "2026-12-05T11:24:28.686Z",
       "consecutiveFailures": 0
     },
     {
@@ -3590,10 +4086,10 @@
       "endpoint": "https://miner17.95-216-35-23.sslip.io",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen2.5-7b-instruct",
+      "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:56.531Z",
-      "lastOkAt": "2026-12-04T13:55:56.531Z",
+      "checkedAt": "2026-12-05T11:24:28.733Z",
+      "lastOkAt": "2026-12-05T11:24:28.733Z",
       "consecutiveFailures": 0
     },
     {
@@ -3604,9 +4100,9 @@
       "error": "info-proof HTTP 503",
       "model": "qwen/qwen3-30b-a3b-fp8",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:56.579Z",
+      "checkedAt": "2026-12-05T11:24:28.737Z",
       "lastOkAt": "2026-12-03T14:18:41.740Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5GeLCDCkEJFpsSprKtaeh8JLmoWPkSTRXRjPGG3Xj8eRRim4",
@@ -3615,19 +4111,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:56.713Z",
-      "lastOkAt": "2026-12-04T13:55:56.713Z",
+      "checkedAt": "2026-12-05T11:24:28.768Z",
+      "lastOkAt": "2026-12-05T11:24:28.768Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GeVBuys6RPFED34XjiF2brn4aE6Rphnxu6PVm5N25zysdWh",
       "endpoint": "https://ada-02.trenddddd.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:56.781Z",
-      "lastOkAt": "2026-12-04T13:55:56.781Z",
+      "checkedAt": "2026-12-05T11:24:28.816Z",
+      "lastOkAt": "2026-12-05T11:24:28.816Z",
       "consecutiveFailures": 0
     },
     {
@@ -3637,8 +4133,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:56.892Z",
-      "lastOkAt": "2026-12-04T13:55:56.892Z",
+      "checkedAt": "2026-12-05T11:24:28.818Z",
+      "lastOkAt": "2026-12-05T11:24:28.818Z",
       "consecutiveFailures": 0
     },
     {
@@ -3648,8 +4144,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:56.979Z",
-      "lastOkAt": "2026-12-04T13:55:56.979Z",
+      "checkedAt": "2026-12-05T11:24:28.835Z",
+      "lastOkAt": "2026-12-05T11:24:28.835Z",
       "consecutiveFailures": 0
     },
     {
@@ -3659,8 +4155,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:57.141Z",
-      "lastOkAt": "2026-12-04T13:55:57.141Z",
+      "checkedAt": "2026-12-05T11:24:28.853Z",
+      "lastOkAt": "2026-12-05T11:24:28.853Z",
       "consecutiveFailures": 0
     },
     {
@@ -3670,8 +4166,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:57.152Z",
-      "lastOkAt": "2026-12-04T13:55:57.152Z",
+      "checkedAt": "2026-12-05T11:24:28.913Z",
+      "lastOkAt": "2026-12-05T11:24:28.913Z",
       "consecutiveFailures": 0
     },
     {
@@ -3681,8 +4177,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:57.178Z",
-      "lastOkAt": "2026-12-04T13:55:57.178Z",
+      "checkedAt": "2026-12-05T11:24:29.042Z",
+      "lastOkAt": "2026-12-05T11:24:29.042Z",
       "consecutiveFailures": 0
     },
     {
@@ -3692,8 +4188,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:57.179Z",
-      "lastOkAt": "2026-12-04T13:55:57.179Z",
+      "checkedAt": "2026-12-05T11:24:29.139Z",
+      "lastOkAt": "2026-12-05T11:24:29.139Z",
       "consecutiveFailures": 0
     },
     {
@@ -3703,19 +4199,30 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:57.307Z",
-      "lastOkAt": "2026-12-04T13:55:57.307Z",
+      "checkedAt": "2026-12-05T11:24:29.208Z",
+      "lastOkAt": "2026-12-05T11:24:29.208Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GmZow7NVAcfiK9zbZnYq2TH87ecQxxyrpGdxxvw5CWxp2Vg",
       "endpoint": "https://38-80-123-54.sslip.io",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:29.244Z",
+      "lastOkAt": "2026-12-05T11:24:29.244Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5Gmnwc8JLpxfNrgGNBwHShafQvpnmxqmNMap1uvJgvzSx1KJ",
+      "endpoint": "https://m11.euinfer.stream",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen2.5-coder-7b-instruct",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:57.335Z",
-      "lastOkAt": "2026-12-04T13:55:57.335Z",
+      "checkedAt": "2026-12-05T11:24:29.308Z",
+      "lastOkAt": "2026-12-05T11:24:29.308Z",
       "consecutiveFailures": 0
     },
     {
@@ -3725,31 +4232,32 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:57.449Z",
-      "lastOkAt": "2026-12-04T13:55:57.449Z",
+      "checkedAt": "2026-12-05T11:24:29.308Z",
+      "lastOkAt": "2026-12-05T11:24:29.308Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Gn92LMchVEn7Z977fVMFi4g3Geodcv6LQ3RWwLZUWLEdCfG",
       "endpoint": "https://miner.hlgpunode.uk",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-4b",
-      "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:57.612Z",
-      "lastOkAt": "2026-12-04T13:55:57.612Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:29.355Z",
+      "lastOkAt": "2026-12-05T11:24:29.355Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GnCohz2wQQZAgyZZz5Sy3ernB1JG4uARmdRc5b6wSa2GnDo",
       "endpoint": "https://miner01.jiuzhi.ltd",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "fetch failed",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:57.620Z",
+      "checkedAt": "2026-12-05T11:24:29.365Z",
       "lastOkAt": "2026-12-04T13:55:57.620Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5GnK6DUMMfCzZEuMXCcZ5WcyKwhh1UA6jCmX8KB4iabgCdbY",
@@ -3758,8 +4266,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:55:57.915Z",
-      "lastOkAt": "2026-12-04T13:55:57.915Z",
+      "checkedAt": "2026-12-05T11:24:29.407Z",
+      "lastOkAt": "2026-12-05T11:24:29.407Z",
       "consecutiveFailures": 0
     },
     {
@@ -3769,8 +4277,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:57.955Z",
-      "lastOkAt": "2026-12-04T13:55:57.955Z",
+      "checkedAt": "2026-12-05T11:24:29.445Z",
+      "lastOkAt": "2026-12-05T11:24:29.445Z",
       "consecutiveFailures": 0
     },
     {
@@ -3780,8 +4288,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:58.146Z",
-      "lastOkAt": "2026-12-04T13:55:58.146Z",
+      "checkedAt": "2026-12-05T11:24:29.445Z",
+      "lastOkAt": "2026-12-05T11:24:29.445Z",
       "consecutiveFailures": 0
     },
     {
@@ -3791,8 +4299,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:58.147Z",
-      "lastOkAt": "2026-12-04T13:55:58.147Z",
+      "checkedAt": "2026-12-05T11:24:29.503Z",
+      "lastOkAt": "2026-12-05T11:24:29.503Z",
       "consecutiveFailures": 0
     },
     {
@@ -3802,8 +4310,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:58.167Z",
-      "lastOkAt": "2026-12-04T13:55:58.167Z",
+      "checkedAt": "2026-12-05T11:24:29.608Z",
+      "lastOkAt": "2026-12-05T11:24:29.608Z",
       "consecutiveFailures": 0
     },
     {
@@ -3813,8 +4321,19 @@
       "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:58.253Z",
-      "lastOkAt": "2026-12-04T13:55:58.253Z",
+      "checkedAt": "2026-12-05T11:24:29.633Z",
+      "lastOkAt": "2026-12-05T11:24:29.633Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5GsDrkZ8o2MfsKSJkiJ9UuMHdFFAB6bF9UtCvei9MhEDJCiq",
+      "endpoint": "https://miner.kitemeridian.com",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:30.011Z",
+      "lastOkAt": "2026-12-05T11:24:30.011Z",
       "consecutiveFailures": 0
     },
     {
@@ -3824,8 +4343,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:58.308Z",
-      "lastOkAt": "2026-12-04T13:55:58.308Z",
+      "checkedAt": "2026-12-05T11:24:30.027Z",
+      "lastOkAt": "2026-12-05T11:24:30.027Z",
       "consecutiveFailures": 0
     },
     {
@@ -3833,12 +4352,12 @@
       "endpoint": "https://m10.mn.brilliantnodes.com",
       "source": "github-issue",
       "status": "error",
-      "error": "info-proof HTTP 503",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:58.355Z",
+      "checkedAt": "2026-12-05T11:24:30.027Z",
       "lastOkAt": "2026-12-03T14:18:45.890Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5GsYgHrPcErxvfSDmDfWQzKL5FKha7hciLWuPAeZVasBRX9C",
@@ -3847,8 +4366,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:58.421Z",
-      "lastOkAt": "2026-12-04T13:55:58.421Z",
+      "checkedAt": "2026-12-05T11:24:30.067Z",
+      "lastOkAt": "2026-12-05T11:24:30.067Z",
       "consecutiveFailures": 0
     },
     {
@@ -3858,19 +4377,19 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:58.715Z",
-      "lastOkAt": "2026-12-04T13:55:58.715Z",
+      "checkedAt": "2026-12-05T11:24:30.082Z",
+      "lastOkAt": "2026-12-05T11:24:30.082Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GuwHZTNJpAdmJLwMSf7jEGB4qq2NGAbJrjbR2RSGDJQPUey",
       "endpoint": "https://s1.h6t4z8c3.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:58.771Z",
-      "lastOkAt": "2026-12-04T13:55:58.771Z",
+      "checkedAt": "2026-12-05T11:24:30.151Z",
+      "lastOkAt": "2026-12-05T11:24:30.151Z",
       "consecutiveFailures": 0
     },
     {
@@ -3880,21 +4399,31 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:58.820Z",
-      "lastOkAt": "2026-12-04T13:55:58.820Z",
+      "checkedAt": "2026-12-05T11:24:30.185Z",
+      "lastOkAt": "2026-12-05T11:24:30.185Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5GxwKXiDd4yq9umkMQPHNxYGmSuL1xqGgV8Em3gh4oXGbmSX",
       "endpoint": "https://m12.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 503",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:58.911Z",
-      "lastOkAt": "2026-12-03T14:18:46.488Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:30.251Z",
+      "lastOkAt": "2026-12-05T11:24:30.251Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5Gy9onMtvFMYPsU46Q33PXf7AaDbBoHjVRLuySNSsCDucmVH",
+      "endpoint": "https://miner10.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:30.312Z",
+      "lastOkAt": "2026-12-05T11:24:30.312Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5H1HqHo3kgK4P8DARfycnnqXbXX1nrW4goLvx1hkRScwGFcR",
@@ -3903,8 +4432,19 @@
       "status": "ok",
       "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:58.915Z",
-      "lastOkAt": "2026-12-04T13:55:58.915Z",
+      "checkedAt": "2026-12-05T11:24:30.364Z",
+      "lastOkAt": "2026-12-05T11:24:30.364Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5H1Mn3p2kqVt3RUcYADgzTtcwRP5GPsQ5icr9jHDiqQWWTbd",
+      "endpoint": "https://miner13.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:30.445Z",
+      "lastOkAt": "2026-12-05T11:24:30.445Z",
       "consecutiveFailures": 0
     },
     {
@@ -3914,8 +4454,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:55:59.273Z",
-      "lastOkAt": "2026-12-04T13:55:59.273Z",
+      "checkedAt": "2026-12-05T11:24:30.445Z",
+      "lastOkAt": "2026-12-05T11:24:30.445Z",
       "consecutiveFailures": 0
     },
     {
@@ -3925,8 +4465,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:59.361Z",
-      "lastOkAt": "2026-12-04T13:55:59.361Z",
+      "checkedAt": "2026-12-05T11:24:30.602Z",
+      "lastOkAt": "2026-12-05T11:24:30.602Z",
       "consecutiveFailures": 0
     },
     {
@@ -3936,8 +4476,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:59.368Z",
-      "lastOkAt": "2026-12-04T13:55:59.368Z",
+      "checkedAt": "2026-12-05T11:24:30.622Z",
+      "lastOkAt": "2026-12-05T11:24:30.622Z",
       "consecutiveFailures": 0
     },
     {
@@ -3948,21 +4488,31 @@
       "error": "fetch failed",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:55:59.431Z",
+      "checkedAt": "2026-12-05T11:24:30.635Z",
       "lastOkAt": "2026-12-03T14:18:47.021Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
+    },
+    {
+      "account": "5H49HzCv7tdXqYkkf3jpCvan7idt6zKn7NkGkq2oATMj799R",
+      "endpoint": "https://m05.euinfer.stream",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen2.5-7b-instruct",
+      "workerVersion": "0.1.575",
+      "checkedAt": "2026-12-05T11:24:30.674Z",
+      "lastOkAt": "2026-12-05T11:24:30.674Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5H4KCvVWZQzuhcWbfTyiAE3YREb2XH6CXms6vWYJEA9XnmGW",
       "endpoint": "https://m4.flop.outcrop.vc",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 503",
+      "status": "ok",
       "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:55:59.440Z",
-      "lastOkAt": "2026-12-03T14:18:47.021Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:30.758Z",
+      "lastOkAt": "2026-12-05T11:24:30.758Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5H4Lz9B3dx2My1zD6VheLxq6WK2SZhz3wT8D7waT2J93wzji",
@@ -3971,8 +4521,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:59.677Z",
-      "lastOkAt": "2026-12-04T13:55:59.677Z",
+      "checkedAt": "2026-12-05T11:24:30.824Z",
+      "lastOkAt": "2026-12-05T11:24:30.824Z",
       "consecutiveFailures": 0
     },
     {
@@ -3982,8 +4532,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:59.743Z",
-      "lastOkAt": "2026-12-04T13:55:59.743Z",
+      "checkedAt": "2026-12-05T11:24:30.861Z",
+      "lastOkAt": "2026-12-05T11:24:30.861Z",
       "consecutiveFailures": 0
     },
     {
@@ -3991,10 +4541,10 @@
       "endpoint": "https://miner21.95-216-35-23.sslip.io",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen2.5-7b-instruct",
+      "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:59.837Z",
-      "lastOkAt": "2026-12-04T13:55:59.837Z",
+      "checkedAt": "2026-12-05T11:24:30.910Z",
+      "lastOkAt": "2026-12-05T11:24:30.910Z",
       "consecutiveFailures": 0
     },
     {
@@ -4004,8 +4554,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:55:59.856Z",
-      "lastOkAt": "2026-12-04T13:55:59.856Z",
+      "checkedAt": "2026-12-05T11:24:30.957Z",
+      "lastOkAt": "2026-12-05T11:24:30.957Z",
       "consecutiveFailures": 0
     },
     {
@@ -4015,32 +4565,31 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:55:59.969Z",
-      "lastOkAt": "2026-12-04T13:55:59.969Z",
+      "checkedAt": "2026-12-05T11:24:30.976Z",
+      "lastOkAt": "2026-12-05T11:24:30.976Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5H6rzukjrUP9HSLYQruvgPhBo7x6posVZ8FUUwHQvYLvh9Cr",
       "endpoint": "https://s3.k45tv9j2.flop.surf.computer",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:00.134Z",
-      "lastOkAt": "2026-12-04T13:56:00.134Z",
+      "checkedAt": "2026-12-05T11:24:31.033Z",
+      "lastOkAt": "2026-12-05T11:24:31.033Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5H71ja4Jx8k8SwBUjq8joUs8Q5ouq7fV6U8MzpZCX6sMccey",
       "endpoint": "https://fleet-miner-04.tail757879.ts.net",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:00.402Z",
-      "lastOkAt": "2026-12-03T14:18:47.702Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:31.042Z",
+      "lastOkAt": "2026-12-05T11:24:31.042Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5H8mFno7nSPRD2Xq4LoZnwyrYgoaSkYeTUFDVorguUqqaH8Q",
@@ -4049,8 +4598,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:00.455Z",
-      "lastOkAt": "2026-12-04T13:56:00.455Z",
+      "checkedAt": "2026-12-05T11:24:31.190Z",
+      "lastOkAt": "2026-12-05T11:24:31.190Z",
       "consecutiveFailures": 0
     },
     {
@@ -4060,8 +4609,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:00.457Z",
-      "lastOkAt": "2026-12-04T13:56:00.457Z",
+      "checkedAt": "2026-12-05T11:24:31.230Z",
+      "lastOkAt": "2026-12-05T11:24:31.230Z",
       "consecutiveFailures": 0
     },
     {
@@ -4072,9 +4621,9 @@
       "error": "info-proof HTTP 530",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:00.919Z",
+      "checkedAt": "2026-12-05T11:24:31.377Z",
       "lastOkAt": "2026-12-03T14:18:47.994Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5H91ZqxvNskwysFRyfgtpgq7C5gejq4D16Mo4DZ5WwLstxkr",
@@ -4083,8 +4632,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:00.983Z",
-      "lastOkAt": "2026-12-04T13:56:00.983Z",
+      "checkedAt": "2026-12-05T11:24:31.461Z",
+      "lastOkAt": "2026-12-05T11:24:31.461Z",
       "consecutiveFailures": 0
     },
     {
@@ -4094,8 +4643,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:01.009Z",
-      "lastOkAt": "2026-12-04T13:56:01.009Z",
+      "checkedAt": "2026-12-05T11:24:31.461Z",
+      "lastOkAt": "2026-12-05T11:24:31.461Z",
       "consecutiveFailures": 0
     },
     {
@@ -4105,19 +4654,31 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:01.018Z",
-      "lastOkAt": "2026-12-04T13:56:01.018Z",
+      "checkedAt": "2026-12-05T11:24:31.470Z",
+      "lastOkAt": "2026-12-05T11:24:31.470Z",
       "consecutiveFailures": 0
+    },
+    {
+      "account": "5H9hK3coa2LVEEeZbykyR8FweFuR3g1SR6ndhSUJgstQA3WY",
+      "endpoint": "https://flop-miner-01.ftkai.io",
+      "source": "github-issue",
+      "status": "error",
+      "error": "info-proof HTTP 530",
+      "model": null,
+      "workerVersion": null,
+      "checkedAt": "2026-12-05T11:24:31.551Z",
+      "lastOkAt": null,
+      "consecutiveFailures": 1
     },
     {
       "account": "5HCKPGFeNe2mnnv4NAT5vyedk6y4v3iqQ4PAoCcUkz43pqBN",
       "endpoint": "https://flop-251.martovich.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-8b",
-      "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:56:01.045Z",
-      "lastOkAt": "2026-12-04T13:56:01.045Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:31.607Z",
+      "lastOkAt": "2026-12-05T11:24:31.607Z",
       "consecutiveFailures": 0
     },
     {
@@ -4127,8 +4688,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:01.055Z",
-      "lastOkAt": "2026-12-04T13:56:01.055Z",
+      "checkedAt": "2026-12-05T11:24:31.616Z",
+      "lastOkAt": "2026-12-05T11:24:31.616Z",
       "consecutiveFailures": 0
     },
     {
@@ -4139,21 +4700,20 @@
       "error": "info-proof HTTP 503",
       "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:01.524Z",
+      "checkedAt": "2026-12-05T11:24:31.860Z",
       "lastOkAt": "2026-12-03T14:18:49.183Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5HEW99y1m95amEterVyTEDrjNYcBoujek8zAy4j42aHjAuPr",
       "endpoint": "https://m50.flopmesh.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
-      "model": "qwen/qwen3-14b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:01.562Z",
-      "lastOkAt": "2026-12-03T14:18:49.314Z",
-      "consecutiveFailures": 1
+      "status": "ok",
+      "model": "qwen/qwen3-32b-fp8",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:31.913Z",
+      "lastOkAt": "2026-12-05T11:24:31.913Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5HEcct9aVtd6yY5WXH5QGYhaziKJJxFqTYe74d8Hg9ngUJih",
@@ -4162,8 +4722,8 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:01.820Z",
-      "lastOkAt": "2026-12-04T13:56:01.820Z",
+      "checkedAt": "2026-12-05T11:24:31.994Z",
+      "lastOkAt": "2026-12-05T11:24:31.994Z",
       "consecutiveFailures": 0
     },
     {
@@ -4173,8 +4733,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:56:01.858Z",
-      "lastOkAt": "2026-12-04T13:56:01.858Z",
+      "checkedAt": "2026-12-05T11:24:32.126Z",
+      "lastOkAt": "2026-12-05T11:24:32.126Z",
       "consecutiveFailures": 0
     },
     {
@@ -4184,8 +4744,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:01.996Z",
-      "lastOkAt": "2026-12-04T13:56:01.996Z",
+      "checkedAt": "2026-12-05T11:24:32.126Z",
+      "lastOkAt": "2026-12-05T11:24:32.126Z",
       "consecutiveFailures": 0
     },
     {
@@ -4195,20 +4755,21 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:02.017Z",
-      "lastOkAt": "2026-12-04T13:56:02.017Z",
+      "checkedAt": "2026-12-05T11:24:32.192Z",
+      "lastOkAt": "2026-12-05T11:24:32.192Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HEp2rFqGgMWksNF8vhxAjckQQuPfcbKudXvoQJYuPheaww1",
       "endpoint": "https://m14.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.599",
-      "checkedAt": "2026-12-04T13:56:02.280Z",
+      "checkedAt": "2026-12-05T11:24:32.196Z",
       "lastOkAt": "2026-12-04T13:56:02.280Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5HEv6sP4hwF2ZtnTDBhpDh9dZvu3LG1SbTENjVSyhjoyrq4H",
@@ -4217,8 +4778,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:56:02.398Z",
-      "lastOkAt": "2026-12-04T13:56:02.398Z",
+      "checkedAt": "2026-12-05T11:24:32.220Z",
+      "lastOkAt": "2026-12-05T11:24:32.220Z",
       "consecutiveFailures": 0
     },
     {
@@ -4228,8 +4789,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:02.398Z",
-      "lastOkAt": "2026-12-04T13:56:02.398Z",
+      "checkedAt": "2026-12-05T11:24:32.234Z",
+      "lastOkAt": "2026-12-05T11:24:32.234Z",
       "consecutiveFailures": 0
     },
     {
@@ -4239,8 +4800,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:02.690Z",
-      "lastOkAt": "2026-12-04T13:56:02.690Z",
+      "checkedAt": "2026-12-05T11:24:32.265Z",
+      "lastOkAt": "2026-12-05T11:24:32.265Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5HHMVvLCDPpnBLzn1dfvWf9AD7YgooH8G17sQjB7Gi8wbJov",
+      "endpoint": "https://miner16.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:32.305Z",
+      "lastOkAt": "2026-12-05T11:24:32.305Z",
       "consecutiveFailures": 0
     },
     {
@@ -4250,8 +4822,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:02.823Z",
-      "lastOkAt": "2026-12-04T13:56:02.823Z",
+      "checkedAt": "2026-12-05T11:24:32.400Z",
+      "lastOkAt": "2026-12-05T11:24:32.400Z",
       "consecutiveFailures": 0
     },
     {
@@ -4262,9 +4834,9 @@
       "error": "info-proof HTTP 503",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:03.008Z",
+      "checkedAt": "2026-12-05T11:24:32.424Z",
       "lastOkAt": "2026-12-03T14:18:49.889Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5HN1Vw1NrbaJQivDQ9VC5KVDU6ctpsmWQTxfQnAUMeKxgowb",
@@ -4273,8 +4845,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:03.065Z",
-      "lastOkAt": "2026-12-04T13:56:03.065Z",
+      "checkedAt": "2026-12-05T11:24:32.463Z",
+      "lastOkAt": "2026-12-05T11:24:32.463Z",
       "consecutiveFailures": 0
     },
     {
@@ -4284,8 +4856,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:03.212Z",
-      "lastOkAt": "2026-12-04T13:56:03.212Z",
+      "checkedAt": "2026-12-05T11:24:32.501Z",
+      "lastOkAt": "2026-12-05T11:24:32.501Z",
       "consecutiveFailures": 0
     },
     {
@@ -4295,21 +4867,20 @@
       "status": "not-ready",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.513",
-      "checkedAt": "2026-12-04T13:56:03.254Z",
-      "lastOkAt": "2026-12-04T13:56:03.254Z",
+      "checkedAt": "2026-12-05T11:24:32.518Z",
+      "lastOkAt": "2026-12-05T11:24:32.518Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HN9zeDENgm1NyHyhiH3cPWb2U4UYAzsx5MRR6u6sQFEyAfC",
       "endpoint": "https://fleet-miner-02.tail757879.ts.net",
       "source": "github-issue",
-      "status": "error",
-      "error": "The operation was aborted due to timeout",
+      "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:03.442Z",
-      "lastOkAt": "2026-12-03T14:18:50.389Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:32.534Z",
+      "lastOkAt": "2026-12-05T11:24:32.534Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5HNNYYvYufD2TXh4EuDSMRBdXRGMB8rWuRmsN2SMNkxiBFCh",
@@ -4318,8 +4889,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:03.470Z",
-      "lastOkAt": "2026-12-04T13:56:03.470Z",
+      "checkedAt": "2026-12-05T11:24:32.587Z",
+      "lastOkAt": "2026-12-05T11:24:32.587Z",
       "consecutiveFailures": 0
     },
     {
@@ -4329,8 +4900,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:03.604Z",
-      "lastOkAt": "2026-12-04T13:56:03.604Z",
+      "checkedAt": "2026-12-05T11:24:32.600Z",
+      "lastOkAt": "2026-12-05T11:24:32.600Z",
       "consecutiveFailures": 0
     },
     {
@@ -4338,22 +4909,23 @@
       "endpoint": "https://m41.flopmesh.com",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:03.640Z",
-      "lastOkAt": "2026-12-04T13:56:03.640Z",
+      "checkedAt": "2026-12-05T11:24:32.610Z",
+      "lastOkAt": "2026-12-05T11:24:32.610Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HQFCMrWPiTVp2JDughcp3FAHBv1p5D3hovxKbNmEHiyNteT",
       "endpoint": "https://m19.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "ok",
+      "status": "error",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.599",
-      "checkedAt": "2026-12-04T13:56:03.735Z",
+      "checkedAt": "2026-12-05T11:24:32.840Z",
       "lastOkAt": "2026-12-04T13:56:03.735Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5HQH8TgSutm7kTa4xF82MipuTiJfffRnWNSEDSMaAmHj7WoK",
@@ -4362,8 +4934,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:03.958Z",
-      "lastOkAt": "2026-12-04T13:56:03.958Z",
+      "checkedAt": "2026-12-05T11:24:32.886Z",
+      "lastOkAt": "2026-12-05T11:24:32.886Z",
       "consecutiveFailures": 0
     },
     {
@@ -4372,9 +4944,9 @@
       "source": "github-issue",
       "status": "ok",
       "model": "qwen/qwen3-8b",
-      "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:04.041Z",
-      "lastOkAt": "2026-12-04T13:56:04.041Z",
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:32.915Z",
+      "lastOkAt": "2026-12-05T11:24:32.915Z",
       "consecutiveFailures": 0
     },
     {
@@ -4384,8 +4956,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:04.221Z",
-      "lastOkAt": "2026-12-04T13:56:04.221Z",
+      "checkedAt": "2026-12-05T11:24:33.005Z",
+      "lastOkAt": "2026-12-05T11:24:33.005Z",
       "consecutiveFailures": 0
     },
     {
@@ -4395,8 +4967,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:04.566Z",
-      "lastOkAt": "2026-12-04T13:56:04.566Z",
+      "checkedAt": "2026-12-05T11:24:33.042Z",
+      "lastOkAt": "2026-12-05T11:24:33.042Z",
       "consecutiveFailures": 0
     },
     {
@@ -4406,30 +4978,30 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:56:04.788Z",
-      "lastOkAt": "2026-12-04T13:56:04.788Z",
+      "checkedAt": "2026-12-05T11:24:33.070Z",
+      "lastOkAt": "2026-12-05T11:24:33.070Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HU1m4HkfG454y29KSxKYQ3Z5M75jqmSbtVGW5SnEDw2LkUV",
       "endpoint": "https://flop.kamidock.cc:9443",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.520",
-      "checkedAt": "2026-12-04T13:56:04.809Z",
-      "lastOkAt": "2026-12-04T13:56:04.809Z",
+      "checkedAt": "2026-12-05T11:24:33.108Z",
+      "lastOkAt": "2026-12-05T11:24:33.108Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HVPc7Co8fifPukR8afQSKQFb76NKbSWV8fR7zXw6oJVjKfP",
       "endpoint": "https://m5.gridnode-ops.net",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:04.981Z",
-      "lastOkAt": "2026-12-04T13:56:04.981Z",
+      "checkedAt": "2026-12-05T11:24:33.164Z",
+      "lastOkAt": "2026-12-05T11:24:33.164Z",
       "consecutiveFailures": 0
     },
     {
@@ -4439,8 +5011,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:56:05.138Z",
-      "lastOkAt": "2026-12-04T13:56:05.138Z",
+      "checkedAt": "2026-12-05T11:24:33.177Z",
+      "lastOkAt": "2026-12-05T11:24:33.177Z",
       "consecutiveFailures": 0
     },
     {
@@ -4450,8 +5022,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:05.149Z",
-      "lastOkAt": "2026-12-04T13:56:05.149Z",
+      "checkedAt": "2026-12-05T11:24:33.182Z",
+      "lastOkAt": "2026-12-05T11:24:33.182Z",
       "consecutiveFailures": 0
     },
     {
@@ -4459,10 +5031,10 @@
       "endpoint": "https://m3.gridnode-ops.net",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-4b",
+      "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:05.266Z",
-      "lastOkAt": "2026-12-04T13:56:05.266Z",
+      "checkedAt": "2026-12-05T11:24:33.202Z",
+      "lastOkAt": "2026-12-05T11:24:33.202Z",
       "consecutiveFailures": 0
     },
     {
@@ -4472,8 +5044,19 @@
       "status": "ok",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:05.559Z",
-      "lastOkAt": "2026-12-04T13:56:05.559Z",
+      "checkedAt": "2026-12-05T11:24:33.209Z",
+      "lastOkAt": "2026-12-05T11:24:33.209Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5HYsgRiBY1aUDwZQvaUMMafzH4yN1oBxCJfjR2gMWUwFGwZ7",
+      "endpoint": "https://flop.opic.me",
+      "source": "github-issue",
+      "status": "not-ready",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:33.264Z",
+      "lastOkAt": "2026-12-05T11:24:33.264Z",
       "consecutiveFailures": 0
     },
     {
@@ -4483,8 +5066,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:05.708Z",
-      "lastOkAt": "2026-12-04T13:56:05.708Z",
+      "checkedAt": "2026-12-05T11:24:33.299Z",
+      "lastOkAt": "2026-12-05T11:24:33.299Z",
       "consecutiveFailures": 0
     },
     {
@@ -4494,8 +5077,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:05.748Z",
-      "lastOkAt": "2026-12-04T13:56:05.748Z",
+      "checkedAt": "2026-12-05T11:24:33.305Z",
+      "lastOkAt": "2026-12-05T11:24:33.305Z",
       "consecutiveFailures": 0
     },
     {
@@ -4505,8 +5088,8 @@
       "status": "ok",
       "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:05.772Z",
-      "lastOkAt": "2026-12-04T13:56:05.772Z",
+      "checkedAt": "2026-12-05T11:24:33.575Z",
+      "lastOkAt": "2026-12-05T11:24:33.575Z",
       "consecutiveFailures": 0
     },
     {
@@ -4516,19 +5099,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:05.979Z",
-      "lastOkAt": "2026-12-04T13:56:05.979Z",
+      "checkedAt": "2026-12-05T11:24:33.630Z",
+      "lastOkAt": "2026-12-05T11:24:33.630Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5Hb9YKuWTejdAXrtzP1a91me3AzmNFmWQ1q5k6PdGn1chTNf",
       "endpoint": "https://antju.5-am.fr",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:06.173Z",
-      "lastOkAt": "2026-12-04T13:56:06.173Z",
+      "checkedAt": "2026-12-05T11:24:33.642Z",
+      "lastOkAt": "2026-12-05T11:24:33.642Z",
       "consecutiveFailures": 0
     },
     {
@@ -4536,44 +5119,43 @@
       "endpoint": "https://m46.flopmesh.com",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:06.173Z",
-      "lastOkAt": "2026-12-04T13:56:06.173Z",
+      "checkedAt": "2026-12-05T11:24:33.717Z",
+      "lastOkAt": "2026-12-05T11:24:33.717Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HbcKhSiRPnLBATaN9NS8EA5AFRfVGczKnA5h4DK7J5A6NLE",
       "endpoint": "https://216-81-248-135.sslip.io",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 502",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
-      "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:06.280Z",
-      "lastOkAt": "2026-12-03T14:18:52.454Z",
-      "consecutiveFailures": 1
+      "workerVersion": "0.1.603",
+      "checkedAt": "2026-12-05T11:24:33.932Z",
+      "lastOkAt": "2026-12-05T11:24:33.932Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5HdPucx5mdAFXeYy91Ym3TgbrmeUcPs39GkJxhUfVi7s6ahv",
       "endpoint": "https://flop-miner.tailc7a1e4.ts.net",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.520",
-      "checkedAt": "2026-12-04T13:56:06.283Z",
-      "lastOkAt": "2026-12-04T13:56:06.283Z",
+      "checkedAt": "2026-12-05T11:24:33.960Z",
+      "lastOkAt": "2026-12-05T11:24:33.960Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HdW1V3goAfeRUJAPpr7cNWoHrSfvCJFsskUZmf4DYMo1dPY",
       "endpoint": "https://s0.k45tv9j2.flop.surf.computer",
       "source": "github-issue",
-      "status": "ok",
+      "status": "not-ready",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:06.391Z",
-      "lastOkAt": "2026-12-04T13:56:06.391Z",
+      "checkedAt": "2026-12-05T11:24:34.082Z",
+      "lastOkAt": "2026-12-05T11:24:34.082Z",
       "consecutiveFailures": 0
     },
     {
@@ -4583,8 +5165,19 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:56:06.391Z",
-      "lastOkAt": "2026-12-04T13:56:06.391Z",
+      "checkedAt": "2026-12-05T11:24:34.087Z",
+      "lastOkAt": "2026-12-05T11:24:34.087Z",
+      "consecutiveFailures": 0
+    },
+    {
+      "account": "5HdcimgGrWmKbwCnJnCFAarcvTLkDkhU7y25kve4FiNVpnJZ",
+      "endpoint": "https://miner15.flopturnriver.dev",
+      "source": "github-issue",
+      "status": "ok",
+      "model": "qwen/qwen3-8b",
+      "workerVersion": "0.1.544",
+      "checkedAt": "2026-12-05T11:24:34.132Z",
+      "lastOkAt": "2026-12-05T11:24:34.132Z",
       "consecutiveFailures": 0
     },
     {
@@ -4594,8 +5187,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:06.417Z",
-      "lastOkAt": "2026-12-04T13:56:06.417Z",
+      "checkedAt": "2026-12-05T11:24:34.181Z",
+      "lastOkAt": "2026-12-05T11:24:34.181Z",
       "consecutiveFailures": 0
     },
     {
@@ -4603,33 +5196,35 @@
       "endpoint": "https://m43.flopmesh.com",
       "source": "github-issue",
       "status": "ok",
-      "model": "qwen/qwen3-14b",
+      "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:06.509Z",
-      "lastOkAt": "2026-12-04T13:56:06.509Z",
+      "checkedAt": "2026-12-05T11:24:34.204Z",
+      "lastOkAt": "2026-12-05T11:24:34.204Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HfuBDCTauS4zwrZFXCvTcHnynTGwfMp3Tr4uukNw7FdEKTB",
       "endpoint": "https://lines-yang-cached-renewable.trycloudflare.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "getaddrinfo ENOTFOUND lines-yang-cached-renewable.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:06.510Z",
+      "checkedAt": "2026-12-05T11:24:34.258Z",
       "lastOkAt": "2026-12-04T13:56:06.510Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5Hg59NYJPzon9L723DJQBB2cvNP7fQ88m8SSnuXzYW31qDQb",
       "endpoint": "https://industry-weblogs-pirates-specifically.trycloudflare.com",
       "source": "github-issue",
-      "status": "not-ready",
+      "status": "error",
+      "error": "getaddrinfo ENOTFOUND industry-weblogs-pirates-specifically.trycloudflare.com",
       "model": "qwen/qwen3-1.7b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:06.522Z",
+      "checkedAt": "2026-12-05T11:24:34.267Z",
       "lastOkAt": "2026-12-04T13:56:06.522Z",
-      "consecutiveFailures": 0
+      "consecutiveFailures": 1
     },
     {
       "account": "5HgCihNNfNEWqEUzpZ3bvtpuX5pshhk32qTwGXBtfJa5Ggz4",
@@ -4638,8 +5233,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:06.559Z",
-      "lastOkAt": "2026-12-04T13:56:06.559Z",
+      "checkedAt": "2026-12-05T11:24:34.267Z",
+      "lastOkAt": "2026-12-05T11:24:34.267Z",
       "consecutiveFailures": 0
     },
     {
@@ -4647,12 +5242,12 @@
       "endpoint": "https://m15.mn.brilliantnodes.com",
       "source": "github-issue",
       "status": "error",
-      "error": "info-proof HTTP 503",
+      "error": "info-proof HTTP 502",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:06.707Z",
+      "checkedAt": "2026-12-05T11:24:34.276Z",
       "lastOkAt": "2026-12-03T14:18:53.320Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5Hh4nv6ZdkNcUaeZ1yfHJY1UM1cw7cgK4YYW8pxctGid9shr",
@@ -4661,8 +5256,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:06.710Z",
-      "lastOkAt": "2026-12-04T13:56:06.710Z",
+      "checkedAt": "2026-12-05T11:24:34.381Z",
+      "lastOkAt": "2026-12-05T11:24:34.381Z",
       "consecutiveFailures": 0
     },
     {
@@ -4672,8 +5267,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:56:06.713Z",
-      "lastOkAt": "2026-12-04T13:56:06.713Z",
+      "checkedAt": "2026-12-05T11:24:34.394Z",
+      "lastOkAt": "2026-12-05T11:24:34.394Z",
       "consecutiveFailures": 0
     },
     {
@@ -4683,8 +5278,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:06.829Z",
-      "lastOkAt": "2026-12-04T13:56:06.829Z",
+      "checkedAt": "2026-12-05T11:24:34.465Z",
+      "lastOkAt": "2026-12-05T11:24:34.465Z",
       "consecutiveFailures": 0
     },
     {
@@ -4694,8 +5289,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:06.881Z",
-      "lastOkAt": "2026-12-04T13:56:06.881Z",
+      "checkedAt": "2026-12-05T11:24:34.474Z",
+      "lastOkAt": "2026-12-05T11:24:34.474Z",
       "consecutiveFailures": 0
     },
     {
@@ -4705,8 +5300,8 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:06.928Z",
-      "lastOkAt": "2026-12-04T13:56:06.928Z",
+      "checkedAt": "2026-12-05T11:24:34.528Z",
+      "lastOkAt": "2026-12-05T11:24:34.528Z",
       "consecutiveFailures": 0
     },
     {
@@ -4716,8 +5311,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.537",
-      "checkedAt": "2026-12-04T13:56:07.061Z",
-      "lastOkAt": "2026-12-04T13:56:07.061Z",
+      "checkedAt": "2026-12-05T11:24:34.595Z",
+      "lastOkAt": "2026-12-05T11:24:34.595Z",
       "consecutiveFailures": 0
     },
     {
@@ -4727,8 +5322,8 @@
       "status": "ok",
       "model": "qwen/qwen2.5-14b-instruct",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:07.174Z",
-      "lastOkAt": "2026-12-04T13:56:07.174Z",
+      "checkedAt": "2026-12-05T11:24:34.595Z",
+      "lastOkAt": "2026-12-05T11:24:34.595Z",
       "consecutiveFailures": 0
     },
     {
@@ -4738,8 +5333,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.557",
-      "checkedAt": "2026-12-04T13:56:07.195Z",
-      "lastOkAt": "2026-12-04T13:56:07.195Z",
+      "checkedAt": "2026-12-05T11:24:34.646Z",
+      "lastOkAt": "2026-12-05T11:24:34.646Z",
       "consecutiveFailures": 0
     },
     {
@@ -4749,21 +5344,20 @@
       "status": "ok",
       "model": "qwen/qwen3-14b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:07.204Z",
-      "lastOkAt": "2026-12-04T13:56:07.204Z",
+      "checkedAt": "2026-12-05T11:24:34.669Z",
+      "lastOkAt": "2026-12-05T11:24:34.669Z",
       "consecutiveFailures": 0
     },
     {
       "account": "5HnBL6oNTsRNoRJM75TJ7y5yWzpdGoV9BWsGXvzvQLTcCDbD",
       "endpoint": "https://m3.mn.brilliantnodes.com",
       "source": "github-issue",
-      "status": "error",
-      "error": "info-proof HTTP 503",
+      "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.575",
-      "checkedAt": "2026-12-04T13:56:07.236Z",
-      "lastOkAt": "2026-12-03T14:18:54.480Z",
-      "consecutiveFailures": 1
+      "checkedAt": "2026-12-05T11:24:34.771Z",
+      "lastOkAt": "2026-12-05T11:24:34.771Z",
+      "consecutiveFailures": 0
     },
     {
       "account": "5Hpa8uFfvNNe4gcri35NfrRQkMUpixS2dZZnjVoTetAnMjki",
@@ -4773,9 +5367,9 @@
       "error": "fetch failed",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:07.433Z",
+      "checkedAt": "2026-12-05T11:24:34.881Z",
       "lastOkAt": "2026-12-03T14:18:54.530Z",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 2
     },
     {
       "account": "5HpfgZps1hXDrb5wcLSnxjTGuTZctCbWvTa9K8oTvx4cvJ9M",
@@ -4784,8 +5378,8 @@
       "status": "not-ready",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.603",
-      "checkedAt": "2026-12-04T13:56:07.452Z",
-      "lastOkAt": "2026-12-04T13:56:07.452Z",
+      "checkedAt": "2026-12-05T11:24:34.890Z",
+      "lastOkAt": "2026-12-05T11:24:34.890Z",
       "consecutiveFailures": 0
     },
     {
@@ -4795,8 +5389,8 @@
       "status": "ok",
       "model": "qwen/qwen3-4b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:07.489Z",
-      "lastOkAt": "2026-12-04T13:56:07.489Z",
+      "checkedAt": "2026-12-05T11:24:34.910Z",
+      "lastOkAt": "2026-12-05T11:24:34.910Z",
       "consecutiveFailures": 0
     },
     {
@@ -4806,8 +5400,8 @@
       "status": "ok",
       "model": "qwen/qwen3-8b",
       "workerVersion": "0.1.544",
-      "checkedAt": "2026-12-04T13:56:07.515Z",
-      "lastOkAt": "2026-12-04T13:56:07.515Z",
+      "checkedAt": "2026-12-05T11:24:35.017Z",
+      "lastOkAt": "2026-12-05T11:24:35.017Z",
       "consecutiveFailures": 0
     }
   ]
