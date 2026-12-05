@@ -5,9 +5,10 @@ name: Daily
 # 2. prune:    open a PR removing miners that failed N consecutive daily checks.
 # 3. discover: open a PR adding newly found, verified miners.
 #
-# PRs opened with GITHUB_TOKEN do not trigger other workflows, so check-pr does not re-run on them;
-# their entries were verified by this workflow. Requires Settings → Actions → "Allow GitHub
-# Actions to create and approve pull requests".
+# The prune and discover PRs are pushed and opened with a GitHub App token (repo variable BOT_APP_ID,
+# secret BOT_APP_PRIVATE_KEY), not GITHUB_TOKEN: events caused by GITHUB_TOKEN start no workflows,
+# so check-pr, a required check, would never run on them. With the App token it re-verifies them
+# like any other PR. The App needs Contents and Pull requests (read and write) on this repo only.
 on:
   schedule:
     - cron: "23 4 * * *"
@@ -19,8 +20,7 @@ on:
         default: true
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 concurrency:
   group: daily
@@ -30,6 +30,8 @@ jobs:
   snapshot:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    permissions:
+      contents: write # push to the data branch
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -78,6 +80,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false # open-pr.sh pushes with the App token
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -87,9 +91,18 @@ jobs:
         with:
           name: snapshot
           path: snapshot
+      # Minted here, not at the start: App tokens expire after 1 hour.
+      - id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ vars.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
       - name: Open prune PR
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          BOT_SLUG: ${{ steps.app-token.outputs.app-slug }}
         run: |
           node scripts/prune.mjs --snapshot snapshot/registry.json > pr-body.md
           cat pr-body.md
@@ -101,6 +114,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false # open-pr.sh pushes with the App token
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -118,9 +133,18 @@ jobs:
         with:
           name: discovery
           path: data/discovered/
+      # Minted here, not at the start: App tokens expire after 1 hour.
+      - id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          app-id: ${{ vars.BOT_APP_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
       - name: Open discovery PR
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          BOT_SLUG: ${{ steps.app-token.outputs.app-slug }}
         run: |
           { echo "Miners found by discovery whose proof verified, whose session key is bound to the account, and which are active on chain."; echo; echo '```'; cat promote.txt; echo '```'; } > pr-body.md
           .github/scripts/open-pr.sh bot/discover "Add miners found by discovery" pr-body.md
