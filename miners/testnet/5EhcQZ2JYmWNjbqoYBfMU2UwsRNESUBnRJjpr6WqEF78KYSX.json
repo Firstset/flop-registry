@@ -1,0 +1,10 @@
+{
+  "account": "5EhcQZ2JYmWNjbqoYBfMU2UwsRNESUBnRJjpr6WqEF78KYSX",
+  "endpoint": "https://m01-hz.jiuzhi.ltd",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3050",
+    "https://github.com/flop-labs/network/issues/3013",
+    "https://github.com/flop-labs/network/issues/2999"
+  ]
+}

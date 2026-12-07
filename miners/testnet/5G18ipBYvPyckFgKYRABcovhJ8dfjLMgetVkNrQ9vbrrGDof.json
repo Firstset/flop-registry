@@ -1,0 +1,17 @@
+{
+  "account": "5G18ipBYvPyckFgKYRABcovhJ8dfjLMgetVkNrQ9vbrrGDof",
+  "endpoint": "https://miner.flopminer.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3027",
+    "https://github.com/flop-labs/network/issues/3002",
+    "https://github.com/flop-labs/network/issues/2572",
+    "https://github.com/flop-labs/network/issues/2254",
+    "https://github.com/flop-labs/network/issues/2204",
+    "https://github.com/flop-labs/network/issues/2100",
+    "https://github.com/flop-labs/network/issues/2083",
+    "https://github.com/flop-labs/network/issues/1928",
+    "https://github.com/flop-labs/network/issues/1920",
+    "https://github.com/flop-labs/network/issues/1691"
+  ]
+}

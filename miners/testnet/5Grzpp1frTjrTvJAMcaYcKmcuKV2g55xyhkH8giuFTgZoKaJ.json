@@ -1,0 +1,8 @@
+{
+  "account": "5Grzpp1frTjrTvJAMcaYcKmcuKV2g55xyhkH8giuFTgZoKaJ",
+  "endpoint": "https://pam-pc.taila7fe06.ts.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1517"
+  ]
+}

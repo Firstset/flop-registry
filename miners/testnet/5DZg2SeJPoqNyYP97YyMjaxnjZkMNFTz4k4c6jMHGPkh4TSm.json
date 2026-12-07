@@ -1,0 +1,8 @@
+{
+  "account": "5DZg2SeJPoqNyYP97YyMjaxnjZkMNFTz4k4c6jMHGPkh4TSm",
+  "endpoint": "https://miner.anabelcouscous.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1919"
+  ]
+}

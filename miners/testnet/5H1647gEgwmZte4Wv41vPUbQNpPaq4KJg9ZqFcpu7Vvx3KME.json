@@ -1,0 +1,9 @@
+{
+  "account": "5H1647gEgwmZte4Wv41vPUbQNpPaq4KJg9ZqFcpu7Vvx3KME",
+  "endpoint": "https://m1.digitalassetnet.work",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2760",
+    "https://github.com/flop-labs/network/issues/2298"
+  ]
+}

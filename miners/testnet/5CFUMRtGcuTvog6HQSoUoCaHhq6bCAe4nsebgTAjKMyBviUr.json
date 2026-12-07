@@ -1,0 +1,10 @@
+{
+  "account": "5CFUMRtGcuTvog6HQSoUoCaHhq6bCAe4nsebgTAjKMyBviUr",
+  "endpoint": "https://ixioniste-flop.duckdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2797",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7318622571",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7331060348"
+  ]
+}

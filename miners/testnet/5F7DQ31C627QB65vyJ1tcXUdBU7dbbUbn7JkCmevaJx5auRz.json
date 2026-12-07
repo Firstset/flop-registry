@@ -1,0 +1,10 @@
+{
+  "account": "5F7DQ31C627QB65vyJ1tcXUdBU7dbbUbn7JkCmevaJx5auRz",
+  "endpoint": "https://m11.flop.outcrop.vc",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2684",
+    "https://github.com/flop-labs/network/issues/2071",
+    "https://github.com/flop-labs/network/issues/2684#issuecomment-7459799877"
+  ]
+}

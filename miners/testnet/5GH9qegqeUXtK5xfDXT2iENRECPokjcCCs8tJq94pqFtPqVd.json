@@ -1,0 +1,8 @@
+{
+  "account": "5GH9qegqeUXtK5xfDXT2iENRECPokjcCCs8tJq94pqFtPqVd",
+  "endpoint": "https://miner01.flop.nansen.ai",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1772"
+  ]
+}

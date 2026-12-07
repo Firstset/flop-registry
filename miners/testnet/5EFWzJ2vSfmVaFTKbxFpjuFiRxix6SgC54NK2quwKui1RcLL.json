@@ -1,0 +1,8 @@
+{
+  "account": "5EFWzJ2vSfmVaFTKbxFpjuFiRxix6SgC54NK2quwKui1RcLL",
+  "endpoint": "https://flop-test-3.maro.dpdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2460#issuecomment-7448362483"
+  ]
+}

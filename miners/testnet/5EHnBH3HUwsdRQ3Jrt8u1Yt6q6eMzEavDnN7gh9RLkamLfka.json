@@ -1,0 +1,8 @@
+{
+  "account": "5EHnBH3HUwsdRQ3Jrt8u1Yt6q6eMzEavDnN7gh9RLkamLfka",
+  "endpoint": "https://miner.flaffargue.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2899"
+  ]
+}

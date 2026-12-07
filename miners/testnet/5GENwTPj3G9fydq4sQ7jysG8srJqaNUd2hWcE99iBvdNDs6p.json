@@ -1,0 +1,9 @@
+{
+  "account": "5GENwTPj3G9fydq4sQ7jysG8srJqaNUd2hWcE99iBvdNDs6p",
+  "endpoint": "https://miner.dasrio.dpdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2814",
+    "https://github.com/flop-labs/network/issues/2748"
+  ]
+}

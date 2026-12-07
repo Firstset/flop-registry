@@ -1,0 +1,8 @@
+{
+  "account": "5EfSPZVxV7p1VWBkgC1SBgF2Gz9rE7FudiZXdycoMCQPbUY7",
+  "endpoint": "https://miner.validotgo.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1888"
+  ]
+}

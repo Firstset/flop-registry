@@ -1,0 +1,9 @@
+{
+  "account": "5GLEwvSBsrEy1t9tKrC3ZTnodaQhszauhwTW1H8AR1oBuPdG",
+  "endpoint": "https://miner.tuethong.online",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3043",
+    "https://github.com/flop-labs/network/issues/2711"
+  ]
+}

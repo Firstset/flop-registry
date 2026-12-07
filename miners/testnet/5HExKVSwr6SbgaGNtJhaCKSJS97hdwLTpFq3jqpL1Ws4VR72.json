@@ -1,0 +1,8 @@
+{
+  "account": "5HExKVSwr6SbgaGNtJhaCKSJS97hdwLTpFq3jqpL1Ws4VR72",
+  "endpoint": "https://plank-dimness-difficult.ngrok-free.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1908"
+  ]
+}

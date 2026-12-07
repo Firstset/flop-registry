@@ -1,0 +1,8 @@
+{
+  "account": "5Dea3LnTcRmgczH1uMDruDc2MPq4j2VNAPyg8kY7LsK6UNqT",
+  "endpoint": "https://flop-miner-bub.vercel.app",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2858"
+  ]
+}

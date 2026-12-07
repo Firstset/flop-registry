@@ -1,0 +1,8 @@
+{
+  "account": "5Dvm1ydsCKhH6NB6LJXjyhZed6CjnFYMP8Yir6LAGTAQv3S2",
+  "endpoint": "https://miner02.miner.srv1550481.hstgr.cloud",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1679"
+  ]
+}

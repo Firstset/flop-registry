@@ -1,0 +1,8 @@
+{
+  "account": "5FAKFH4kAEqX6SApFdfGLm9fdV61qKg41Z2nLJ2gMvHJ1ifH",
+  "endpoint": "https://miner.gintoki.site",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2881"
+  ]
+}
