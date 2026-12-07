@@ -1,0 +1,8 @@
+{
+  "account": "5Fugpv1Me99uW5R88poCADpetHdKxuVUWBqmbnshpAV39amh",
+  "endpoint": "https://flop.boardblackex.work",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3076"
+  ]
+}
