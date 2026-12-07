@@ -1,9 +1,0 @@
-{
-  "account": "5CSX7CaoQLr8zW69VQMrDcg7i395cSQ6ZRk4owX6A69jXkoS",
-  "endpoint": "https://flop-worker.skypool.xyz",
-  "source": "github-issue",
-  "references": [
-    "https://github.com/flop-labs/network/issues/1550#issuecomment-7211286970",
-    "https://github.com/flop-labs/network/issues/1550#issuecomment-7249876379"
-  ]
-}
