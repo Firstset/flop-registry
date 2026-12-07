@@ -1,0 +1,10 @@
+{
+  "account": "5DaWa18j4d4viaqzWxCzeceJkUQVew7DLCs5snp9AQg9PnhA",
+  "endpoint": "https://flop-miner.tail8b5637.ts.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2695",
+    "https://github.com/flop-labs/network/issues/2370",
+    "https://github.com/flop-labs/network/issues/2208"
+  ]
+}

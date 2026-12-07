@@ -1,0 +1,10 @@
+{
+  "account": "5EjdCZbhdrNyK8CCybkJrZqP8d3fdWp1dhuB9Fqf4EtgtoY7",
+  "endpoint": "https://flop.sonicnode.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2966",
+    "https://github.com/flop-labs/network/issues/1627",
+    "https://github.com/flop-labs/network/issues/2966#issuecomment-7453523879"
+  ]
+}

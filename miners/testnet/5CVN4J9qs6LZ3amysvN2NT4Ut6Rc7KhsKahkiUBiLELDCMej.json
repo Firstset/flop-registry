@@ -1,0 +1,8 @@
+{
+  "account": "5CVN4J9qs6LZ3amysvN2NT4Ut6Rc7KhsKahkiUBiLELDCMej",
+  "endpoint": "https://wispy-gender-briar.ngrok-free.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2902"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "account": "5EjVv3XaiHRjvdmBhNtED1Sj5FEnnScPGGRgPWoBSmyfMcMR",
+  "endpoint": "https://aer-b650m-gaming-plus-wifi.tailc4c919.ts.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2640",
+    "https://github.com/flop-labs/network/issues/2163",
+    "https://github.com/flop-labs/network/issues/2138",
+    "https://github.com/flop-labs/network/issues/1927"
+  ]
+}

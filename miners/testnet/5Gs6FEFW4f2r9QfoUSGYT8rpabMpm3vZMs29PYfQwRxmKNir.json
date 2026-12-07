@@ -1,0 +1,8 @@
+{
+  "account": "5Gs6FEFW4f2r9QfoUSGYT8rpabMpm3vZMs29PYfQwRxmKNir",
+  "endpoint": "https://m80.binloan.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3080"
+  ]
+}

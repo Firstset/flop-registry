@@ -1,0 +1,9 @@
+{
+  "account": "5HRT3TQSBZYdpcjRX6sLoeYCYRcoLHV1GuBtB5FK5jerkraf",
+  "endpoint": "https://miner17.anguschen.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2418#issuecomment-7474793210",
+    "https://github.com/flop-labs/network/issues/2460#issuecomment-7474816889"
+  ]
+}

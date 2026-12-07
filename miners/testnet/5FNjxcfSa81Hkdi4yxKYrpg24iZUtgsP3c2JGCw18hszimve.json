@@ -1,0 +1,8 @@
+{
+  "account": "5FNjxcfSa81Hkdi4yxKYrpg24iZUtgsP3c2JGCw18hszimve",
+  "endpoint": "https://cmvflop.download",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2619"
+  ]
+}
