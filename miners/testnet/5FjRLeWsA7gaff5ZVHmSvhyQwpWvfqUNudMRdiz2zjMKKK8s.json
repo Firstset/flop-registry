@@ -1,0 +1,8 @@
+{
+  "account": "5FjRLeWsA7gaff5ZVHmSvhyQwpWvfqUNudMRdiz2zjMKKK8s",
+  "endpoint": "https://miner1.supadope.app",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3085"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "account": "5FL6vbdXQxs8nUATsjaJFz8Zqfi6xzP7HG9etiw5eRsATfrF",
+  "endpoint": "https://12horses.duckdns.org:15884",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3005",
+    "https://github.com/flop-labs/network/issues/2460#issuecomment-7459920864"
+  ]
+}
