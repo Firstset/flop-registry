@@ -42,6 +42,17 @@ jobs:
           set +e
           node scripts/check-pr.mjs
           echo "exit=$?" >> "$GITHUB_OUTPUT"
+          if [ ! -f check/result.json ]; then
+            # The check crashed before writing a result (e.g. an RPC or mailbox outage): say so on
+            # the PR instead of leaving a red check with no report. Verdict "error": no labels change.
+            mkdir -p check
+            printf '%s\n' '<!-- miner-registry-check -->' '## Miner registry check: ⚠️ could not run' '' \
+              "The check hit an error before it could verify your entries ([log]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)). This is not a problem with your PR: a maintainer will re-run it." \
+              > check/report.md
+            echo "verdict=error" >> "$GITHUB_OUTPUT"
+            echo "automerge=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           echo "verdict=$(jq -r .verdict check/result.json)" >> "$GITHUB_OUTPUT"
           echo "automerge=$(jq -r .autoMergeEligible check/result.json)" >> "$GITHUB_OUTPUT"
 
@@ -55,7 +66,9 @@ jobs:
             set -- $l; gh label create "$1" --color "$2" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
           done
           gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body-file check/report.md --edit-last --create-if-none
-          if [ "${{ steps.check.outputs.verdict }}" = pass ]; then
+          if [ "${{ steps.check.outputs.verdict }}" = error ]; then
+            : # crashed: leave labels as they were
+          elif [ "${{ steps.check.outputs.verdict }}" = pass ]; then
             gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label registry:verified --remove-label registry:needs-changes || true
           else
             gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --add-label registry:needs-changes --remove-label registry:verified || true
