@@ -1,12 +1,4 @@
 {
   "account": "5F1qbb8ReZNYhqLAs5HkckPNkhtQnYWh3pMdthuqEEF61Gth",
-  "endpoint": "https://m13.ambitiouslabs.duckdns.org",
-  "source": "github-issue",
-  "references": [
-    "https://github.com/flop-labs/network/issues/2349",
-    "https://github.com/flop-labs/network/issues/2281",
-    "https://github.com/flop-labs/network/issues/1884#issuecomment-7279769393",
-    "https://github.com/flop-labs/network/issues/1884#issuecomment-7281354432",
-    "https://github.com/flop-labs/network/issues/1338#issuecomment-7314210988"
-  ]
+  "endpoint": "https://m13.ambitiouslabs.duckdns.org"
 }
