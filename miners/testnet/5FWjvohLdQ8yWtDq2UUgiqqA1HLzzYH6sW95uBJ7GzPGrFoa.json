@@ -1,6 +1,6 @@
 {
   "account": "5FWjvohLdQ8yWtDq2UUgiqqA1HLzzYH6sW95uBJ7GzPGrFoa",
-  "endpoint": "https://gpu-node.tail4ed740.ts.net:8443",
+  "endpoint": "https://gpu-node.tail4ed740.ts.net",
   "source": "github-issue",
   "references": [
     "https://github.com/flop-labs/network/issues/1884#issuecomment-7291590367",
