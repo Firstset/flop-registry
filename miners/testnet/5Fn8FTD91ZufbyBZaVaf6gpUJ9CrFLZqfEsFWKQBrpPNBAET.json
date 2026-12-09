@@ -1,9 +1,1 @@
-{
-  "account": "5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET",
-  "endpoint": "https://miner4.139-180-221-243.sslip.io",
-  "source": "github-issue",
-  "references": [
-    "https://github.com/flop-labs/network/issues/1884#issuecomment-7383764849",
-    "https://github.com/flop-labs/network/issues/2162#issuecomment-7383776284"
-  ]
-}
+{"account":"5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET","endpoint":"https://miner4.45-63-12-155.sslip.io","references":["https://github.com/flop-labs/network/issues/1884#issuecomment-7539678427","https://github.com/flop-labs/network/issues/2162#issuecomment-7539695339"],"source":"github-issue"}
