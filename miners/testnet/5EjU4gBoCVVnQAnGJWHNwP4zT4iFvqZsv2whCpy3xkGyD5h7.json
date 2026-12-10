@@ -1,0 +1,8 @@
+{
+  "account": "5EjU4gBoCVVnQAnGJWHNwP4zT4iFvqZsv2whCpy3xkGyD5h7",
+  "endpoint": "https://m24.euinfer.stream",
+  "source": "submitted",
+  "references": [
+    "https://euinfer.stream/miners.json"
+  ]
+}
