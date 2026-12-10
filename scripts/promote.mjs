@@ -4,8 +4,8 @@
 // Accounts already in miners/ are left alone.
 //
 // Discovery can finish an hour or more before the PR opens, and check-pr verifies again when it
-// does. So each candidate is verified again here against check-pr's hard requirements, with one
-// retry, and dropped if it fails (skip with --no-recheck).
+// does. So each candidate is verified again here against check-pr's requirements (and must be
+// ready), with one retry, and dropped if it fails (skip with --no-recheck).
 //
 //   node scripts/promote.mjs data/discovered/github.json [data/discovered/scan.json …] [--dry-run] [--no-recheck]
 
@@ -40,9 +40,11 @@ for (const f of files) {
 
 const candidates = [...best].filter(([account]) => !existsSync(new URL(`miners/${network}/${account}.json`, ROOT)));
 
-// The checks check-pr fails on (warnings such as "not ready" do not block).
+// The checks check-pr fails on, plus "not ready": check-pr only warns about it, but any warning
+// keeps the discovery PR from auto-merging, and a miner that becomes ready is found again later.
 const problem = (v) =>
   v.status === "error" ? v.error
+  : v.status === "not-ready" ? "not ready"
   : v.keyBinding?.status !== "bound" ? `session key ${v.keyBinding?.status ?? "unbound"}`
   : !(v.chain?.registered && v.chain?.isActive) ? "not an active registered miner"
   : !v.chain?.calibration ? "no calibration on chain"
