@@ -6,7 +6,7 @@
 
 import { writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
-import { connect, verifyMiner, loadOffers, normaliseEndpoint } from "../lib/verify.mjs";
+import { connect, verifyMiner, normaliseEndpoint } from "../lib/verify.mjs";
 import { loadConfig } from "../lib/entry.mjs";
 
 const input = process.argv[2];
@@ -16,7 +16,6 @@ if (!canonical) throw new Error(`${origin} is not a valid endpoint: use https://
 
 const { network } = await loadConfig();
 const ctx = await connect(network);
-await loadOffers(ctx);
 const v = await verifyMiner(ctx, { endpoint: origin });
 await ctx.api.disconnect();
 
