@@ -19,7 +19,7 @@
 import { readFile, readdir, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { validateEntry, ENTRY_PATH, loadConfig } from "../lib/entry.mjs";
-import { connect, verifyMiner, loadOffers } from "../lib/verify.mjs";
+import { connect, verifyMiner, offersFor } from "../lib/verify.mjs";
 
 const argv = process.argv.slice(2);
 const LOCAL = argv[0] === "--local";
@@ -85,7 +85,11 @@ if (LOCAL) {
 // --- check --------------------------------------------------------------------------------------
 const base = await baseEntries();
 const ctx = await connect(config.network);
-await loadOffers(ctx); // load the mailbox offer list once, before concurrent checks
+// Fetch the mailbox offers of only the accounts this PR touches (one small request each, instead of
+// the full 200+ page list, which got checks rate-limited). Done up front so a mailbox failure stops
+// the run as "could not run" instead of showing up as a failed check on someone's entry.
+const touched = new Set(changes.flatMap((c) => [c.path, c.previousPath]).map((p) => p && ENTRY_PATH.exec(p)?.[2]).filter(Boolean));
+for (const account of touched) await offersFor(ctx, account);
 const results = [];
 const otherFiles = [];
 
