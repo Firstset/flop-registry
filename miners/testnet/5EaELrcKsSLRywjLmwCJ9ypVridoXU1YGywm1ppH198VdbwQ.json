@@ -1,8 +1,0 @@
-{
-  "account": "5EaELrcKsSLRywjLmwCJ9ypVridoXU1YGywm1ppH198VdbwQ",
-  "endpoint": "https://trace-scratch-tell-benjamin.trycloudflare.com",
-  "source": "github-issue",
-  "references": [
-    "https://github.com/flop-labs/network/issues/1338#issuecomment-7347626172"
-  ]
-}
