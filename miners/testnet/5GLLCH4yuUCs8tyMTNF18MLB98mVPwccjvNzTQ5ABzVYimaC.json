@@ -1,6 +1,6 @@
 {
   "account": "5GLLCH4yuUCs8tyMTNF18MLB98mVPwccjvNzTQ5ABzVYimaC",
-  "endpoint": "https://flopminer1.bitctrl.io:43002",
+  "endpoint": "https://flopminer1.bitctrl.io:30002",
   "source": "github-issue",
   "references": [
     "https://github.com/flop-labs/network/issues/1090#issuecomment-7213041761",
