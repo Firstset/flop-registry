@@ -151,7 +151,17 @@ await ctx.api.disconnect();
 
 // --- verdict ------------------------------------------------------------------------------------
 const globalErrors = [];
-if (otherFiles.length && !isMaintainer && !LOCAL) globalErrors.push(`This PR changes files outside \`miners/\`: ${otherFiles.map((f) => `\`${f}\``).join(", ")}. Registration PRs may only add, change or remove entry files.`);
+if (otherFiles.length && !isMaintainer && !LOCAL) {
+  // A file under miners/ that is not an entry path is usually a misplaced entry: say where it goes.
+  const misplaced = otherFiles.filter((f) => f.startsWith("miners/"));
+  const outside = otherFiles.filter((f) => !f.startsWith("miners/"));
+  for (const f of misplaced) {
+    const account = f.match(/5[1-9A-HJ-NP-Za-km-z]{47}/)?.[0];
+    const hint = account ? ` Move it to \`miners/${config.network}/${account}.json\`.` : "";
+    globalErrors.push(`\`${f}\` is not a valid entry path: each entry is one file at \`miners/${config.network}/<account>.json\`.${hint}`);
+  }
+  if (outside.length) globalErrors.push(`This PR changes files outside \`miners/\`: ${outside.map((f) => `\`${f}\``).join(", ")}. Registration PRs may only add, change or remove entry files.`);
+}
 if (!results.length && !otherFiles.length) globalErrors.push("No changes found.");
 const failed = globalErrors.length > 0 || results.some((r) => r.errors.length);
 const verdict = failed ? "fail" : "pass";
