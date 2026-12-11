@@ -1,0 +1,9 @@
+{
+  "account": "5DSKbG1stvnEkJY6jvj1tKDycFBQcFAckikbXVjtou2DGt9x",
+  "endpoint": "https://mineur4.minerzz.bid",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2337",
+    "https://github.com/flop-labs/network/issues/83#issuecomment-7222538275"
+  ]
+}

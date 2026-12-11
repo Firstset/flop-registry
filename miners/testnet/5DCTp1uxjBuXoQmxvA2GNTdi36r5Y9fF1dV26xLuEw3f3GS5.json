@@ -1,0 +1,10 @@
+{
+  "account": "5DCTp1uxjBuXoQmxvA2GNTdi36r5Y9fF1dV26xLuEw3f3GS5",
+  "endpoint": "https://miner07.omoide33.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7629235811",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7629237015",
+    "https://github.com/flop-labs/network/issues/1338#issuecomment-7629238239"
+  ]
+}

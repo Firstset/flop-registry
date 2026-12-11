@@ -1,0 +1,10 @@
+{
+  "account": "5G6H2SLVMnggA7FvupFY7wxQUJKkiwqWRnEoJY3pxLKdTZe1",
+  "endpoint": "https://miner-01.nodekeel.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2254",
+    "https://github.com/flop-labs/network/issues/1310",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7458732858"
+  ]
+}
