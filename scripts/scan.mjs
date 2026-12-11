@@ -155,10 +155,16 @@ const knownAccounts = new Set(known.values());
 const ok = endpoints.filter((r) => r.status !== "error" && r.keyBinding?.status === "bound");
 const fresh = ok.filter((r) => !knownAccounts.has(r.account));
 
-// Coverage against the miners that are publishing signed offers right now.
-const offers = await loadOffers(ctx);
-const located = new Set([...knownAccounts, ...ok.map((r) => r.account)]);
-const coverage = { liveOfferAccounts: offers.size, locatedAccounts: [...located].filter((a) => offers.has(a)).length };
+// Coverage against the miners that are publishing signed offers right now. Only a statistic: if
+// the mailbox fails here, keep the verified results instead of losing the whole run.
+let coverage = null;
+try {
+  const offers = await loadOffers(ctx);
+  const located = new Set([...knownAccounts, ...ok.map((r) => r.account)]);
+  coverage = { liveOfferAccounts: offers.size, locatedAccounts: [...located].filter((a) => offers.has(a)).length };
+} catch (e) {
+  console.log(`coverage: skipped, mailbox offer list failed (${e.message})`);
+}
 await ctx.api.disconnect();
 
 await mkdir(new URL("data/discovered/", ROOT), { recursive: true });
@@ -167,5 +173,5 @@ await writeFile(new URL("data/discovered/scan.json", ROOT), JSON.stringify({
 }, null, 2) + "\n");
 console.log(`verified endpoints: ${ok.length}; new accounts: ${new Set(fresh.map((r) => r.account)).size} (the rest are known miners under another origin)`);
 for (const r of fresh) console.log(`  ${r.status.padEnd(9)} ${r.endpoint.padEnd(48)} ${r.account}\n            ${r.foundBy.map((f) => `${f.source}: ${f.detail}`).join("\n            ")}`);
-console.log(`coverage: ${coverage.locatedAccounts}/${coverage.liveOfferAccounts} accounts with live offers have a known endpoint`);
+if (coverage) console.log(`coverage: ${coverage.locatedAccounts}/${coverage.liveOfferAccounts} accounts with live offers have a known endpoint`);
 process.exit(0);

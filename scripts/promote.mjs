@@ -11,7 +11,7 @@
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
-import { normaliseEndpoint, connect, loadOffers, verifyMiner, pool } from "../lib/verify.mjs";
+import { normaliseEndpoint, connect, verifyMiner, pool } from "../lib/verify.mjs";
 import { loadConfig } from "../lib/entry.mjs";
 
 const argv = process.argv.slice(2);
@@ -52,8 +52,8 @@ const problem = (v) =>
 
 const dropped = new Set();
 if (recheck && candidates.length) {
+  // Offers are fetched per candidate (a few requests) instead of the mailbox's full list.
   const ctx = await connect(network, process.env.RPC_URL || undefined);
-  await loadOffers(ctx);
   await pool(candidates, 8, async ([account, { found }]) => {
     let why = problem(await verifyMiner(ctx, { endpoint: found.endpoint, account }));
     if (why) {
