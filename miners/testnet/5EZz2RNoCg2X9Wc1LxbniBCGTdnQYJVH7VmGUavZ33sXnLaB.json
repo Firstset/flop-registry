@@ -1,0 +1,13 @@
+{
+  "account": "5EZz2RNoCg2X9Wc1LxbniBCGTdnQYJVH7VmGUavZ33sXnLaB",
+  "endpoint": "https://m1.flop.fyi",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3169",
+    "https://github.com/flop-labs/network/issues/3166#issuecomment-7500073493",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7512787765",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7605793612",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7605995654",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7616996574"
+  ]
+}

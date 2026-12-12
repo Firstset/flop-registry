@@ -1,0 +1,11 @@
+{
+  "account": "5CqriBzbnaekcu4cawmxrL5wZ73j8Yn6MN14df7ffikbAPqe",
+  "endpoint": "https://api2.ficripworker.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3465",
+    "https://github.com/flop-labs/network/issues/3465#issuecomment-7608991950",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7610917400",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7611183055"
+  ]
+}

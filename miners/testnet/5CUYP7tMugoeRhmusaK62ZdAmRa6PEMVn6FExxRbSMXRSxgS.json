@@ -1,0 +1,9 @@
+{
+  "account": "5CUYP7tMugoeRhmusaK62ZdAmRa6PEMVn6FExxRbSMXRSxgS",
+  "endpoint": "https://miner-02.nodekeel.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2507",
+    "https://github.com/flop-labs/network/issues/2361"
+  ]
+}

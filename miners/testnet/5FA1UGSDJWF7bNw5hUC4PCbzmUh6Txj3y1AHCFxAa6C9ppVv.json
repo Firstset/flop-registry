@@ -1,0 +1,9 @@
+{
+  "account": "5FA1UGSDJWF7bNw5hUC4PCbzmUh6Txj3y1AHCFxAa6C9ppVv",
+  "endpoint": "https://flopminer5.0xhopa.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7626854772",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7626867707"
+  ]
+}
