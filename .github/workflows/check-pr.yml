@@ -90,7 +90,7 @@ jobs:
         run: exit 1
 
   # Off until the repository variable AUTO_MERGE is set to "true". Merges only PRs that touch
-  # nothing but entry files and pass every check with no warnings.
+  # nothing but entry files and pass every check with no warnings (readiness is only a note).
   auto-merge:
     needs: check
     if: vars.AUTO_MERGE == 'true'

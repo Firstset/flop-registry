@@ -37,7 +37,7 @@ The snapshot reports each miner as `ok`, `not-ready` (proof is valid but the min
 | `check-pr.yml` | Every PR | Verifies added, changed and removed entries, posts a report and labels the PR. Optional auto-merge. |
 | `daily.yml` | Daily | Re-verifies every entry and publishes the snapshot to the `data` branch. Opens a PR removing miners that failed 7 days in a row. Runs discovery and opens a PR adding new verified miners. |
 
-**Auto-merge.** Make `check` a required status check on `main`, then set the repository variable `AUTO_MERGE=true`. PRs that touch only entry files and pass every check with no warnings are then squash-merged. Until then, the `registry:auto-merge-eligible` label shows which PRs would merge.
+**Auto-merge.** Make `check` a required status check on `main`, then set the repository variable `AUTO_MERGE=true`. PRs that touch only entry files and pass every check with no warnings are then squash-merged (a miner that reports "not ready" is noted, not a warning). Until then, the `registry:auto-merge-eligible` label shows which PRs would merge.
 
 ## Discovery
 

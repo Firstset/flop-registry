@@ -98,11 +98,13 @@ for (const c of changes) {
     otherFiles.push(c.path);
     continue;
   }
-  const r = { path: c.path, status: c.status, errors: [], warnings: [], checks: [] };
+  const r = { path: c.path, status: c.status, errors: [], warnings: [], notes: [], checks: [] };
   results.push(r);
   const pass = (name, detail = "") => r.checks.push({ ok: true, name, detail });
   const fail = (name, detail) => { r.checks.push({ ok: false, name, detail }); r.errors.push(`${name}: ${detail}`); };
   const warn = (name, detail) => { r.checks.push({ ok: null, name, detail }); r.warnings.push(`${name}: ${detail}`); };
+  // Shown like a warning, but does not hold back auto-merge: the state changes minute to minute.
+  const note = (name, detail) => { r.checks.push({ ok: null, name, detail }); r.notes.push(`${name}: ${detail}`); };
 
   if (c.status === "renamed") { fail("Change type", "renames are not accepted; delete the old file and add the new one"); continue; }
 
@@ -137,7 +139,9 @@ for (const c of changes) {
   r.verification = v;
   if (v.status === "error") { fail("Session proof", v.error); continue; }
   pass("Session proof", `fresh challenge signed by the miner; serves \`${v.proof.model}\` (worker ${v.proof.worker?.version ?? "?"})`);
-  if (v.status === "not-ready") warn("Readiness", "the miner signed a proof but reports not ready right now");
+  // A signed not-ready proof still proves the endpoint is this account's session server; miners
+  // report not ready while busy, so this flips between checks and must not hold back a merge.
+  if (v.status === "not-ready") note("Readiness", "the miner signed a proof but reports not ready right now (busy); this does not block the entry");
 
   if (v.keyBinding.status === "bound") pass("Key binding", v.keyBinding.via === "signed-offer" ? "session key appears in an offer signed by the account" : "session key appears in an on-chain channel");
   else fail("Key binding", `session key ${v.proof.enclaveKey.slice(0, 18)}… is not in any offer signed by this account or any recent channel (${v.keyBinding.liveOffers} live offers). If this host runs an old worker, register the endpoint of the current one`);
@@ -184,7 +188,9 @@ for (const r of results) {
   md += "\n";
 }
 md += verdict === "pass"
-  ? (autoMergeEligible ? "All checks passed. **Eligible for auto-merge.**\n" : "All required checks passed. A maintainer will review the warnings.\n")
+  ? (autoMergeEligible
+    ? (results.some((r) => r.notes.length) ? "All required checks passed; the ⚠️ readiness notes above do not block it. **Eligible for auto-merge.**\n" : "All checks passed. **Eligible for auto-merge.**\n")
+    : "All required checks passed. A maintainer will review the warnings.\n")
   : "Fix the ❌ items and push again; this check re-runs on every push.\n";
 md += `\n<sub>Checked ${new Date().toISOString()} against FLOP ${config.network}. Proofs are fresh challenge-response, verified locally.</sub>\n`;
 
