@@ -1,0 +1,12 @@
+{
+  "account": "5GnCohz2wQQZAgyZZz5Sy3ernB1JG4uARmdRc5b6wSa2GnDo",
+  "endpoint": "https://m02-hz.jiuzhi.ltd",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3313",
+    "https://github.com/flop-labs/network/issues/3308",
+    "https://github.com/flop-labs/network/issues/3313#issuecomment-7546085896",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7555046818",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7555841829"
+  ]
+}

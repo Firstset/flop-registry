@@ -1,0 +1,8 @@
+{
+  "account": "5DZkuMMsrruM7LnZzx8KvT1CpDGBJoRkRdmd4mDw4nxBzdXd",
+  "endpoint": "https://miner.hunter.tattoo",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3312"
+  ]
+}

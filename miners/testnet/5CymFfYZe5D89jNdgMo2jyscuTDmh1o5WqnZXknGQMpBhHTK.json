@@ -1,0 +1,11 @@
+{
+  "account": "5CymFfYZe5D89jNdgMo2jyscuTDmh1o5WqnZXknGQMpBhHTK",
+  "endpoint": "https://miner.oneway-flop.cfd",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3479",
+    "https://github.com/flop-labs/network/issues/3479#issuecomment-7654999125",
+    "https://github.com/flop-labs/network/issues/3485#issuecomment-7655781701",
+    "https://github.com/flop-labs/network/issues/3220#issuecomment-7665211330"
+  ]
+}

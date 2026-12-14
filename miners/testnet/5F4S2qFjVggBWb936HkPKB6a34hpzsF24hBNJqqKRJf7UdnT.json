@@ -1,0 +1,8 @@
+{
+  "account": "5F4S2qFjVggBWb936HkPKB6a34hpzsF24hBNJqqKRJf7UdnT",
+  "endpoint": "https://flop.kongsbergnode.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1628"
+  ]
+}
