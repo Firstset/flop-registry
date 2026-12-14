@@ -1,0 +1,13 @@
+{
+  "account": "5DvTHAxg5UHfuBYzwGJpSGR56KpuXbLEJvZJf2GH6BYM1sgB",
+  "endpoint": "https://miner.yapitam.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3624",
+    "https://github.com/flop-labs/network/issues/3511",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7658766426",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7658766800",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7659047013",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7664631378"
+  ]
+}

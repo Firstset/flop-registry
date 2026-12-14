@@ -1,0 +1,8 @@
+{
+  "account": "5H3seTu3qVivz2KC9ViyWej8cqwyDzRdCiexGSwfwTGLvtAQ",
+  "endpoint": "https://flop-miner.acedns.ovh",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1783#issuecomment-7388340216"
+  ]
+}

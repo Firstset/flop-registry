@@ -1,0 +1,13 @@
+{
+  "account": "5D7jkjqWpr97zw8vaofaKxUwtU7Yd45G4FMwFJpuXXMEPJy1",
+  "endpoint": "https://flop-testnet.zen-folio.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7526854159",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7527118218",
+    "https://github.com/flop-labs/network/issues/3059#issuecomment-7527155961",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7537818293",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7539046253",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7540030954"
+  ]
+}

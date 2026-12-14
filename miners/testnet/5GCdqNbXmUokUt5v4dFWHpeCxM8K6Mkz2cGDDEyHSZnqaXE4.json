@@ -1,0 +1,8 @@
+{
+  "account": "5GCdqNbXmUokUt5v4dFWHpeCxM8K6Mkz2cGDDEyHSZnqaXE4",
+  "endpoint": "https://flop-clore-8gpu.tail86b03c.ts.net",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/23"
+  ]
+}

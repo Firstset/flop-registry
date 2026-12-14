@@ -1,0 +1,11 @@
+{
+  "account": "5G6H2SLVMnggA7FvupFY7wxQUJKkiwqWRnEoJY3pxLKdTZe1",
+  "endpoint": "https://miner-01.keelrack.click",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3645",
+    "https://github.com/flop-labs/network/issues/1310",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7453817614",
+    "https://github.com/flop-labs/network/issues/3645#issuecomment-7675983710"
+  ]
+}

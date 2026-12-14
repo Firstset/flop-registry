@@ -1,0 +1,12 @@
+{
+  "account": "5EoLhxgbEg3kFmbKjKALSvAVorjciKXcSdaNVvihG8wyShUn",
+  "endpoint": "https://p3.babcoq-nodes.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3395",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7579583559",
+    "https://github.com/flop-labs/network/issues/3059#issuecomment-7579583971",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7579739634",
+    "https://github.com/flop-labs/network/issues/3059#issuecomment-7652841256"
+  ]
+}

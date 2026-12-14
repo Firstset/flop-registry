@@ -1,0 +1,11 @@
+{
+  "account": "5DiAQQoqQs4vdTMGF1s4VnXt5rnsoz9ZN12k5B4NwsLn2uKB",
+  "endpoint": "https://miner.nobutky-node.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7506340876",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7506646031",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7640221426",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7640651770"
+  ]
+}

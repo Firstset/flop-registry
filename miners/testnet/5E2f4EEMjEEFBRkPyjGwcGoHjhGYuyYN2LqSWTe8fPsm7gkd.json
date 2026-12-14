@@ -1,0 +1,12 @@
+{
+  "account": "5E2f4EEMjEEFBRkPyjGwcGoHjhGYuyYN2LqSWTe8fPsm7gkd",
+  "endpoint": "https://flop14.tora-ai.jp",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7618443998",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7618444442",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7618725305",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7619216696",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7626327220"
+  ]
+}
