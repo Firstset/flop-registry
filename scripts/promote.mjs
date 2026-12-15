@@ -40,11 +40,10 @@ for (const f of files) {
 
 const candidates = [...best].filter(([account]) => !existsSync(new URL(`miners/${network}/${account}.json`, ROOT)));
 
-// The checks check-pr fails on, plus "not ready": check-pr only warns about it, but any warning
-// keeps the discovery PR from auto-merging, and a miner that becomes ready is found again later.
+// The checks check-pr fails on. A miner that reports "not ready" (busy) is kept: check-pr only
+// notes it, and the note does not hold back auto-merge.
 const problem = (v) =>
   v.status === "error" ? v.error
-  : v.status === "not-ready" ? "not ready"
   : v.keyBinding?.status !== "bound" ? `session key ${v.keyBinding?.status ?? "unbound"}`
   : !(v.chain?.registered && v.chain?.isActive) ? "not an active registered miner"
   : !v.chain?.calibration ? "no calibration on chain"
