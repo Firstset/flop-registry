@@ -1,0 +1,35 @@
+name: Close inactive PRs
+
+# PRs whose check failed (label registry:needs-changes) and that get no push or comment for
+# 7 days get a reminder; 7 days after that they are closed. Any push or comment resets the
+# clock, and a passing check removes the label. Add registry:keep-open to exempt a PR.
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v11
+        with:
+          days-before-issue-stale: -1
+          days-before-issue-close: -1
+          only-pr-labels: registry:needs-changes
+          exempt-pr-labels: registry:keep-open
+          days-before-pr-stale: 7
+          days-before-pr-close: 7
+          stale-pr-label: registry:stale
+          stale-pr-message: >
+            This PR's check has failed and there has been no activity for 7 days. Push a fix or
+            leave a comment to keep it open; otherwise it will be closed in 7 days. The check
+            report above says what needs to change.
+          close-pr-message: >
+            Closing because the check is still failing and there has been no activity for 14 days.
+            Thanks for submitting! Once the problem is fixed, open a new PR (or ask us to reopen this one) and
+            the check runs again.
