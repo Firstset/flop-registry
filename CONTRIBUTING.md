@@ -50,3 +50,5 @@ Add only entry files. The bot comments with the result, and re-runs on every pus
 **Removing an entry** is accepted only if the miner no longer verifies. Miners that keep failing are removed automatically after 7 daily checks in a row.
 
 A PR that passes every check with no warnings gets the `registry:auto-merge-eligible` label. A miner that reports "not ready" (busy) is noted in the report but does not count as a warning.
+
+A PR whose check fails gets the `registry:needs-changes` label. If it then has no push or comment for 7 days, it gets a reminder, and it is closed 7 days after that. Once the problem is fixed, open a new PR or ask us to reopen it.
