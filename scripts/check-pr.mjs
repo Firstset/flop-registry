@@ -92,6 +92,7 @@ const touched = new Set(changes.flatMap((c) => [c.path, c.previousPath]).map((p)
 for (const account of touched) await offersFor(ctx, account);
 const results = [];
 const otherFiles = [];
+const removedPaths = new Set(changes.filter((c) => c.status === "removed").map((c) => c.path));
 
 for (const c of changes) {
   if (!ENTRY_PATH.test(c.path) && !(c.previousPath && ENTRY_PATH.test(c.previousPath))) {
@@ -129,8 +130,9 @@ for (const c of changes) {
   r.account = e.account;
   r.endpoint = e.endpoint;
 
-  // Duplicates
-  const dupEndpoint = base.find((b) => b.endpoint === e.endpoint && b.path !== c.path);
+  // Duplicates. An entry this PR removes does not count: that is how an endpoint moves to a new
+  // account (the removal is checked on its own).
+  const dupEndpoint = base.find((b) => b.endpoint === e.endpoint && b.path !== c.path && !removedPaths.has(b.path));
   if (dupEndpoint) fail("Unique endpoint", `${e.endpoint} is already registered in \`${dupEndpoint.path}\``);
   else pass("Unique endpoint");
 
