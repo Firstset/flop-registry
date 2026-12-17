@@ -9,9 +9,14 @@ name: Daily
 # secret BOT_APP_PRIVATE_KEY), not GITHUB_TOKEN: events caused by GITHUB_TOKEN start no workflows,
 # so check-pr, a required check, would never run on them. With the App token it re-verifies them
 # like any other PR. The App needs Contents and Pull requests (read and write) on this repo only.
+#
+# GitHub starts scheduled runs late, sometimes by most of a day, so there are two schedules 12 hours
+# apart. A scheduled run goes ahead only if the last snapshot is at least 18 hours old, so the data
+# stays about daily and prune's "failed N checks in a row" still means about N days.
 on:
   schedule:
     - cron: "23 4 * * *"
+    - cron: "23 16 * * *"
   workflow_dispatch:
     inputs:
       discover:
@@ -27,7 +32,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.age.outputs.run }}
+    steps:
+      - id: age
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != schedule ]; then echo run=true >> "$GITHUB_OUTPUT"; exit 0; fi
+          last=$(gh api "repos/$GITHUB_REPOSITORY/commits/data" -q .commit.committer.date 2>/dev/null || echo 1970-01-01T00:00:00Z)
+          hours=$(( ($(date +%s) - $(date -d "$last" +%s)) / 3600 ))
+          echo "last snapshot $last, ${hours}h ago"
+          if [ "$hours" -ge 18 ]; then echo run=true; else echo run=false; fi >> "$GITHUB_OUTPUT"
+
   snapshot:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -109,7 +132,8 @@ jobs:
           .github/scripts/open-pr.sh bot/prune "Remove miners that stopped verifying" pr-body.md
 
   discover:
-    if: github.event_name == 'schedule' || inputs.discover
+    needs: gate
+    if: needs.gate.outputs.run == 'true' && (github.event_name == 'schedule' || inputs.discover)
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
