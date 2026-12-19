@@ -1,0 +1,9 @@
+{
+  "account": "5G6chsu7Yzqq6q37XU7xgEViAxKRNP7X28KrxBGqpGXovtFR",
+  "endpoint": "https://t01.flopegg.xyz:8443",
+  "source": "scan",
+  "references": [
+    "https://t01.flopegg.xyz",
+    "https://github.com/Firstset/flop-registry/pull/106"
+  ]
+}

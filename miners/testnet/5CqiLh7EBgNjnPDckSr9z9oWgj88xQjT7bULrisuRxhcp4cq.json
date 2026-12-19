@@ -1,0 +1,8 @@
+{
+  "account": "5CqiLh7EBgNjnPDckSr9z9oWgj88xQjT7bULrisuRxhcp4cq",
+  "endpoint": "https://flop-mining-22.thefmdev.com",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/106"
+  ]
+}

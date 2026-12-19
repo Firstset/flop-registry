@@ -1,0 +1,8 @@
+{
+  "account": "5HpiiePw1BJDD18NLVh946c1NYN2PGbGuyH7xpmtbj7gnYiN",
+  "endpoint": "https://m2.chaindeai.org:8443",
+  "source": "scan",
+  "references": [
+    "https://m2.chaindeai.org"
+  ]
+}

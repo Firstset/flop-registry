@@ -1,0 +1,9 @@
+{
+  "account": "5HmUC88Gz6K561beqT1QUppJAQ5YLh5fgLuqZRyJBU3UHy33",
+  "endpoint": "https://4silver-ash-falcon.boarders.com.br",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/106",
+    "https://github.com/Firstset/flop-registry/pull/23"
+  ]
+}

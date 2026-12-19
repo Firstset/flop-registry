@@ -1,0 +1,9 @@
+{
+  "account": "5D9tKKmn6gwXC9PF7xgpHQayouWSZuWqCwRh5cfDtQ4pqLm7",
+  "endpoint": "https://flop.dongqn.me",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7506329337",
+    "https://github.com/flop-labs/network/issues/2460#issuecomment-7506637596"
+  ]
+}

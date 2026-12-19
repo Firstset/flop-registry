@@ -1,0 +1,9 @@
+{
+  "account": "5Fmu1QNjMcQHr94cTHUCxuFHzMPSkzphSh5H3gcDqmz63Xq6",
+  "endpoint": "https://edge3.rantanryrun.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7813387910",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7813615885"
+  ]
+}

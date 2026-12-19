@@ -1,0 +1,12 @@
+{
+  "account": "5EWkdwqGukxuVzFp6Wr5BFRff1sLXv1VzhH2cKV2aQ858PAf",
+  "endpoint": "https://miner03.uncleflop.site",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3197",
+    "https://github.com/flop-labs/network/issues/3309#issuecomment-7558057318",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7581184556",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7584479208",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7723753216"
+  ]
+}

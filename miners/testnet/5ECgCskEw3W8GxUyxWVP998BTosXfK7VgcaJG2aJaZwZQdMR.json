@@ -1,0 +1,8 @@
+{
+  "account": "5ECgCskEw3W8GxUyxWVP998BTosXfK7VgcaJG2aJaZwZQdMR",
+  "endpoint": "https://flop-2.market.chip-in.exchange",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/23"
+  ]
+}

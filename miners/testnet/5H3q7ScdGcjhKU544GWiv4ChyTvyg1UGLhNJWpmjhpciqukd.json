@@ -1,0 +1,8 @@
+{
+  "account": "5H3q7ScdGcjhKU544GWiv4ChyTvyg1UGLhNJWpmjhpciqukd",
+  "endpoint": "https://flop1.anitya.fun",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3339"
+  ]
+}

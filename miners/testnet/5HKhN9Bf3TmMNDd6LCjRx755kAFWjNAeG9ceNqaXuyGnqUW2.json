@@ -1,0 +1,9 @@
+{
+  "account": "5HKhN9Bf3TmMNDd6LCjRx755kAFWjNAeG9ceNqaXuyGnqUW2",
+  "endpoint": "https://n4.sunglee-infra.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7817007894",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7817448683"
+  ]
+}
