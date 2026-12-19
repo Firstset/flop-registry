@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // Turn verified discoveries into registry entries. Promotes only endpoints whose proof verified,
 // whose session key is bound to the account, and whose account is an active on-chain miner.
-// Accounts already in miners/ are left alone.
+// Accounts already in miners/ are left alone. If a promoted account now serves an endpoint that
+// another account's entry claims, that operator moved the endpoint to a new account: the old entry
+// can no longer verify there, so it is removed in the same PR (check-pr checks the removal).
 //
 // Discovery can finish an hour or more before the PR opens, and check-pr verifies again when it
 // does. So each candidate is verified again here against check-pr's requirements (and must be
@@ -9,7 +11,7 @@
 //
 //   node scripts/promote.mjs data/discovered/github.json [data/discovered/scan.json …] [--dry-run] [--no-recheck]
 
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir, readdir, rm } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { normaliseEndpoint, connect, verifyMiner, pool } from "../lib/verify.mjs";
 import { loadConfig } from "../lib/entry.mjs";
@@ -40,11 +42,10 @@ for (const f of files) {
 
 const candidates = [...best].filter(([account]) => !existsSync(new URL(`miners/${network}/${account}.json`, ROOT)));
 
-// The checks check-pr fails on, plus "not ready": check-pr only warns about it, but any warning
-// keeps the discovery PR from auto-merging, and a miner that becomes ready is found again later.
+// The checks check-pr fails on. A miner that reports "not ready" (busy) is kept: check-pr only
+// notes it, and the note does not hold back auto-merge.
 const problem = (v) =>
   v.status === "error" ? v.error
-  : v.status === "not-ready" ? "not ready"
   : v.keyBinding?.status !== "bound" ? `session key ${v.keyBinding?.status ?? "unbound"}`
   : !(v.chain?.registered && v.chain?.isActive) ? "not an active registered miner"
   : !v.chain?.calibration ? "no calibration on chain"
@@ -65,9 +66,26 @@ if (recheck && candidates.length) {
   await ctx.api.disconnect();
 }
 
-let added = 0;
+// endpoint origin -> account of the entry that claims it
+const claimed = new Map();
+const dir = new URL(`miners/${network}/`, ROOT);
+for (const f of existsSync(dir) ? await readdir(dir) : []) {
+  if (!f.endsWith(".json")) continue;
+  try {
+    const e = JSON.parse(await readFile(new URL(f, dir), "utf8"));
+    claimed.set(normaliseEndpoint(e.endpoint).origin, e.account);
+  } catch { /* invalid entry: check-pr reports it */ }
+}
+
+let added = 0, replaced = 0;
 for (const [account, { found, source, references }] of candidates) {
   if (dropped.has(account)) continue;
+  const previous = claimed.get(normaliseEndpoint(found.endpoint).origin);
+  if (previous && previous !== account) {
+    replaced++;
+    console.log(`${dry ? "would remove" : "remove"} ${previous} ${found.endpoint}: the endpoint now serves ${account}`);
+    if (!dry) await rm(new URL(`${previous}.json`, dir), { force: true });
+  }
   const path = new URL(`miners/${network}/${account}.json`, ROOT);
   const refs = [...new Set(references)].slice(0, 10);
   const entry = { account, endpoint: found.endpoint, source, ...(refs.length ? { references: refs } : {}) };
@@ -78,4 +96,4 @@ for (const [account, { found, source, references }] of candidates) {
     await writeFile(path, JSON.stringify(entry, null, 2) + "\n");
   }
 }
-console.log(`${added} new entries${dropped.size ? `, ${dropped.size} dropped on recheck` : ""}${dry ? " (dry run)" : ""}`);
+console.log(`${added} new entries${replaced ? ` (${replaced} replacing an entry whose endpoint moved to them)` : ""}${dropped.size ? `, ${dropped.size} dropped on recheck` : ""}${dry ? " (dry run)" : ""}`);

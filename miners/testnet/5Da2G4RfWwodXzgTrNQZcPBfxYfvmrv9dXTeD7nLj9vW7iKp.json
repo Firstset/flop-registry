@@ -1,8 +1,9 @@
 {
   "account": "5Da2G4RfWwodXzgTrNQZcPBfxYfvmrv9dXTeD7nLj9vW7iKp",
-  "endpoint": "https://antju6.5-am.fr",
+  "endpoint": "https://antju5.5-am.fr",
   "source": "github-issue",
   "references": [
-    "https://github.com/flop-labs/network/issues/1884#issuecomment-7386621136"
+    "https://github.com/flop-labs/network/issues/2716",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7385358056"
   ]
 }
