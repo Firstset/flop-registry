@@ -1,0 +1,8 @@
+{
+  "account": "5CFaqKwQKo7DTMtcsREXfy9xcFiZAR5YQGLbmHWVhzD8Kt2w",
+  "endpoint": "https://5000-1.geekciti.org:8443",
+  "source": "scan",
+  "references": [
+    "https://5000-1.geekciti.org"
+  ]
+}

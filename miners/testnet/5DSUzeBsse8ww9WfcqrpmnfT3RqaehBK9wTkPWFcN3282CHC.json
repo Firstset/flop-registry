@@ -1,0 +1,11 @@
+{
+  "account": "5DSUzeBsse8ww9WfcqrpmnfT3RqaehBK9wTkPWFcN3282CHC",
+  "endpoint": "https://miner.pzgridnode.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7827320607",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7827534013",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7839922549",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7858111873"
+  ]
+}

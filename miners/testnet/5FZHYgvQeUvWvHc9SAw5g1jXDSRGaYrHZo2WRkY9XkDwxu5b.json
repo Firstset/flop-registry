@@ -1,0 +1,9 @@
+{
+  "account": "5FZHYgvQeUvWvHc9SAw5g1jXDSRGaYrHZo2WRkY9XkDwxu5b",
+  "endpoint": "https://flopminer8.0xhopa.com:8443",
+  "source": "scan",
+  "references": [
+    "https://flopminer8.0xhopa.com",
+    "https://github.com/Firstset/flop-registry/pull/106"
+  ]
+}
