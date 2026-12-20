@@ -1,6 +1,6 @@
 {
   "account": "5CcgsHuKndtEavLotwrsR1z5FjN6eakeGzw3j7ypb3SjZcR2",
-  "endpoint": "https://84-32-83-178.sslip.io",
+  "endpoint": "https://p1.babcoq-nodes.net",
   "source": "github-issue",
   "references": [
     "https://github.com/flop-labs/network/issues/2903",
