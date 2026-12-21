@@ -70,14 +70,23 @@ if (LOCAL) {
 } else {
   if (!GITHUB_TOKEN || !GITHUB_REPOSITORY || !PR_NUMBER || !PR_AUTHOR) throw new Error("GITHUB_TOKEN, GITHUB_REPOSITORY, PR_NUMBER and PR_AUTHOR are required");
   const files = await ghAll(`repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}/files?per_page=100`);
-  changes = await Promise.all(files.map(async (f) => {
+  changes = (await Promise.all(files.map(async (f) => {
     let text = null;
     if (f.status !== "removed") {
       const r = await gh(f.contents_url, "application/vnd.github.raw+json");
       text = r.ok ? await r.text() : null;
     }
-    return { path: f.filename, status: f.status, previousPath: f.previous_filename, text };
-  }));
+    // GitHub reports a deleted file plus a near-identical added file as one "renamed" change. That
+    // is how an endpoint moves to a new account (delete <old>.json, add <new>.json), so check the
+    // two halves on their own: the old entry as a removal, the new one as an addition.
+    if (f.status === "renamed") {
+      return [
+        { path: f.previous_filename, status: "removed", text: null },
+        { path: f.filename, status: "added", text },
+      ];
+    }
+    return [{ path: f.filename, status: f.status, previousPath: f.previous_filename, text }];
+  }))).flat();
   const perm = await gh(`repos/${GITHUB_REPOSITORY}/collaborators/${PR_AUTHOR}/permission`);
   isMaintainer = perm.ok && ["admin", "maintain", "write"].includes((await perm.json()).permission);
 }
@@ -106,8 +115,6 @@ for (const c of changes) {
   const warn = (name, detail) => { r.checks.push({ ok: null, name, detail }); r.warnings.push(`${name}: ${detail}`); };
   // Shown like a warning, but does not hold back auto-merge: the state changes minute to minute.
   const note = (name, detail) => { r.checks.push({ ok: null, name, detail }); r.notes.push(`${name}: ${detail}`); };
-
-  if (c.status === "renamed") { fail("Change type", "renames are not accepted; delete the old file and add the new one"); continue; }
 
   if (c.status === "removed") {
     const before = JSON.parse((await readBase(c.path)) ?? "null");
