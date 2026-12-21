@@ -63,7 +63,7 @@ async function baseEntries() {
 }
 
 // --- gather changes -----------------------------------------------------------------------------
-let changes; // { path, status, text, previousPath }
+let changes; // { path, status, text }
 let isMaintainer = false;
 if (LOCAL) {
   changes = await Promise.all(argv.slice(1).map(async (p) => ({ path: p, status: "local", text: await readFile(p, "utf8") })));
@@ -78,6 +78,12 @@ if (LOCAL) {
     }
     return { path: f.filename, status: f.status, previousPath: f.previous_filename, text };
   }));
+  // GitHub reports a deleted file plus a near-identical added one as a single "renamed" file. For
+  // entries that is how an endpoint moves to a new account (only `account` differs), so check it
+  // as what it is: a removal of the old path and an addition of the new one.
+  changes = changes.flatMap((c) => c.status === "renamed"
+    ? [{ path: c.previousPath, status: "removed", text: null }, { path: c.path, status: "added", text: c.text }]
+    : [c]);
   const perm = await gh(`repos/${GITHUB_REPOSITORY}/collaborators/${PR_AUTHOR}/permission`);
   isMaintainer = perm.ok && ["admin", "maintain", "write"].includes((await perm.json()).permission);
 }
@@ -88,14 +94,14 @@ const ctx = await connect(config.network);
 // Fetch the mailbox offers of only the accounts this PR touches (one small request each, instead of
 // the full 200+ page list, which got checks rate-limited). Done up front so a mailbox failure stops
 // the run as "could not run" instead of showing up as a failed check on someone's entry.
-const touched = new Set(changes.flatMap((c) => [c.path, c.previousPath]).map((p) => p && ENTRY_PATH.exec(p)?.[2]).filter(Boolean));
+const touched = new Set(changes.map((c) => ENTRY_PATH.exec(c.path)?.[2]).filter(Boolean));
 for (const account of touched) await offersFor(ctx, account);
 const results = [];
 const otherFiles = [];
 const removedPaths = new Set(changes.filter((c) => c.status === "removed").map((c) => c.path));
 
 for (const c of changes) {
-  if (!ENTRY_PATH.test(c.path) && !(c.previousPath && ENTRY_PATH.test(c.previousPath))) {
+  if (!ENTRY_PATH.test(c.path)) {
     otherFiles.push(c.path);
     continue;
   }
@@ -106,8 +112,6 @@ for (const c of changes) {
   const warn = (name, detail) => { r.checks.push({ ok: null, name, detail }); r.warnings.push(`${name}: ${detail}`); };
   // Shown like a warning, but does not hold back auto-merge: the state changes minute to minute.
   const note = (name, detail) => { r.checks.push({ ok: null, name, detail }); r.notes.push(`${name}: ${detail}`); };
-
-  if (c.status === "renamed") { fail("Change type", "renames are not accepted; delete the old file and add the new one"); continue; }
 
   if (c.status === "removed") {
     const before = JSON.parse((await readBase(c.path)) ?? "null");
