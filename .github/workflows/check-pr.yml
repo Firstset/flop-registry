@@ -19,7 +19,9 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Large PRs (the discovery PR verifies 130+ entries) take 10-15 minutes on a good day, and mailbox
+    # retries can add up to 7 minutes per request; 15 minutes cancelled #106's check mid-run.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7 # base branch (default for pull_request_target)
         with:
