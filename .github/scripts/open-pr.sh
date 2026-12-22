@@ -23,7 +23,15 @@ git diff --name-only --diff-filter=D -- miners/ > "$saved/deleted"
 git checkout -q -- miners/ && git clean -q -fd -- miners/
 git fetch -q origin main
 git checkout -q -B "$branch" origin/main
-[ -d "$saved/files" ] && cp -R "$saved/files/." .
+# Put back only files main doesn't have: an entry merged to main meanwhile (often the operator's own
+# PR) keeps main's version instead of being overwritten with this run's copy.
+if [ -d "$saved/files" ]; then
+  (cd "$saved/files" && find . -type f) | while read -r f; do
+    f=${f#./}
+    git cat-file -e "origin/main:$f" 2>/dev/null && continue
+    mkdir -p "$(dirname "$f")" && cp "$saved/files/$f" "$f"
+  done
+fi
 while read -r f; do git rm -q --ignore-unmatch -- "$f"; done < "$saved/deleted"
 git add -A miners/
 if git diff --cached --quiet; then
