@@ -1,0 +1,13 @@
+{
+  "account": "5FeQTiRwmHVMvAPeTedTTTjerocZiF74BH5CuKrdAVj85sGa",
+  "endpoint": "https://miner2.luckyinno.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3526",
+    "https://github.com/flop-labs/network/issues/2704",
+    "https://github.com/flop-labs/network/issues/2704#issuecomment-7614034710",
+    "https://github.com/flop-labs/network/issues/3387#issuecomment-7620196056",
+    "https://github.com/flop-labs/network/issues/3387#issuecomment-7640725757",
+    "https://github.com/flop-labs/network/issues/3526#issuecomment-7649437073"
+  ]
+}

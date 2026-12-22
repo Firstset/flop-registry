@@ -1,0 +1,8 @@
+{
+  "account": "5EhmKyTGWK2GnGfcuMiXEyZr6pq9EfK8KYd8Gw6jmJiX5HKF",
+  "endpoint": "https://flop-miner-3.braveljs.workers.dev",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7726122495"
+  ]
+}

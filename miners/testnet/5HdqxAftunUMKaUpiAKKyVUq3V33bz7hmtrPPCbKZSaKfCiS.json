@@ -1,0 +1,12 @@
+{
+  "account": "5HdqxAftunUMKaUpiAKKyVUq3V33bz7hmtrPPCbKZSaKfCiS",
+  "endpoint": "https://miner1.cryptophile.tech",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7919981019",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7919998659",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7920008293",
+    "https://github.com/flop-labs/network/issues/3059#issuecomment-7920071796",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7920422047"
+  ]
+}

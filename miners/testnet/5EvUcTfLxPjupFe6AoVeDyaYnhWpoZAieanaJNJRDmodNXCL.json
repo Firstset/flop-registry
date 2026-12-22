@@ -1,0 +1,8 @@
+{
+  "account": "5EvUcTfLxPjupFe6AoVeDyaYnhWpoZAieanaJNJRDmodNXCL",
+  "endpoint": "https://flop-testnet-tsc-v10-19-prl.xunlian.co",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/106"
+  ]
+}

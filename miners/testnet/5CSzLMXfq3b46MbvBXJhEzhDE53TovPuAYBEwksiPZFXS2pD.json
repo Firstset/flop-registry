@@ -1,0 +1,9 @@
+{
+  "account": "5CSzLMXfq3b46MbvBXJhEzhDE53TovPuAYBEwksiPZFXS2pD",
+  "endpoint": "https://miner.sdyglg.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2713",
+    "https://github.com/flop-labs/network/issues/2699"
+  ]
+}

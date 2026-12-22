@@ -1,0 +1,10 @@
+{
+  "account": "5Ckmt1Q851hVx1r9fH7MHGRjx9DmNw2g8wFtgsqoFwZw5csp",
+  "endpoint": "https://m4.pzgridnode.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7885258138",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7885258387",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7885463756"
+  ]
+}
