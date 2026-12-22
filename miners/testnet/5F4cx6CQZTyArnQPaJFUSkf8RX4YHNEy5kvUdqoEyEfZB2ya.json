@@ -1,0 +1,8 @@
+{
+  "account": "5F4cx6CQZTyArnQPaJFUSkf8RX4YHNEy5kvUdqoEyEfZB2ya",
+  "endpoint": "https://hercules-mulligan.tail903e5c.ts.net",
+  "source": "scan",
+  "references": [
+    "https://github.com/joachimber/flop-testnet-miners/pull/212"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "account": "5GYY1LeaeZp58oNQgLs8XNaTAmqo6eoCxkLH4gjwiH51ktNf",
+  "endpoint": "https://flopminer-12345.duckdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2460#issuecomment-7396555891",
+    "https://github.com/flop-labs/network/issues/2460#issuecomment-7398471289"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "account": "5EWkdwqGukxuVzFp6Wr5BFRff1sLXv1VzhH2cKV2aQ858PAf",
+  "endpoint": "https://miner03.uncleflop.site",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/106",
+    "https://github.com/Firstset/flop-registry/pull/23"
+  ]
+}

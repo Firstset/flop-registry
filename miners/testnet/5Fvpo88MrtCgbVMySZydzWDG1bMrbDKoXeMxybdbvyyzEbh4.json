@@ -1,0 +1,9 @@
+{
+  "account": "5Fvpo88MrtCgbVMySZydzWDG1bMrbDKoXeMxybdbvyyzEbh4",
+  "endpoint": "https://w12.wonkee.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7875754523",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7875952638"
+  ]
+}

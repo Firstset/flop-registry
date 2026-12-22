@@ -1,0 +1,10 @@
+{
+  "account": "5CFJVeMi3nH3XReFLogcnPSTSR8ZPUg4sb8XQSHiZjX658w3",
+  "endpoint": "https://miner5.blindsquirrel.ai",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3821#issuecomment-7773035418",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7874507552",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7874655354"
+  ]
+}

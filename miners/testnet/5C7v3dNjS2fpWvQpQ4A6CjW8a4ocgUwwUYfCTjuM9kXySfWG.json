@@ -1,0 +1,8 @@
+{
+  "account": "5C7v3dNjS2fpWvQpQ4A6CjW8a4ocgUwwUYfCTjuM9kXySfWG",
+  "endpoint": "https://flop.13-60-157-56.sslip.io",
+  "source": "scan",
+  "references": [
+    "https://github.com/joachimber/flop-testnet-miners/issues/213"
+  ]
+}

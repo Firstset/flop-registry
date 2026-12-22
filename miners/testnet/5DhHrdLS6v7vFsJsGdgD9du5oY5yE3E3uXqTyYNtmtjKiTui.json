@@ -1,0 +1,8 @@
+{
+  "account": "5DhHrdLS6v7vFsJsGdgD9du5oY5yE3E3uXqTyYNtmtjKiTui",
+  "endpoint": "https://m7.pzgridnode.com",
+  "source": "scan",
+  "references": [
+    "https://github.com/joachimber/flop-testnet-miners/pull/224"
+  ]
+}

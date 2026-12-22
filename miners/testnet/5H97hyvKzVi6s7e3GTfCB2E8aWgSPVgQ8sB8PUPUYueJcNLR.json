@@ -1,0 +1,8 @@
+{
+  "account": "5H97hyvKzVi6s7e3GTfCB2E8aWgSPVgQ8sB8PUPUYueJcNLR",
+  "endpoint": "https://m18-flop.quantnode.xyz",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/106"
+  ]
+}
