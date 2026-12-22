@@ -19,7 +19,7 @@
 import { readFile, readdir, writeFile, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { validateEntry, ENTRY_PATH, loadConfig } from "../lib/entry.mjs";
-import { connect, verifyMiner, offersFor } from "../lib/verify.mjs";
+import { connect, verifyMiner, offersFor, isTransientError } from "../lib/verify.mjs";
 
 const argv = process.argv.slice(2);
 const LOCAL = argv[0] === "--local";
@@ -103,6 +103,31 @@ const results = [];
 const otherFiles = [];
 const removedPaths = new Set(changes.filter((c) => c.status === "removed").map((c) => c.path));
 
+const RETRY_AFTER_MS = 3 * 60_000;
+const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+const deferred = [];
+
+/** Session proof, key binding and chain checks for one verified (or finally failed) entry. */
+function liveChecks(r, v, { pass, fail, warn, note }) {
+  r.verification = v;
+  if (v.status === "error") { fail("Session proof", v.error); return; }
+  pass("Session proof", `fresh challenge signed by the miner; serves \`${v.proof.model}\` (worker ${v.proof.worker?.version ?? "?"})`);
+  // A signed not-ready proof still proves the endpoint is this account's session server; miners
+  // report not ready while busy, so this flips between checks and must not hold back a merge.
+  if (v.status === "not-ready") note("Readiness", "the miner signed a proof but reports not ready right now (busy); this does not block the entry");
+
+  if (v.keyBinding.status === "bound") pass("Key binding", v.keyBinding.via === "signed-offer" ? "session key appears in an offer signed by the account" : "session key appears in an on-chain channel");
+  else fail("Key binding", `session key ${v.proof.enclaveKey.slice(0, 18)}… is not in any offer signed by this account or any recent channel (${v.keyBinding.liveOffers} live offers). If this host runs an old worker, register the endpoint of the current one`);
+
+  const ch = v.chain;
+  if (ch.registered && ch.isActive) pass("Staking", `registered at block ${ch.registeredAtBlock}`);
+  else fail("Staking", ch.registered ? "miner is registered but not active" : "account is not a registered miner");
+  if (!ch.calibration) fail("Calibration", "no calibration on chain");
+  else if (!ch.calibration.leaseActive) warn("Calibration", `lease expired (accepted at block ${ch.calibration.acceptedAtBlock})`);
+  else pass("Calibration", `${ch.calibration.capGflopsPerSec.toLocaleString("en")} GFLOP/s, ${ch.calibration.tier}, v${ch.calibration.version}`);
+  if (ch.modelRegistered === false) warn("Model", `${v.proof.modelHash} is not in the model registry`);
+}
+
 for (const c of changes) {
   if (!ENTRY_PATH.test(c.path) && !(c.previousPath && ENTRY_PATH.test(c.previousPath))) {
     otherFiles.push(c.path);
@@ -143,25 +168,20 @@ for (const c of changes) {
   if (dupEndpoint) fail("Unique endpoint", `${e.endpoint} is already registered in \`${dupEndpoint.path}\``);
   else pass("Unique endpoint");
 
-  // Live verification
+  // Live verification. A temporary failure (5xx, timeout, network, RPC drop) is tried once more after
+  // the other entries, at least RETRY_AFTER_MS later: miners behind a gateway often answer 503 for a
+  // few minutes while busy, and one such minute should not fail a PR of 150 entries.
   const v = await verifyMiner(ctx, { endpoint: e.endpoint, account: e.account });
-  r.verification = v;
-  if (v.status === "error") { fail("Session proof", v.error); continue; }
-  pass("Session proof", `fresh challenge signed by the miner; serves \`${v.proof.model}\` (worker ${v.proof.worker?.version ?? "?"})`);
-  // A signed not-ready proof still proves the endpoint is this account's session server; miners
-  // report not ready while busy, so this flips between checks and must not hold back a merge.
-  if (v.status === "not-ready") note("Readiness", "the miner signed a proof but reports not ready right now (busy); this does not block the entry");
+  if (v.status === "error" && isTransientError(v.error)) { deferred.push({ r, e, h: { pass, fail, warn, note }, firstAt: Date.now() }); continue; }
+  liveChecks(r, v, { pass, fail, warn, note });
+}
 
-  if (v.keyBinding.status === "bound") pass("Key binding", v.keyBinding.via === "signed-offer" ? "session key appears in an offer signed by the account" : "session key appears in an on-chain channel");
-  else fail("Key binding", `session key ${v.proof.enclaveKey.slice(0, 18)}… is not in any offer signed by this account or any recent channel (${v.keyBinding.liveOffers} live offers). If this host runs an old worker, register the endpoint of the current one`);
-
-  const ch = v.chain;
-  if (ch.registered && ch.isActive) pass("Staking", `registered at block ${ch.registeredAtBlock}`);
-  else fail("Staking", ch.registered ? "miner is registered but not active" : "account is not a registered miner");
-  if (!ch.calibration) fail("Calibration", "no calibration on chain");
-  else if (!ch.calibration.leaseActive) warn("Calibration", `lease expired (accepted at block ${ch.calibration.acceptedAtBlock})`);
-  else pass("Calibration", `${ch.calibration.capGflopsPerSec.toLocaleString("en")} GFLOP/s, ${ch.calibration.tier}, v${ch.calibration.version}`);
-  if (ch.modelRegistered === false) warn("Model", `${v.proof.modelHash} is not in the model registry`);
+for (const d of deferred) {
+  const wait = d.firstAt + RETRY_AFTER_MS - Date.now();
+  if (wait > 0) await sleep(wait);
+  const v = await verifyMiner(ctx, { endpoint: d.e.endpoint, account: d.e.account });
+  if (v.status === "error") v.error = `${v.error} (also on a second try ${Math.round((Date.now() - d.firstAt) / 60_000)} min later)`;
+  liveChecks(d.r, v, d.h);
 }
 
 await ctx.api.disconnect();
