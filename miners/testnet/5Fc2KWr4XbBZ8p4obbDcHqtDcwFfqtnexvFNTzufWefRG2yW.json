@@ -1,0 +1,9 @@
+{
+  "account": "5Fc2KWr4XbBZ8p4obbDcHqtDcwFfqtnexvFNTzufWefRG2yW",
+  "endpoint": "https://miner.legendbtc.trade",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-8072843584",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-8072845371"
+  ]
+}

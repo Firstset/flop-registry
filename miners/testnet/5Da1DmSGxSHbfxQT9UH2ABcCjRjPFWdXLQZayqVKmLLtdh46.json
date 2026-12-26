@@ -1,0 +1,9 @@
+{
+  "account": "5Da1DmSGxSHbfxQT9UH2ABcCjRjPFWdXLQZayqVKmLLtdh46",
+  "endpoint": "https://testnet-06.asbusyasabeaver.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7984974817",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7989459352"
+  ]
+}

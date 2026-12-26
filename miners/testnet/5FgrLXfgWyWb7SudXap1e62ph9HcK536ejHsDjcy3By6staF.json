@@ -1,0 +1,9 @@
+{
+  "account": "5FgrLXfgWyWb7SudXap1e62ph9HcK536ejHsDjcy3By6staF",
+  "endpoint": "https://randominer.it.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3045",
+    "https://github.com/flop-labs/network/issues/2861#issuecomment-7467539641"
+  ]
+}

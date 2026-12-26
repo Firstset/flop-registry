@@ -1,0 +1,15 @@
+{
+  "account": "5HSv578aAgMBGNiJf6ooCPxXp7hopy5mhahXcuVo3Q3q5YRj",
+  "endpoint": "https://miner2.cmnodes.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3785",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7733815968",
+    "https://github.com/flop-labs/network/issues/3785#issuecomment-7734046292",
+    "https://github.com/flop-labs/network/issues/3785#issuecomment-7734250028",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7761615452",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7761631717",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7761972572",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7762856970"
+  ]
+}

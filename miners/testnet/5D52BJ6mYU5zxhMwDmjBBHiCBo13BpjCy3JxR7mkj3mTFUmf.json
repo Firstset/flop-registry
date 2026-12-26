@@ -1,0 +1,8 @@
+{
+  "account": "5D52BJ6mYU5zxhMwDmjBBHiCBo13BpjCy3JxR7mkj3mTFUmf",
+  "endpoint": "https://flop-4090.tail9903bf.ts.net",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4183"
+  ]
+}
