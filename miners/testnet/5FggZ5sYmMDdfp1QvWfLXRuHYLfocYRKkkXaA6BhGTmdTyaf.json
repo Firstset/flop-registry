@@ -1,0 +1,8 @@
+{
+  "account": "5FggZ5sYmMDdfp1QvWfLXRuHYLfocYRKkkXaA6BhGTmdTyaf",
+  "endpoint": "https://myccvps.duckdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4379"
+  ]
+}

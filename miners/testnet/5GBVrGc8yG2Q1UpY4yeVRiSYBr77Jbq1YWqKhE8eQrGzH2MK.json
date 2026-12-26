@@ -1,0 +1,8 @@
+{
+  "account": "5GBVrGc8yG2Q1UpY4yeVRiSYBr77Jbq1YWqKhE8eQrGzH2MK",
+  "endpoint": "https://cbb10.flopmesh.com",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/220"
+  ]
+}

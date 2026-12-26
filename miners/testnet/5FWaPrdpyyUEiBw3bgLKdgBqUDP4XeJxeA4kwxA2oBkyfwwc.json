@@ -1,0 +1,8 @@
+{
+  "account": "5FWaPrdpyyUEiBw3bgLKdgBqUDP4XeJxeA4kwxA2oBkyfwwc",
+  "endpoint": "https://flop.testthrive.com:45036",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4262"
+  ]
+}

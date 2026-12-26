@@ -1,0 +1,11 @@
+{
+  "account": "5GjreFc3mb8roYz9Dir12T9XnEBB9QdWimiu8Lq7pjvGbxGm",
+  "endpoint": "https://miner2.wlabs.trade",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8084238186",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-8084249483",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-8084253470",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8084457150"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "account": "5H97hyvKzVi6s7e3GTfCB2E8aWgSPVgQ8sB8PUPUYueJcNLR",
+  "endpoint": "https://m18-flop.quantnode.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7736260014",
+    "https://github.com/flop-labs/network/issues/762#issuecomment-7736265947",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7736294106",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7736303781"
+  ]
+}

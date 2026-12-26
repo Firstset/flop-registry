@@ -1,0 +1,12 @@
+{
+  "account": "5Ea1Nk1JZnpFJiqodLobPFas3iq4h7d6ZWH5ikikK16bXBHt",
+  "endpoint": "https://m8.degenerd.duckdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2706#issuecomment-7522948728",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-7789982362",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7790109798",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-8019374255",
+    "https://github.com/flop-labs/network/issues/2162#issuecomment-8055564861"
+  ]
+}
