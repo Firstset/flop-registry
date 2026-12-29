@@ -1,0 +1,9 @@
+{
+  "account": "5EFFcuBpBqNb7GKKWxgD9kpDxRg2EKSw5iELqU9F2txKPpz3",
+  "endpoint": "https://m11.flop.fyi",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/3169",
+    "https://github.com/flop-labs/network/issues/4534"
+  ]
+}
