@@ -1,0 +1,9 @@
+{
+  "account": "5ENzZdELYxdWg7DvGnEUkSeDi3hnMiEbE9iXJbivchp4wnCt",
+  "endpoint": "https://kriptolia-flop.duckdns.org",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4364",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8004429267"
+  ]
+}

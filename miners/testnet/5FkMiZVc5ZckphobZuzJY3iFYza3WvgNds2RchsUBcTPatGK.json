@@ -1,0 +1,9 @@
+{
+  "account": "5FkMiZVc5ZckphobZuzJY3iFYza3WvgNds2RchsUBcTPatGK",
+  "endpoint": "https://k.soultune.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4192#issuecomment-8174797616",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8211183066"
+  ]
+}

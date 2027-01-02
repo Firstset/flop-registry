@@ -1,0 +1,9 @@
+{
+  "account": "5GU5Gn6JvhETsVQCjVDqt2tuoTRHq5dNfBq3ZVchPgj6SCks",
+  "endpoint": "https://antju15.5-am.fr",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/220",
+    "https://github.com/Firstset/flop-registry/pull/106"
+  ]
+}

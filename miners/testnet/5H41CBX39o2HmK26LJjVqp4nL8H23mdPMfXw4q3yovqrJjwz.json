@@ -1,0 +1,9 @@
+{
+  "account": "5H41CBX39o2HmK26LJjVqp4nL8H23mdPMfXw4q3yovqrJjwz",
+  "endpoint": "https://flop3.leccaventures.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4597",
+    "https://github.com/flop-labs/network/issues/4596"
+  ]
+}
