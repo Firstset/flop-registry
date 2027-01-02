@@ -1,0 +1,8 @@
+{
+  "account": "5Fdz8KzmXbcqFNRAaP3MADE1RLRjm1rXYTZSdx3o6oBF6sJq",
+  "endpoint": "https://m51.mn.brilliantnodes.com",
+  "source": "scan",
+  "references": [
+    "https://github.com/Firstset/flop-registry/pull/220"
+  ]
+}

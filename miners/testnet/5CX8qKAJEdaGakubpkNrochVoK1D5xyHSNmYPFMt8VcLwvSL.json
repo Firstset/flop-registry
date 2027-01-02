@@ -1,0 +1,8 @@
+{
+  "account": "5CX8qKAJEdaGakubpkNrochVoK1D5xyHSNmYPFMt8VcLwvSL",
+  "endpoint": "https://m64.flop.ariabrain.com",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2615"
+  ]
+}

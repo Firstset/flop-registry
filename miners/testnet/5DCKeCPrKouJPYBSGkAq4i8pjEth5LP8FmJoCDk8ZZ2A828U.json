@@ -1,0 +1,9 @@
+{
+  "account": "5DCKeCPrKouJPYBSGkAq4i8pjEth5LP8FmJoCDk8ZZ2A828U",
+  "endpoint": "https://miner11.rocket-terminal.app",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8236618669",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-8236935745"
+  ]
+}

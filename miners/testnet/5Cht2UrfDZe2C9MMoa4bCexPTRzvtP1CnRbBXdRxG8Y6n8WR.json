@@ -1,0 +1,10 @@
+{
+  "account": "5Cht2UrfDZe2C9MMoa4bCexPTRzvtP1CnRbBXdRxG8Y6n8WR",
+  "endpoint": "https://miner.r7k9m2x8.top",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4762",
+    "https://github.com/flop-labs/network/issues/4702",
+    "https://github.com/flop-labs/network/issues/4700"
+  ]
+}

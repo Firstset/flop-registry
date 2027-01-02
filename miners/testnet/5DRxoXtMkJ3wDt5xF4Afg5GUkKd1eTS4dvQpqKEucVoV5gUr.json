@@ -1,0 +1,9 @@
+{
+  "account": "5DRxoXtMkJ3wDt5xF4Afg5GUkKd1eTS4dvQpqKEucVoV5gUr",
+  "endpoint": "https://m3.detailyang.xyz",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4093",
+    "https://github.com/flop-labs/network/issues/3997"
+  ]
+}
